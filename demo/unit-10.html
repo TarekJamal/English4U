@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لقاعدة نقل الكلام: فقاعة I am tired تعبر عدسة فتخرج She was tired، مع رقاقة say → said تدور في المركز."/>
+<title>Unit 10 · Reported Speech — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a href="unit-04.html">04</a>
+      <a href="unit-05.html">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a class="is-on" href="unit-10.html" aria-current="page">10</a>
+      <a href="unit-11.html">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Reported Speech</p>
+    <h1>الكلام يعبر العدسة: say تصبح said</h1>
+    <p class="demo-sub">على اليسار متحدث يقول <b>I am tired.</b> الفقاعة تعبر عدسة في منتصف الصالة، وتخرج من الجهة الأخرى <b>She was tired.</b> — نفس الشكوى، لكن المتحدث تغيّر وزمن الفعل تراجع خطوة. رقاقة صغيرة أسفل العدسة تنقلب من <b>say</b> إلى <b>said</b>.</p>
+    <div class="demo-tags">
+      <span>speech bubble transit</span>
+      <span>stagger 150ms</span>
+      <span>clip-path fill morph</span>
+      <span>say → said</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.12–0.74</b> — العدسة تركّب أولاً، ثم المتحدث وناقل الكلام يدخلان بإزاحة 150ms.</li>
+      <li><b>0.32–2.00</b> — فقاعة <b>I am tired.</b> تظهر، يتكلم صاحبها وترتفع ذراعه، ثم تنضغط وتنزلق 112px حتى تختفي داخل الزجاج.</li>
+      <li><b>0.55–1.85</b> — علامتا تنصيص ذهبيتان تظهران حول الكلام المباشر ثم تذوبان مع عبوره.</li>
+      <li><b>1.42–2.57</b> — الزجاج يمتلئ بالضوء بمورف <code>clip-path</code>، الإطار يدور 320°، ووميض و4 شرارات تنطلق عند <b>1.92s</b>.</li>
+      <li><b>2.00–2.62</b> — فقاعة <b>She was tired.</b> ترتد من مركز العدسة إلى اليمين بحركة spring.</li>
+      <li><b>2.06–3.08</b> — <b>said</b> تنقلب في مكان <b>say</b>، السهم يُرسم، والفم يتحرك مع إيماءة رأس ناقلة الكلام.</li>
+      <li><b>2.85–4.35</b> — الفقاعة الجديدة تتمايل 4px وتثبت، والهالة تستقر.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>العدسة ليست زجاجاً فقط: هي <b>منظور</b>. الكلام يعبرها فيتغيّر الضمير والزمن، وهذا جوهر القاعدة.</li>
+      <li>انقسام الجدار عند المنتصف إلى أزرق يسار وكهرماني يمين يجعل «التحوّل» مقروءاً حتى في لقطة ثابتة.</li>
+      <li>الفقاعة الثانية تبدأ من مركز العدسة بنفس المقياس الذي انتهت به الأولى (0.5) — استمرارية بصرية للنص الواحد.</li>
+      <li>علامتا التنصيص تذوبان: الكلام المنقول يتخلى عن الاقتباس الحرفي.</li>
+      <li>رقاقة <b>say → said</b> أسفل المركز تعطي القاعدة النحوية دون أن تزاحم الفقاعتين.</li>
+      <li>إطار العدسة يحمل أربع نقاط داكنة حتى يكون الدوران مرئياً؛ الزجاج نفسه ساكن.</li>
+    </ul>
+  </section>
+
+  <section class="demo-notes">
+    <h2>تحقق من المعايير الاثني عشر</h2>
+    <ol>
+      <li>SVG بالكود فقط — لا صور ولا مكتبات.</li>
+      <li>transform + opacity فقط، مع clip-path لضوء العدسة.</li>
+      <li>easing: <code>cubic-bezier(.4,0,.2,1)</code> و<code>.34,1.56,.64,1</code>.</li>
+      <li>stagger: الشخصان 150ms، الرقاقتان 150ms، الشرارات 50ms.</li>
+      <li>حركة ثانوية: هالة تنبض، شقّ الجدار يلمع، ظل أرضي يتنفس، فم يتحرك، رأس يومئ.</li>
+      <li>parallax: طبقتا ذرّات بسرعتين 22px/26px.</li>
+      <li>morph: ضوء يملأ الزجاج عبر <code>clip-path</code> عند العبور.</li>
+      <li>تزامن Web Speech عبر <code>runtime.js</code> (كلمة كل 350ms).</li>
+      <li>تشغيل/إيقاف، إعادة، سرعات 0.5×/1×/1.5×.</li>
+      <li>احترام <code>prefers-reduced-motion</code> و<code>?reduced=1</code>.</li>
+      <li>تعليقات عربية في كل قسم.</li>
+      <li>ملف مستقل: <code>animations/unit-10.js</code>.</li>
+    </ol>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-10.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-10.js";
+
+  // معاينة وضع تقليل الحركة: unit-10.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

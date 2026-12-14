@@ -1,0 +1,646 @@
+/* ==========================================================================
+   Lingua Motion — Demo Shell
+   واجهة تجريب المشاهد: توكنات التصميم، بطاقة المشغّل، وشبكة المعرض.
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  --blue: #2563EB;
+  --blue-ink: #1D4ED8;
+  --amber: #F59E0B;
+  --paper: #F8FAFC;
+  --ink: #1E293B;
+  --emerald: #10B981;
+  --red: #EF4444;
+
+  --surface: #FFFFFF;
+  --muted: color-mix(in srgb, var(--ink) 74%, #fff);
+  --line: color-mix(in srgb, var(--ink) 11%, transparent);
+  --soft: color-mix(in srgb, var(--blue) 8%, #fff);
+
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --r-xl: 26px;
+  --r-lg: 18px;
+  --r-md: 12px;
+
+  --font-en: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-ar: "Cairo", "Segoe UI", Tahoma, system-ui, sans-serif;
+}
+
+html, body { margin: 0; }
+
+body {
+  min-height: 100vh;
+  padding: 30px 16px 56px;
+  color: var(--ink);
+  font-family: var(--font-ar);
+  background:
+    radial-gradient(1100px 520px at 6% -12%, color-mix(in srgb, var(--blue) 13%, transparent), transparent 62%),
+    radial-gradient(900px 460px at 100% 0%, color-mix(in srgb, var(--amber) 15%, transparent), transparent 58%),
+    var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 540px; margin: 0 auto; }
+
+/* ------------------------------ رأس الصفحة ------------------------------ */
+
+.demo-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.demo-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-en);
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 11px;
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 800;
+  background: linear-gradient(140deg, var(--blue), #3B82F6);
+  box-shadow: 0 10px 20px -12px color-mix(in srgb, var(--blue) 70%, transparent);
+}
+
+.demo-nav { display: flex; flex-wrap: wrap; gap: 5px; }
+
+.demo-nav a {
+  display: inline-grid;
+  place-items: center;
+  min-width: 34px;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: var(--font-en);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 160ms var(--ease), background 160ms var(--ease), border-color 160ms var(--ease);
+}
+
+.demo-nav a:hover { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 32%, var(--line)); }
+
+.demo-nav a.is-on {
+  color: #fff;
+  background: var(--blue);
+  border-color: transparent;
+}
+
+/* ------------------------------ العنوان ------------------------------ */
+
+.demo-title { margin-bottom: 16px; }
+
+.demo-eyebrow {
+  margin: 0 0 6px;
+  font-family: var(--font-en);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.demo-title h1 {
+  margin: 0 0 6px;
+  font-size: clamp(1.35rem, 4.6vw, 1.7rem);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.demo-sub {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.demo-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+
+.demo-tags span {
+  padding: 4px 9px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--surface) 70%, transparent);
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+/* ------------------------------ بطاقة المشغّل ------------------------------ */
+
+.anim {
+  position: relative;
+  padding: 14px;
+  border-radius: var(--r-xl);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow:
+    0 26px 50px -34px color-mix(in srgb, var(--ink) 55%, transparent),
+    0 2px 6px -4px color-mix(in srgb, var(--ink) 22%, transparent);
+}
+
+.anim__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 2px 4px 11px;
+}
+
+.anim__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  max-width: calc(100% - 62px);
+  padding: 5px 10px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--blue) 9%, #fff);
+  color: var(--blue-ink);
+  font-size: 0.7rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.anim__kicker span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.anim__kicker svg { width: 13px; height: 13px; color: var(--amber); flex: none; }
+
+.anim__durat {
+  font-family: var(--font-en);
+  font-size: 0.66rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.anim__stage {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.anim__stage svg { display: block; width: 100%; height: 100%; }
+
+.anim__badge {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 10px;
+  padding: 5px 9px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--ink) 76%, transparent);
+  color: #fff;
+  font-size: 0.64rem;
+  font-weight: 700;
+  backdrop-filter: blur(6px);
+}
+
+.anim__reduced {
+  position: absolute;
+  bottom: 10px;
+  inset-inline-start: 10px;
+  padding: 4px 9px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--amber) 22%, #fff);
+  color: #92400E;
+  font-size: 0.62rem;
+  font-weight: 800;
+}
+
+/* طبقة الوميض السينمائي عند اللحظات الدرامية (تُحرَّك عبر cues) */
+.anim__flash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(60% 60% at 50% 45%, rgba(254, 243, 199, .85), rgba(245, 158, 11, .25) 55%, transparent 75%);
+}
+
+/* تلميح ترجمة الكلمة / العنصر التفاعلي */
+.anim__tip {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translate(-50%, 6px);
+  padding: 6px 13px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--ink) 88%, transparent);
+  color: #fff;
+  font-size: 0.74rem;
+  font-weight: 800;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+  pointer-events: none;
+  z-index: 4;
+}
+.anim__tip.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+/* هيكل تحميل وجيزة قبل أول رسم */
+.anim__loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: var(--r-lg);
+  background: color-mix(in srgb, var(--surface) 84%, transparent);
+  z-index: 5;
+}
+.anim__loading span {
+  width: min(46%, 220px);
+  height: 12px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--ink) 10%, #fff), color-mix(in srgb, var(--blue) 26%, #fff), color-mix(in srgb, var(--ink) 10%, #fff));
+}
+
+/* منطقة حية مخفية لقارئات الشاشة (اسم الكلمة النشطة) */
+.anim__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* عناصر داخل المشهد قابلة للنقر (hotspots): توهج خفيف عند المرور */
+.is-hotspot { cursor: pointer; }
+.is-hotspot:hover { filter: drop-shadow(0 0 5px rgba(245, 158, 11, .75)); }
+
+/* الوضع الخفيف (بيانات بطيئة): نخفي الجزيئات مهما كان مصدرها */
+.anim.is-lite [data-particles] { display: none !important; }
+
+/* وضع التركيز: المشهد وحده في تجربة غامرة */
+.anim.is-focus {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  overflow: auto;
+  background: var(--paper);
+  border-radius: 0;
+}
+.anim.is-focus .anim__stage { max-height: 68vh; margin-inline: auto; }
+.anim:fullscreen { background: var(--paper); overflow: auto; }
+.anim:fullscreen .anim__stage { max-height: 72vh; }
+
+/* ------------------------------ الترجمة ------------------------------ */
+
+.anim__caption { padding: 13px 4px 0; text-align: center; }
+
+.anim__sentence {
+  margin: 0;
+  font-family: var(--font-en);
+  font-size: clamp(1rem, 3.7vw, 1.22rem);
+  font-weight: 800;
+  line-height: 1.75;
+  letter-spacing: -0.01em;
+}
+
+.anim__word {
+  display: inline-block;
+  padding: 0 3px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:
+    color 180ms var(--ease),
+    background 180ms var(--ease),
+    transform 180ms var(--ease),
+    box-shadow 180ms var(--ease);
+}
+.anim__word:hover { background: color-mix(in srgb, var(--amber) 16%, #fff); }
+.anim__word.is-just {
+  color: #92400E;
+  background: color-mix(in srgb, var(--amber) 30%, #fff);
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--amber) 45%, transparent);
+}
+
+.anim__word.is-on {
+  color: var(--blue-ink);
+  background: color-mix(in srgb, var(--blue) 11%, #fff);
+  transform: translateY(-2px);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--blue) 32%, transparent);
+}
+
+.anim__translation {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ------------------------------ التقدّم ------------------------------ */
+
+.anim__bar {
+  position: relative;
+  height: 5px;
+  margin: 13px 4px 0;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--ink) 9%, #fff);
+  cursor: grab;
+  touch-action: none;
+}
+.anim__bar::after {
+  content: "";
+  position: absolute;
+  inset: -8px 0;
+}
+.anim__bar:active { cursor: grabbing; }
+
+.anim__bar i {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--blue), var(--amber));
+  transition: width 90ms linear;
+}
+
+/* ------------------------------ التحكم ------------------------------ */
+
+.anim__controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 2px 2px;
+}
+
+.anim__btn {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    transform 160ms var(--ease),
+    color 160ms var(--ease),
+    border-color 160ms var(--ease),
+    background 160ms var(--ease);
+}
+
+.anim__btn svg { width: 16px; height: 16px; }
+
+.anim__btn:hover { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 34%, var(--line)); transform: translateY(-1px); }
+.anim__btn:active { transform: scale(0.96); }
+
+.anim__btn--main {
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  border-color: transparent;
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 12px 22px -14px var(--blue);
+}
+
+.anim__btn--main:hover { color: #fff; background: var(--blue-ink); }
+
+.anim__btn--sound.is-off { color: var(--red); border-color: color-mix(in srgb, var(--red) 32%, var(--line)); }
+
+.anim__speeds {
+  display: flex;
+  gap: 2px;
+  margin-inline-start: auto;
+  padding: 3px;
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--ink) 5%, #fff);
+}
+
+.anim__speed {
+  padding: 5px 9px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-en);
+  font-size: 0.7rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: color 160ms var(--ease), background 160ms var(--ease), box-shadow 160ms var(--ease);
+}
+
+.anim__speed.is-on {
+  color: var(--blue-ink);
+  background: var(--surface);
+  box-shadow: 0 2px 7px -4px color-mix(in srgb, var(--ink) 40%, transparent);
+}
+
+.anim__hint {
+  margin: 9px 4px 0;
+  font-size: 0.66rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+:where(.anim__btn, .anim__speed, .anim__word, .anim__bar, .demo-nav a, .demo-card a):focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* ------------------------------ الملاحظات ------------------------------ */
+
+.demo-notes {
+  margin-top: 16px;
+  padding: 15px 17px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+}
+
+.demo-notes h2 {
+  margin: 0 0 9px;
+  font-size: 0.82rem;
+  letter-spacing: 0.01em;
+}
+
+.demo-notes ol,
+.demo-notes ul {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding-inline-start: 18px;
+  font-size: 0.76rem;
+  line-height: 1.85;
+  color: var(--muted);
+}
+
+.demo-notes li::marker { color: var(--blue); font-weight: 800; }
+.demo-notes b { color: var(--ink); font-weight: 800; }
+
+.demo-notes code {
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--ink) 6%, #fff);
+  color: var(--blue-ink);
+  font-family: var(--font-en);
+  font-size: 0.7rem;
+  font-weight: 700;
+  direction: ltr;
+  display: inline-block;
+}
+
+.demo-foot {
+  margin-top: 20px;
+  font-size: 0.68rem;
+  line-height: 1.8;
+  text-align: center;
+  color: var(--muted);
+}
+
+.demo-foot code {
+  font-family: var(--font-en);
+  font-size: 0.68rem;
+  direction: ltr;
+  display: inline-block;
+}
+
+/* ------------------------------ المعرض ------------------------------ */
+
+.demo-grid { display: grid; gap: 15px; }
+
+.demo-card {
+  overflow: hidden;
+  border-radius: var(--r-xl);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 22px 44px -36px color-mix(in srgb, var(--ink) 60%, transparent);
+  transition: transform 200ms var(--ease), box-shadow 200ms var(--ease);
+}
+
+.demo-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 28px 52px -34px color-mix(in srgb, var(--ink) 55%, transparent);
+}
+
+.demo-card a { display: block; color: inherit; text-decoration: none; }
+
+.thumb {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.thumb svg { display: block; width: 100%; height: 100%; }
+
+.thumb__num {
+  position: absolute;
+  top: 10px;
+  inset-inline-start: 10px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ink) 72%, transparent);
+  color: #fff;
+  font-family: var(--font-en);
+  font-size: 0.7rem;
+  font-weight: 800;
+  backdrop-filter: blur(6px);
+}
+
+.thumb__kicker {
+  position: absolute;
+  bottom: 10px;
+  inset-inline-start: 10px;
+  padding: 4px 9px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  color: var(--blue-ink);
+  font-size: 0.62rem;
+  font-weight: 800;
+  backdrop-filter: blur(6px);
+}
+
+.demo-card__body { padding: 12px 15px 15px; }
+
+.demo-card__body h2 {
+  margin: 0 0 3px;
+  direction: ltr;
+  text-align: right;
+  font-family: var(--font-en);
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.demo-card__body p {
+  margin: 0;
+  font-size: 0.74rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.demo-card__file {
+  display: inline-block;
+  margin-top: 8px;
+  font-family: var(--font-en);
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--blue-ink);
+  direction: ltr;
+}
+
+/* ------------------------------ شاشات ضيقة ------------------------------ */
+
+@media (max-width: 430px) {
+  .demo-head { gap: 10px; }
+  .demo-nav { gap: 3px; }
+  .demo-nav a {
+    min-width: 27px;
+    height: 30px;
+    padding: 0 4px;
+    font-size: 0.68rem;
+  }
+}
+
+/* ------------------------------ تقليل الحركة ------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  .demo-card,
+  .anim__word,
+  .anim__btn,
+  .demo-nav a,
+  .anim__speed,
+  .anim__bar i {
+    transition: none;
+  }
+  .demo-card:hover { transform: none; }
+}

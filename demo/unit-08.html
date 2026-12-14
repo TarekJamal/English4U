@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لقاعدة Passive Voice: مكبس آلي يختم طرداً ساكناً، والفاعل البشري غائب. الشيء يحدث للموضوع لا بفعله."/>
+<title>Unit 08 · Passive Voice — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a href="unit-04.html">04</a>
+      <a href="unit-05.html">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a class="is-on" href="unit-08.html" aria-current="page">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a href="unit-11.html">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Passive Voice</p>
+    <h1>خُتم الطرد بواسطة آلة</h1>
+    <p class="demo-sub">الصندوق لا يتحرك خطوة واحدة، ومع ذلك يتغير: المكبس ينزل عليه ويطبع <b>V3</b>. سترة العمل معلّقة بلا عامل، والبطاقة المعلّقة تقول <b>by a machine</b>. هذا هو المبني للمجهول: الموضوع يتلقى الفعل، والفاعل قد يُذكر متأخراً أو يُحذف.</p>
+    <div class="demo-tags">
+      <span>subject stays still</span>
+      <span>impact squash</span>
+      <span>clip-path seal</span>
+      <span>swing tag</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.05–0.65</b> — إطار المكبس يهبط، ثم الصندوق يظهر بعده بـ200ms؛ المصباح يخفق والسترة تتمايل.</li>
+      <li><b>0.95–1.95</b> — المكبس يتردد 5px لأعلى ثم ينزل 44px ويضرب سطح الصندوق.</li>
+      <li><b>1.85–2.60</b> — وميض، موجة صدمة، انضغاط الصندوق رأسياً، وخمس شرارات تتباعد.</li>
+      <li><b>1.98–2.48</b> — ختم V3 يظهر من شقّ رفيع إلى مربع كامل بـ<code>clip-path</code>، ثم يدور ببريق ارتدادي.</li>
+      <li><b>2.30–4.55</b> — بطاقة <b>by a machine</b> تدخل وتتأرجح، والمكبس يرتفع، وإطار أزرق يلفت النظر إلى الموضوع مرتين.</li>
+      <li><b>3.40–5.00</b> — الآلة تعمل: بخار، مصباح، سترة، وبطاقة — بينما الصندوق ثابت تماماً.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>ثبات الصندوق هو الرسالة: كل الحركة حوله، ولا توجد أي keyframe تحرّكه أفقياً.</li>
+      <li>الختم يحمل <b>V3</b> لا كلمة عشوائية: الأثر البصري نفسه يشرح تركيب المبني للمجهول.</li>
+      <li>غياب العامل مقصود: سترة معلّقة وضوء بلا ظل بشري، ثم بطاقة تُسمّي الفاعل آلة.</li>
+      <li>الضربة تُقرأ من ثلاث طبقات متزامنة: وميض + حلقة + انضغاط — بدل حركة واحدة مسطحة.</li>
+      <li>البطاقة على طبقة داخلية منفصلة حتى لا يتعارض دخولها مع تأرجحها.</li>
+    </ul>
+  </section>
+
+  <section class="demo-notes">
+    <h2>تحقق من المعايير الاثني عشر</h2>
+    <ol>
+      <li>SVG بالكود فقط — لا صور ولا مكتبات.</li>
+      <li>transform + opacity فقط، مع clip-path للختم.</li>
+      <li>easing: <code>cubic-bezier(.4,0,.2,1)</code> و<code>.34,1.56,.64,1</code>.</li>
+      <li>stagger: الإطار/الصندوق 200ms، البخار 150ms، الشرارات 50ms.</li>
+      <li>حركة ثانوية: سترة، مصباح، كوابل، مؤشر أحمر، بطاقة تتأرجح.</li>
+      <li>parallax: طبقتا ضباب بسرعتين 34px/28px.</li>
+      <li>morph: ختم V3 يتمدد بـ clip-path من شقّ إلى مربع.</li>
+      <li>تزامن Web Speech عبر <code>runtime.js</code> (كلمة كل 350ms).</li>
+      <li>تشغيل/إيقاف، إعادة، سرعات 0.5×/1×/1.5×.</li>
+      <li>احترام <code>prefers-reduced-motion</code> و<code>?reduced=1</code>.</li>
+      <li>تعليقات عربية في كل قسم.</li>
+      <li>ملف مستقل: <code>animations/unit-08.js</code>.</li>
+    </ol>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-08.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-08.js";
+
+  // معاينة وضع تقليل الحركة: unit-08.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

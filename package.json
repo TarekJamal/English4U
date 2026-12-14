@@ -1,0 +1,14 @@
+{
+  "name": "lingua-grammar-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lingua — تطبيق PWA لتعليم قواعد الإنجليزية، يعمل دون إنترنت بالكامل.",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/serve.mjs 4173",
+    "start": "node tools/serve.mjs 4173",
+    "icons": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/make-icons.ps1"
+  },
+  "keywords": ["pwa", "english", "grammar", "offline", "education"],
+  "license": "MIT"
+}

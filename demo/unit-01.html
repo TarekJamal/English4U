@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لقاعدة Present Simple: شروق الشمس، ظل يميل، ويد ترتفع — بـ transform وopacity فقط."/>
+<title>Unit 01 · Present Simple — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a class="is-on" href="unit-01.html" aria-current="page">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a href="unit-04.html">04</a>
+      <a href="unit-05.html">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a href="unit-11.html">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Present Simple</p>
+    <h1>الشمس تشرق كل يوم</h1>
+    <p class="demo-sub">روتين يومي: الشمس تصعد، الظل يميل بعيداً عنها، واليد ترتفع. كل الحركة على <b>transform</b> و<b>opacity</b> فقط، مع مورف سماء واحد.</p>
+    <div class="demo-tags">
+      <span>5 ثواني</span>
+      <span>كلمة كل 350ms</span>
+      <span>path morph</span>
+      <span>parallax</span>
+      <span>secondary motion</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.00–0.30</b> — سكون فجر: النجوم تخفت تدريجياً وسماء النهار تصعد من الأفق بـ <code>clip-path</code>.</li>
+      <li><b>0.30–2.50</b> — الشمس تصعد 150px بـ <code>transform</code>، وهالة الشمس تنبض كحركة ثانوية.</li>
+      <li><b>1.05–2.55</b> — الذراع: <code>anticipation</code> 12° → رفع 122° بارتداد → <code>follow-through</code>، والشعر يتأخر عنها.</li>
+      <li><b>1.10–3.00</b> — الظل يميل 9px ويتمدد 1.18× عكس اتجاه الشمس.</li>
+      <li><b>2.20–4.60</b> — طائرتان تعبران بإزاحة 160ms، والعشب يتمايل بدورة بديلة.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>الشمس تشرق من <b>اليسار</b> حتى يتحرك الظل يميناً، فيقرأ المشهد «ضوء جديد» بلا نص.</li>
+      <li>سماء النهار تُكشف بمضلع من 4 نقاط: <code>polygon</code> نفسه بعدد نقاط ثابت => مورف آمن بلا مكتبات.</li>
+      <li>رفع اليد يبدأ بعد شروق الشمس بـ 0.75s حتى لا تتنافس الحركتان على الانتباه.</li>
+    </ul>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-01.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-01.js";
+
+  // معاينة وضع تقليل الحركة: unit-01.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

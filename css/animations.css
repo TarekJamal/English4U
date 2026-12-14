@@ -1,0 +1,288 @@
+/* ==========================================================================
+   Lingua — Animation Library
+   animations.css : كل الـ keyframes المستخدمة في التطبيق + أدوات الأنيميشن
+   مكتوبة يدوياً، كلها تعتمد على transform/opacity لضمان 60fps
+   ========================================================================== */
+
+/* ------------------------------ 1) أساسيات الظهور ------------------------------ */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translate3d(0, 14px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes fade-down {
+  from { opacity: 0; transform: translate3d(0, -12px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pop-in {
+  0%   { opacity: 0; transform: scale(0.6); }
+  60%  { opacity: 1; transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slide-in-start {
+  from { opacity: 0; transform: translate3d(var(--dx, 32px), 0, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* دخول الصفحات (متوافق مع RTL عبر --dx) */
+.page-enter {
+  animation: page-in var(--t-base) var(--ease-out) both;
+}
+@keyframes page-in {
+  from { opacity: 0; transform: translate3d(var(--page-dx, 18px), 0, 0) scale(0.995); }
+  to   { opacity: 1; transform: none; }
+}
+
+.page-leave {
+  animation: page-out 160ms var(--ease-in-out) both;
+}
+@keyframes page-out {
+  from { opacity: 1; transform: none; }
+  to   { opacity: 0; transform: translate3d(calc(var(--page-dx, 18px) * -0.6), 0, 0) scale(0.995); }
+}
+
+/* ------------------------------ 2) Splash / الشعار ------------------------------ */
+@keyframes logo-draw {
+  from { stroke-dashoffset: var(--len, 320); }
+  to   { stroke-dashoffset: 0; }
+}
+
+@keyframes logo-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-7px) rotate(-1.5deg); }
+}
+
+@keyframes logo-glow {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50%      { opacity: 0.75; transform: scale(1.12); }
+}
+
+@keyframes orbit {
+  from { transform: rotate(0deg) translateX(var(--orbit-r, 46px)) rotate(0deg); }
+  to   { transform: rotate(360deg) translateX(var(--orbit-r, 46px)) rotate(-360deg); }
+}
+
+@keyframes shimmer-line {
+  0%   { transform: translateX(-120%); }
+  100% { transform: translateX(220%); }
+}
+
+@keyframes splash-out {
+  0%   { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.04); visibility: hidden; }
+}
+
+/* ------------------------------ 3) حالات التفاعل ------------------------------ */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  15% { transform: translateX(-8px) rotate(-0.6deg); }
+  30% { transform: translateX(7px) rotate(0.5deg); }
+  45% { transform: translateX(-5px); }
+  60% { transform: translateX(4px); }
+  80% { transform: translateX(-2px); }
+}
+
+@keyframes pulse-success {
+  0%   { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.55); }
+  70%  { box-shadow: 0 0 0 16px rgba(5, 150, 105, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0); }
+}
+
+@keyframes pulse-danger {
+  0%   { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.5); }
+  70%  { box-shadow: 0 0 0 14px rgba(220, 38, 38, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0); }
+}
+
+@keyframes tap-scale {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(0.94); }
+  100% { transform: scale(1); }
+}
+
+@keyframes ring-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50%      { transform: translateY(-6px) rotate(2deg); }
+}
+
+@keyframes blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96%           { transform: scaleY(0.15); }
+}
+
+/* ------------------------------ 4) Skeleton ------------------------------ */
+@keyframes skeleton-wave {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ------------------------------ 5) Confetti ------------------------------ */
+@keyframes confetti-fall {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, -12px, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--cx, 0px), var(--cy, 160px), 0) rotate(var(--cr, 540deg)) scale(0.7);
+  }
+}
+
+/* ------------------------------ 6) قوائم وحركات واجهة ------------------------------ */
+@keyframes toast-in {
+  from { opacity: 0; transform: translate3d(0, 18px, 0) scale(0.97); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes toast-out {
+  from { opacity: 1; transform: none; }
+  to   { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.96); }
+}
+
+@keyframes sheet-up {
+  from { transform: translate3d(0, 100%, 0); }
+  to   { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes backdrop-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes progress-fill {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+@keyframes count-tick {
+  from { transform: translateY(38%); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes glow-sweep {
+  0%   { transform: translateX(-60%) skewX(-18deg); opacity: 0; }
+  35%  { opacity: 0.55; }
+  100% { transform: translateX(160%) skewX(-18deg); opacity: 0; }
+}
+
+/* ------------------------------ 7) أنيميشن SVG التعليمي ------------------------------ */
+@keyframes sun-rise {
+  0%   { transform: translateY(46px); opacity: 0; }
+  25%  { opacity: 1; }
+  55%  { transform: translateY(-6px); }
+  75%  { transform: translateY(-6px); }
+  100% { transform: translateY(44px); opacity: 0; }
+}
+
+@keyframes ray-pulse {
+  0%, 100% { opacity: 0.35; transform: scale(0.9); }
+  50%      { opacity: 1; transform: scale(1.05); }
+}
+
+@keyframes dash-move {
+  to { stroke-dashoffset: -100; }
+}
+
+@keyframes walk-cycle {
+  0%, 100% { transform: rotate(22deg); }
+  50%      { transform: rotate(-22deg); }
+}
+
+@keyframes body-bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-3px); }
+}
+
+@keyframes word-reveal {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes arrow-travel {
+  0%   { transform: translateX(-18px); opacity: 0; }
+  30%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { transform: translateX(52px); opacity: 0; }
+}
+
+@keyframes bar-grow {
+  from { transform: scaleY(0.08); }
+  to   { transform: scaleY(1); }
+}
+
+/* ------------------------------ 8) أدوات ------------------------------ */
+.anim-fade-in  { animation: fade-in var(--t-base) var(--ease-out) both; }
+.anim-fade-up  { animation: fade-up var(--t-slow) var(--ease-out) both; }
+.anim-scale-in { animation: scale-in var(--t-base) var(--ease-spring) both; }
+.anim-pop      { animation: pop-in 420ms var(--ease-spring) both; }
+.anim-float    { animation: float-y 4.5s var(--ease-in-out) infinite; }
+.anim-bob      { animation: bob 3.6s var(--ease-in-out) infinite; }
+.anim-spin     { animation: ring-spin 900ms linear infinite; }
+.anim-shake    { animation: shake 460ms var(--ease-in-out) both; }
+.anim-pulse-ok { animation: pulse-success 1s ease-out 1; }
+.anim-pulse-no { animation: pulse-danger 0.9s ease-out 1; }
+
+/* تأخير متدرّج للعناصر */
+.stagger > * {
+  animation: fade-up var(--t-slow) var(--ease-out) both;
+}
+.stagger > *:nth-child(1) { animation-delay: 20ms; }
+.stagger > *:nth-child(2) { animation-delay: 70ms; }
+.stagger > *:nth-child(3) { animation-delay: 120ms; }
+.stagger > *:nth-child(4) { animation-delay: 170ms; }
+.stagger > *:nth-child(5) { animation-delay: 220ms; }
+.stagger > *:nth-child(6) { animation-delay: 270ms; }
+.stagger > *:nth-child(7) { animation-delay: 320ms; }
+.stagger > *:nth-child(8) { animation-delay: 370ms; }
+
+/* ظهور عند التمرير */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 620ms var(--ease-out), transform 620ms var(--ease-out);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+}
+
+/* Ripple للضغط */
+.ripple-host {
+  position: relative;
+  overflow: hidden;
+}
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  background: currentColor;
+  opacity: 0.22;
+  pointer-events: none;
+  animation: ripple-expand 620ms var(--ease-out) forwards;
+}
+@keyframes ripple-expand {
+  to { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+}

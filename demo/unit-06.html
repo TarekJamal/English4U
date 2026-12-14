@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لقاعدة Future Simple: طائرة ورقية تعبر بوابة مضيئة نحو فجر جديد، لكن ما يقرر المستقبل هو will."/>
+<title>Unit 06 · Future Simple — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a href="unit-04.html">04</a>
+      <a href="unit-05.html">05</a>
+      <a class="is-on" href="unit-06.html" aria-current="page">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a href="unit-11.html">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Future Simple</p>
+    <h1>سأحاول مرة أخرى غداً</h1>
+    <p class="demo-sub">الطائرة الورقية تبدأ من يد قريبة، وتعبر بوابة مضيئة، وتكمل صعودها نحو فجر جديد. المسار المتقطّع على الأرض ولافتة <b>TOMORROW</b> يقولان إن الوجهة ليست هنا. <b>will</b> هو القرار، لا التنبؤ.</p>
+    <div class="demo-tags">
+      <span>windup → launch</span>
+      <span>gate crossing</span>
+      <span>stagger 150ms</span>
+      <span>trail dots</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.30–1.60</b> — النجوم تنطفئ، الأفق يتوهّج، والشمس تنبض خلف قوس البوابة.</li>
+      <li><b>0.55–1.85</b> — ست علامات على الأرض تظهر بإزاحة 150ms تقود العين إلى البوابة.</li>
+      <li><b>0.30–1.45</b> — الذراع تتراجع إلى 148° ثم تطلق إلى 250° مع ارتداد، والجسم يميل ردّ فعل.</li>
+      <li><b>0.80–4.10</b> — الطائرة تصعد بقوس: تدخل فتحة البوابة عند 1.77s، تُحجب لحظة خلف الإطار، ثم تخرج عند 3.15s نحو 331,82.</li>
+      <li><b>1.10–4.18</b> — سبع نقاط ذيل تظهر خلفها بالترتيب، والبوابة تنبض عند الدخول والخروج.</li>
+      <li><b>3.15–5.00</b> — اللافتة تتمايل واليراعات تضيء في الجانب المستقبلي من المشهد.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>الطائرة تُرسم <b>خلف إطار البوابة</b> عمداً: العبور يُقرأ من الاحتجاب الجزئي، وليس من مجرد المرور أمام شكل.</li>
+      <li>سماء الفجر متدرّجة من <code>#1E293B</code> إلى <code>#F59E0B</code>؛ لا لون خارج التوكنات الستة إلا تدرّجاتها.</li>
+      <li>المسار على الأرض ليس خطاً واحداً متحركاً بـ dashoffset (مكلف)، بل ست علامات مستقلة تتوالى — نفس المعنى بتكلفة أقل.</li>
+      <li>بعد العبور تظهر اليراعات فقط: حركة جديدة تعني مكاناً/زماناً جديداً.</li>
+    </ul>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-06.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-06.js";
+
+  // معاينة وضع تقليل الحركة: unit-06.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

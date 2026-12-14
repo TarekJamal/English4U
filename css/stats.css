@@ -1,0 +1,368 @@
+/* ==========================================================================
+   Lingua — Stats
+   لوحة المستوى، مخطط SVG يدوي، خريطة حرارة، تقدّم الأقسام، الشارات، البطاقات
+   ========================================================================== */
+
+.stats-page { max-width: 780px; }
+
+/* ------------------------------ البطل ------------------------------ */
+.stats-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 22px 20px 20px;
+}
+.stats-hero__skel { position: relative; }
+.stats-hero__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.stats-hero .hero-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: var(--r-pill);
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+.stats-hero .hero-chip svg { width: 14px; height: 14px; }
+.stats-hero__level {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.72);
+}
+.stats-hero__level b { font-size: 1.15rem; font-weight: 900; color: #fff; }
+.stats-hero__title {
+  position: relative;
+  margin-block-start: 10px;
+  font-size: clamp(1.6rem, 6vw, 2.1rem);
+  letter-spacing: -0.03em;
+}
+.stats-hero__sub {
+  position: relative;
+  margin-block-start: 2px;
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+.stats-xp {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  margin-block-start: 16px;
+  max-width: 340px;
+}
+.stats-xp__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+}
+.stats-hero__chips {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-block-start: 15px;
+}
+.stats-hero__chips a.cards-chip:hover { background: rgba(255, 255, 255, 0.22); color: #fff; }
+.stats-hero__art {
+  position: absolute;
+  inset-inline-end: 6px;
+  bottom: 6px;
+  width: 138px;
+  height: 120px;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.stats-tiles { margin-block-start: 14px; }
+.stats-tiles .stat-card { padding: 12px 8px; }
+.stats-tiles .stat-card b { font-size: 1.14rem; }
+.stats-tiles .stat-card small { font-size: 0.64rem; line-height: 1.3; }
+
+/* ------------------------------ الألواح ------------------------------ */
+.stats-panel {
+  margin-block-start: 18px;
+  padding: 16px 16px 14px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-1);
+}
+.stats-panel__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-block-end: 10px;
+}
+.stats-panel__head h2 { font-size: 0.98rem; }
+.stats-panel__head p { font-size: 0.75rem; color: var(--muted); margin-block-start: 2px; }
+.stats-panel__head .chip { flex: none; }
+
+/* المخطط */
+.stats-chart { position: relative; }
+.stats-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--font-arabic);
+}
+html[lang="en"] .stats-svg { font-family: var(--font-latin); }
+.chart-grid { stroke: var(--border); stroke-width: 1; stroke-dasharray: 2 5; opacity: 0.8; }
+.chart-baseline { stroke: var(--border-strong); stroke-width: 1.6; fill: none; stroke-linecap: round; }
+.chart-bar {
+  fill: url(#statsBarGrad);
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: bar-grow 680ms var(--ease-out) both;
+}
+.chart-bar.is-empty {
+  fill: var(--surface-2);
+  animation: none;
+}
+.chart-dot { fill: var(--accent); }
+.chart-val {
+  fill: var(--muted);
+  font-size: 9px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.chart-day {
+  fill: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+}
+.chart-day.is-today { fill: var(--primary); font-weight: 900; }
+.chart-col.is-today .chart-bar { fill: url(#statsBarGrad); }
+.chart-goal {
+  stroke: var(--accent);
+  stroke-width: 1.3;
+  stroke-dasharray: 5 5;
+  opacity: 0.8;
+}
+.chart-goal-label {
+  fill: var(--accent-strong);
+  font-size: 8.5px;
+  font-weight: 800;
+}
+@keyframes bar-grow {
+  from { transform: scaleY(0.02); opacity: 0; }
+  to { transform: scaleY(1); opacity: 1; }
+}
+.stats-chart__note {
+  margin-block-start: 6px;
+  font-size: 0.72rem;
+  color: var(--faint);
+  text-align: center;
+}
+
+/* خريطة الحرارة */
+.heat-head {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  margin-block-end: 5px;
+  color: var(--faint);
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-align: center;
+}
+.heat-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+}
+.heat-cell {
+  aspect-ratio: 1;
+  border-radius: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  animation: heat-in 360ms var(--ease-out) both;
+  animation-delay: var(--d, 0ms);
+}
+.heat-cell.l1 { background: color-mix(in srgb, var(--primary) 20%, var(--surface)); border-color: color-mix(in srgb, var(--primary) 18%, var(--border)); }
+.heat-cell.l2 { background: color-mix(in srgb, var(--primary) 40%, var(--surface)); border-color: color-mix(in srgb, var(--primary) 32%, var(--border)); }
+.heat-cell.l3 { background: color-mix(in srgb, var(--primary) 62%, var(--surface)); border-color: color-mix(in srgb, var(--primary) 50%, var(--border)); }
+.heat-cell.l4 { background: var(--primary); border-color: var(--primary-strong); box-shadow: 0 0 10px -2px color-mix(in srgb, var(--primary) 60%, transparent); }
+@keyframes heat-in {
+  from { opacity: 0; transform: scale(0.6); }
+  to { opacity: 1; transform: scale(1); }
+}
+.heat-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  margin-block-start: 9px;
+  font-size: 0.66rem;
+  color: var(--faint);
+}
+.heat-legend i {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+.heat-legend i.l1 { background: color-mix(in srgb, var(--primary) 20%, var(--surface)); }
+.heat-legend i.l2 { background: color-mix(in srgb, var(--primary) 40%, var(--surface)); }
+.heat-legend i.l3 { background: color-mix(in srgb, var(--primary) 62%, var(--surface)); }
+.heat-legend i.l4 { background: var(--primary); border-color: var(--primary-strong); }
+
+/* ------------------------------ الأقسام ------------------------------ */
+.stats-sections { padding: 6px 8px; }
+.stats-section {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 8px;
+  border-radius: var(--r-sm);
+  color: var(--text);
+  border-block-end: 1px solid var(--border);
+  transition: background-color var(--t-fast) ease;
+}
+.stats-section:last-child { border-block-end: 0; }
+.stats-section:hover { background: var(--surface-2); color: var(--text); }
+.stats-section__ico {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  color: var(--c);
+}
+.stats-section__ico svg { width: 18px; height: 18px; }
+.stats-section__body { flex: 1; min-width: 0; display: grid; gap: 5px; }
+.stats-section__top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.stats-section__top b { font-size: 0.86rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stats-section__top small { font-size: 0.68rem; font-weight: 800; color: var(--muted); }
+.stats-section__meta { font-size: 0.66rem; color: var(--faint); }
+.stats-section__chev { flex: none; color: var(--faint); }
+.stats-section__chev svg { width: 15px; height: 15px; }
+[dir="rtl"] .stats-section__chev svg { transform: scaleX(-1); }
+
+/* ------------------------------ الشارات ------------------------------ */
+.stats-badges {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+.stats-badge {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 12px 6px 10px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+  transition: transform var(--t-fast) var(--ease-spring), border-color var(--t-fast) ease, box-shadow var(--t-base) ease;
+}
+.stats-badge:hover { transform: translateY(-2px); box-shadow: var(--shadow-1); }
+.stats-badge__ico {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  background: var(--bg);
+  color: var(--faint);
+  transition: background-color var(--t-base) ease, color var(--t-base) ease;
+}
+.stats-badge__ico svg { width: 20px; height: 20px; }
+.stats-badge b { font-size: 0.68rem; font-weight: 750; line-height: 1.25; }
+.stats-badge small { font-size: 0.58rem; color: var(--faint); font-weight: 700; }
+.stats-badge.is-on { border-color: color-mix(in srgb, var(--c) 30%, var(--border)); }
+.stats-badge.is-on .stats-badge__ico { background: var(--bg); color: var(--c); }
+.stats-badge.is-locked { opacity: 0.55; }
+.stats-badge.is-locked:hover { opacity: 0.8; }
+
+.stats-badge-sheet {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding-block: 8px;
+}
+.stats-badge-sheet__ico {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: var(--bg);
+  color: var(--c);
+}
+.stats-badge-sheet__ico svg { width: 30px; height: 30px; }
+
+/* ------------------------------ البطاقات ------------------------------ */
+.stats-cards__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.stats-cards__top h2 { font-size: 0.98rem; }
+.stats-cards__top p { font-size: 0.74rem; color: var(--muted); margin-block-start: 2px; }
+.stats-stack {
+  display: flex;
+  height: 12px;
+  border-radius: 99px;
+  overflow: hidden;
+  background: var(--surface-2);
+  margin-block-start: 14px;
+}
+.stats-stack i { display: block; height: 100%; transition: width 900ms var(--ease-out); }
+.stats-stack__new { background: var(--info); }
+.stats-stack__learn { background: var(--accent); }
+.stats-stack__mature { background: var(--success); }
+.stats-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block-start: 9px;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+.stats-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.stats-legend i { width: 8px; height: 8px; border-radius: 50%; }
+.stats-legend b { color: var(--text-2); font-weight: 800; }
+.stats-cards__foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-block-start: 13px;
+}
+.stats-cards__foot .link {
+  margin-inline-start: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+.stats-cards__foot .link svg { width: 14px; height: 14px; }
+[dir="rtl"] .stats-cards__foot .link svg { transform: scaleX(-1); }
+
+/* ------------------------------ موبايل ------------------------------ */
+@media (max-width: 560px) {
+  .stats-hero__art { width: 100px; height: 92px; opacity: 0.45; }
+  .stats-hero { padding: 18px 16px; }
+  .stats-tiles { grid-template-columns: repeat(2, 1fr); }
+  .stats-badges { grid-template-columns: repeat(3, 1fr); }
+  .stats-panel { padding: 14px 12px 12px; }
+}
+@media (max-width: 380px) {
+  .stats-badges { grid-template-columns: repeat(2, 1fr); }
+}

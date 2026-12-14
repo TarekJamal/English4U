@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك للتعريف والتنكير: تفاحة تهبط تحت ضوء واسع بلافتة an apple، ثم يضيق الضوء وتنقلب اللافتة إلى the apple."/>
+<title>Unit 11 · Articles — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a href="unit-04.html">04</a>
+      <a href="unit-05.html">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a class="is-on" href="unit-11.html" aria-current="page">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Articles</p>
+    <h1>تفاحة نكرة تصبح معروفة</h1>
+    <p class="demo-sub">التفاحة تهبط على قاعدة العرض تحت ضوء واسع، ولافتتها تقول <b>an apple</b> — واحدة من كثير. حين يضيق الضوء عليها وحدها تختفي التفاحات الشبحية حولها وتنقلب اللافتة إلى <b>the apple</b>. على الرفّ الأيسر كوب يبقى <b>a cup</b> لأنه خارج الموضوع.</p>
+    <div class="demo-tags">
+      <span>an → the</span>
+      <span>tag flip</span>
+      <span>clip-path light morph</span>
+      <span>stagger 150ms</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.05–0.80</b> — القاعدة والرفّ يدخلان بإزاحة 150ms، والكوب يظهر ثم يخفت عند 2.35s لأنه ليس موضوع الكلام.</li>
+      <li><b>0.42–1.37</b> — التفاحة تهبط 56px، تنضغط عند اللمس (1.29s) وترتد مرتين ثم تستقر؛ حلقة هبوط و3 ذرّات غبار.</li>
+      <li><b>0.80–2.20</b> — لافتة <b>an apple</b> تظهر وتتأرجح ±2.4° أربع مرات، ثم تنطبق على حرفها.</li>
+      <li><b>1.85–2.55</b> — مخروط الضوء يضيق حول التفاحة بمورف <code>clip-path</code>، والهالة الذهبية تتوهّج.</li>
+      <li><b>2.00–2.75</b> — التفاحات الشبحية الثلاثة تختفي بإزاحة 150ms: صار المقصود واحداً محدداً.</li>
+      <li><b>2.05–2.65</b> — لافتة <b>the apple</b> تنقلب للظهور بحركة spring، وحلقة اختيار ذهبية تنبض مرتين.</li>
+      <li><b>2.30–3.50</b> — إصبع من اليمين يشير إلى التفاحة ويرتد، ولمعان يمرّ عليها، ثم وميض القاعدة.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>اللافتة المعلّقة هي الترجمة الحرفية للتعريف: الاسم نفسه، لكن اللافتة تتغيّر من نكرة إلى معرّفة.</li>
+      <li>التفاحات الشبحية تمثّل «one of many»؛ اختفاؤها لحظة تضييق الضوء يجعل <b>the</b> حدثاً مرئياً لا قاعدة مكتوبة.</li>
+      <li>الكوب على الرفّ يبقى خارج الشعاع: نستخدم <b>a</b> مع المذكور أول مرة ولا نضيء عليه.</li>
+      <li>الهبوط بارتداد يعطي التفاحة وزناً ويشرح لماذا صارت مركز الاهتمام.</li>
+      <li>الضوء يضيق بدل أن تتحرك الكاميرا: اقتصاد في الحركة ووضوح في المعنى.</li>
+      <li>الأزرق للتنكير والكهرماني للتعريف في كل المشهد: اللافتتان، والكوب، وحلقة الاختيار.</li>
+    </ul>
+  </section>
+
+  <section class="demo-notes">
+    <h2>تحقق من المعايير الاثني عشر</h2>
+    <ol>
+      <li>SVG بالكود فقط — لا صور ولا مكتبات.</li>
+      <li>transform + opacity فقط، مع clip-path للضوء واللمعان.</li>
+      <li>easing: <code>cubic-bezier(.4,0,.2,1)</code> و<code>.34,1.56,.64,1</code>.</li>
+      <li>stagger: القاعدة/الرفّ 150ms، الشبح 150ms، الغبار 40ms.</li>
+      <li>حركة ثانوية: مصباح يتمايل، ضوء يتنفس، لافتة تتأرجح، ظل يتّسع، قاعدة تلمع.</li>
+      <li>parallax: طبقتا ذرّات بسرعتين 20px/24px.</li>
+      <li>morph: مخروط الضوء يضيق بـ <code>clip-path</code>.</li>
+      <li>تزامن Web Speech عبر <code>runtime.js</code> (كلمة كل 350ms).</li>
+      <li>تشغيل/إيقاف، إعادة، سرعات 0.5×/1×/1.5×.</li>
+      <li>احترام <code>prefers-reduced-motion</code> و<code>?reduced=1</code>.</li>
+      <li>تعليقات عربية في كل قسم.</li>
+      <li>ملف مستقل: <code>animations/unit-11.js</code>.</li>
+    </ol>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-11.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-11.js";
+
+  // معاينة وضع تقليل الحركة: unit-11.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

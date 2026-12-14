@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لقاعدة Present Perfect: نافذة تُفتح بالماضي، وضوء وستارة ونبات يتحركون الآن، وشريط زمني من PAST إلى NOW."/>
+<title>Unit 04 · Present Perfect — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a class="is-on" href="unit-04.html" aria-current="page">04</a>
+      <a href="unit-05.html">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a href="unit-11.html">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Present Perfect</p>
+    <h1>فتحت النافذة والهواء ما زال يدخل</h1>
+    <p class="demo-sub">الفعل انتهى في الماضي، لكن نتيجته هي التي نراها الآن: نافذة منزلقة تنفتح، شعاع ضوء يتمدد، وستارة وأوراق ونبات لا تتوقف عن الحركة حتى آخر إطار. شريط <b>PAST → NOW</b> يثبت أن الأثر يخصّ اللحظة الحالية.</p>
+    <div class="demo-tags">
+      <span>past → now</span>
+      <span>result in the present</span>
+      <span>stagger 150ms</span>
+      <span>clip / beam</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.10–2.50</b> — الذراع تتردّد ثم تسحب: <code>rotate</code> إلى 126° مع ارتداد، تثبت عند 120°، ثم تعود إلى الجانب بعد الإفلات.</li>
+      <li><b>0.25–2.25</b> — شريط الزمن يمتلئ من <b>PAST</b> إلى <b>NOW</b> والقرص يصل عند 2.25s تماماً.</li>
+      <li><b>0.70–1.50</b> — اللوح المنزلق يتراجع 64px، فيدخل الضوء ويتمدد الشعاع بـ <code>scaleY</code>.</li>
+      <li><b>1.00–5.00</b> — النتيجة مستمرة: ستارة تتأرجح، أوراق ترفرف، نبات يهتز، وغبار يعلو في الضوء.</li>
+      <li><b>2.10–5.00</b> — هالة <b>NOW</b> تنبض حول النافذة: الأثر ما زال حياً.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>الفعل الماضي يُروى بحركة <b>واحدة تنتهي</b> (سحب اللوح)، والنتيجة بحركة <b>لا تنتهي</b> — هذا هو Present Perfect بصرياً.</li>
+      <li>شريط PAST → NOW ليس زينة: هو الفرق بين Past Simple (نقطة توقفت) وPresent Perfect (خط يصل إلى الآن).</li>
+      <li>كل الحركة <code>transform/opacity</code>؛ لا يتغيّر أي مسار <code>d</code> أثناء التشغيل.</li>
+      <li>الألوان الستة فقط، والظلال من تدرجاتها؛ التباين داخل المشهد مدروس للوضعين الفاتح والمظلم.</li>
+    </ul>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-04.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-04.js";
+
+  // معاينة وضع تقليل الحركة: unit-04.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

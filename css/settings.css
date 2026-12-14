@@ -1,0 +1,196 @@
+/* ==========================================================================
+   Lingua — Settings
+   بطاقات الإعدادات، منتقي المظهر، أهداف اليوم، شريط السرعة، إجراءات البيانات
+   ========================================================================== */
+
+.settings-page { max-width: 720px; }
+
+.set-card {
+  padding: 8px 18px 14px;
+  margin-block-start: 12px;
+}
+.set-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding-block: 13px 9px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--text-2);
+}
+.set-title svg { width: 17px; height: 17px; color: var(--primary); }
+.set-note {
+  font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.6;
+  padding-block-end: 6px;
+}
+
+/* ------------------------------ المظهر ------------------------------ */
+.theme-picker {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding-block-end: 8px;
+}
+.theme-opt {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  padding: 10px 6px;
+  border-radius: var(--r-md);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  transition: border-color var(--t-fast) ease, background-color var(--t-fast) ease, transform var(--t-fast) var(--ease-spring);
+}
+.theme-opt:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+.theme-opt.is-on {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 13%, transparent);
+}
+.theme-opt b { font-size: 0.76rem; font-weight: 750; }
+.theme-opt__swatch {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 34px;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  color: var(--text-2);
+}
+.theme-opt__swatch svg { width: 15px; height: 15px; position: relative; z-index: 1; }
+.theme-opt__swatch--light { background: linear-gradient(150deg, #f8fafc, #e2e8f0); color: #334155; }
+.theme-opt__swatch--dark { background: linear-gradient(150deg, #0b1425, #1e2e4a); color: #cbd5e1; border-color: #1e2e4a; }
+.theme-opt__swatch--auto { background: linear-gradient(90deg, #f8fafc 0 50%, #0b1425 50% 100%); color: var(--primary); }
+.theme-opt__swatch--auto svg { color: #fff; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.5)); }
+
+/* ------------------------------ حقول ------------------------------ */
+.set-field {
+  display: grid;
+  gap: 9px;
+  padding-block: 13px;
+  border-block-end: 1px solid var(--border);
+}
+.set-field:last-child { border-block-end: 0; padding-block-end: 4px; }
+.set-field__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.set-field__head b { display: block; font-size: 0.9rem; font-weight: 750; }
+.set-field__head small { color: var(--muted); font-size: 0.76rem; line-height: 1.55; }
+.set-badge {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: var(--r-pill);
+  background: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid color-mix(in srgb, var(--primary) 20%, transparent);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+.set-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.set-range input[type="range"] {
+  flex: 1;
+  height: 26px;
+  accent-color: var(--primary);
+  cursor: pointer;
+  min-width: 0;
+}
+.set-range .btn { flex: none; }
+.btn.is-speaking { background: var(--primary); color: #fff; }
+
+/* أهداف اليوم */
+.goal-picker {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 7px;
+}
+.goal-pick {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 3px;
+  padding: 9px 4px;
+  border-radius: var(--r-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  font-family: var(--font-latin);
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-2);
+  transition: border-color var(--t-fast) ease, background-color var(--t-fast) ease, color var(--t-fast) ease;
+}
+.goal-pick small { font-size: 0.6rem; font-weight: 700; color: var(--muted); }
+.goal-pick:hover { border-color: var(--border-strong); }
+.goal-pick.is-on {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+.goal-pick.is-on small { color: var(--primary); }
+
+/* الاسم */
+.set-name {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding-block-end: 4px;
+}
+.set-name .input { flex: 1; min-width: 0; }
+.set-name .btn { flex: none; }
+
+/* ------------------------------ إجراءات البيانات ------------------------------ */
+.set-action {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 4px;
+  border-block-end: 1px solid var(--border);
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color var(--t-fast) ease;
+}
+.set-action:last-child { border-block-end: 0; }
+.set-action:hover { background: var(--surface-2); }
+.set-action:focus-visible { outline-offset: -2px; }
+.set-action__ico {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  color: var(--c);
+}
+.set-action__ico svg { width: 19px; height: 19px; }
+.set-action__body { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.set-action__body b { font-size: 0.9rem; font-weight: 750; }
+.set-action__body small { color: var(--muted); font-size: 0.75rem; line-height: 1.5; }
+.set-action > svg { width: 16px; height: 16px; color: var(--faint); flex: none; }
+[dir="rtl"] .set-action > svg:last-child { transform: scaleX(-1); }
+.set-action--danger .set-action__body b { color: var(--danger); }
+
+.set-foot {
+  text-align: center;
+  font-size: 0.72rem;
+  color: var(--faint);
+  padding-block: 26px 8px;
+}
+
+/* ------------------------------ موبايل ------------------------------ */
+@media (max-width: 480px) {
+  .set-card { padding: 6px 14px 12px; }
+  .set-name { flex-direction: column; align-items: stretch; }
+  .set-name .btn { width: 100%; }
+  .theme-opt__swatch { width: 42px; height: 30px; }
+  .set-action { padding: 12px 2px; }
+}

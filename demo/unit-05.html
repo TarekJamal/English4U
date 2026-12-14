@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لقاعدة Past Continuous: صورة بولارويد قديمة، مطر لا يتوقف، ساعة ثبتت عند الثامنة، وختم PAST."/>
+<title>Unit 05 · Past Continuous — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a href="unit-04.html">04</a>
+      <a class="is-on" href="unit-05.html" aria-current="page">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a href="unit-11.html">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Past Continuous</p>
+    <h1>كانت تمطر في الثامنة</h1>
+    <p class="demo-sub">صورة قديمة على مكتب، لكن المطر داخلها لا يتوقف: إطار بولارويد يهبط، مصباح شارع ينبض، رجل بمظلة حمراء، وساعة ثبتت عند <b>8:00</b>. ختم <b>PAST</b> يهبط في النهاية ليعلن أن هذا كله حدث في الماضي.</p>
+    <div class="demo-tags">
+      <span>old film still</span>
+      <span>continuous rain</span>
+      <span>stagger 150ms</span>
+      <span>PAST stamp</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.02–0.57</b> — فلاش كاميرا يضيء المشهد ثم يخبو: الصورة تُلتقط.</li>
+      <li><b>0.06–1.06</b> — الإطار يهبط من أعلى بارتداد ويستقر بميل بسيط <code>-1.2°</code>.</li>
+      <li><b>0.38–5.00</b> — عقرب الساعة يدور إلى الثامنة ثم يثبت، والمطر بثلاث طبقات (0.95s / 1.08s / 1.22s) لا يتوقف.</li>
+      <li><b>0.60–5.00</b> — تنفّس خفيف، ساقان متعاكستان، مظلة تتأرجح، وتموجات ماء تتكرر على الأسفلت.</li>
+      <li><b>3.02–4.65</b> — ختم <b>PAST</b> يهبط بحجم 2.45×، الإطار يهتز 2.6px، لمعة زجاج تمرّ على الصورة.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li><b>الاستمرارية</b> تُروى بالتكرار: المطر والتموجات حلقات لا تنتهي حتى 5s — بينما الساعة تتوقف عند الثامنة، وهذا هو Past Continuous.</li>
+      <li>الختم هو الحدث الوحيد الحاسم في المشهد: كل ما قبله كان "يحدث"، وهو يعلن أن اللحظة صارت ماضياً.</li>
+      <li>الفيلم والبولارويد والفلاش ثلاث إشارات بصرية زمنية، لا مجرد ديكور.</li>
+      <li>لا حركة على <code>d</code> أو <code>stroke-dashoffset</code>: كل شيء <code>transform/opacity</code> لضمان 60fps.</li>
+    </ul>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-05.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-05.js";
+
+  // معاينة وضع تقليل الحركة: unit-05.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

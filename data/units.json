@@ -1,0 +1,1059 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "units": [
+    {
+      "id": "u01",
+      "order": 1,
+      "section": "present-past",
+      "title_ar": "المضارع البسيط",
+      "title_en": "Present Simple",
+      "subtitle_ar": "عادات وحقائق ومواعيد",
+      "subtitle_en": "Habits, facts and schedules",
+      "level": "A1",
+      "minutes": 7,
+      "animation_id": "present-simple",
+      "tags": ["present", "simple", "habits", "routine", "do", "does"],
+      "explanation_ar": "المضارع البسيط هو زمن «القاعدة» لا «اللحظة»: نستخدمه للعادات اليومية، والحقائق العلمية، والمواعيد المنتظمة، والأشياء الثابتة في حياتنا.\n\nالفكرة الأساسية: الفعل يبقى في شكله الأساسي، إلا مع he / she / it فنضيف s.\n• I work — You work — We work — They work\n• He works — She works — It works\n\nالقاعدة تتعلق بفاعل الجملة فقط، وليس بجنس المتكلم.\n\nالنفي والسؤال يحتاجان فعلاً مساعداً: do / does.\n• I don't work late. — She doesn't work on Fridays.\n• Do you work here? — Does she work here?\n\nمع does نُعيد الفعل إلى أصله: does she work، وليس does she works.\n\nأمثلة على الاستخدام:\n• عادة: I drink tea every morning.\n• حقيقة: Water boils at 100°C.\n• جدول: The train leaves at 6.\n\nكلمات دالة: always, usually, often, sometimes, never, every day, on Mondays.",
+      "explanation_en": "The present simple describes what is generally true, not what is happening at this second. Use it for habits, routines, facts, schedules and permanent situations.\n\nThe form is simple: the base verb for I / you / we / they, and verb + s for he / she / it.\n• I work — you work — we work — they work\n• He works — she works — it works\n\nNegatives and questions need the auxiliary do / does, and the main verb goes back to its base form.\n• I don't work late. — She doesn't work on Fridays.\n• Do you work here? — Does she work here?\n\nTypical time markers: always, usually, often, sometimes, never, every day, on Mondays.\n\nRemember: this tense is about repetition and fact, not about an action in progress right now.",
+      "examples": [
+        { "en": "The sun rises in the east.", "ar": "تشرق الشمس من الشرق.", "note_ar": "حقيقة علمية ثابتة." },
+        { "en": "She works from home on Mondays.", "ar": "تعمل من المنزل أيام الاثنين.", "note_ar": "عادة أسبوعية ← أضفنا s للفاعل she." },
+        { "en": "I don't drink coffee after five.", "ar": "لا أشرب القهوة بعد الخامسة.", "note_ar": "النفي بـ don't + الفعل الأصلي." },
+        { "en": "Do they live near the station?", "ar": "هل يسكنون قرب المحطة؟", "note_ar": "السؤال بـ Do مع they." },
+        { "en": "The train leaves at 7:15.", "ar": "يغادر القطار السابعة والربع.", "note_ar": "جدول ثابت ← مضارع بسيط." }
+      ],
+      "key_points": [
+        { "ar": "أضف s للفعل مع he / she / it فقط.", "en": "Add -s to the verb with he / she / it only." },
+        { "ar": "النفي والسؤال بـ do / does + الفعل الأصلي.", "en": "Use do / does + base verb for negatives and questions." },
+        { "ar": "كلمات مثل every day و usually إشارة قوية لهذا الزمن.", "en": "Words like every day and usually signal this tense." },
+        { "ar": "لا تستخدمه لحدث يحدث الآن أمامك.", "en": "Don't use it for something happening right now." }
+      ],
+      "exercises": [
+        {
+          "id": "u01e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: She ___ to work by bus every day.",
+          "prompt_en": "Complete: She ___ to work by bus every day.",
+          "options": ["go", "goes", "going"],
+          "answer": 1,
+          "explain_ar": "الفاعل she مفرد غائب، لذا نضيف s: goes.",
+          "explain_en": "The subject she is third person singular, so the verb takes -s: goes."
+        },
+        {
+          "id": "u01e2",
+          "type": "mcq",
+          "prompt_ar": "أكمل: ___ they play tennis on Fridays?",
+          "prompt_en": "Complete: ___ they play tennis on Fridays?",
+          "options": ["Do", "Does", "Are"],
+          "answer": 0,
+          "explain_ar": "الفاعل they جمع، فنستخدم Do في السؤال.",
+          "explain_en": "With the plural subject they, the question auxiliary is Do."
+        },
+        {
+          "id": "u01e3",
+          "type": "fill",
+          "prompt_ar": "اكتب الفعل بالشكل الصحيح: My brother ___ (watch) films on weekends.",
+          "prompt_en": "Write the correct form: My brother ___ (watch) films on weekends.",
+          "answers": ["watches"],
+          "explain_ar": "الفعل ينتهي بـ ch، لذا نضيف es مع الفاعل المفرد: watches.",
+          "explain_en": "Verbs ending in -ch take -es with he / she / it: watches."
+        },
+        {
+          "id": "u01e4",
+          "type": "fill",
+          "prompt_ar": "انفِ الجملة: We ___ (not / like) spicy food.",
+          "prompt_en": "Make it negative: We ___ (not / like) spicy food.",
+          "answers": ["don't like", "do not like"],
+          "explain_ar": "مع we نستخدم don't + الفعل الأصلي like.",
+          "explain_en": "With we, use don't + the base verb like."
+        },
+        {
+          "id": "u01e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["He", "reads", "the", "news", "every", "morning."],
+          "explain_ar": "الترتيب: فاعل + فعل + مفعول + ظرف الزمن.",
+          "explain_en": "Order: subject + verb + object + time expression."
+        },
+        {
+          "id": "u01e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: Water ___ at 100°C.",
+          "prompt_en": "Choose the correct form: Water ___ at 100°C.",
+          "options": ["boil", "boils", "is boiling"],
+          "answer": 1,
+          "explain_ar": "حقيقة علمية ثابتة مع فاعل مفرد ← boils.",
+          "explain_en": "A permanent scientific fact with a singular subject takes boils."
+        }
+      ]
+    },
+    {
+      "id": "u02",
+      "order": 2,
+      "section": "present-past",
+      "title_ar": "المضارع المستمر",
+      "title_en": "Present Continuous",
+      "subtitle_ar": "ماذا يحدث الآن؟",
+      "subtitle_en": "What is happening right now?",
+      "level": "A1",
+      "minutes": 8,
+      "animation_id": "present-continuous",
+      "tags": ["present", "continuous", "now", "ing", "temporary"],
+      "explanation_ar": "نستخدم المضارع المستمر لشيء يحدث الآن، أمام عينيك، ولم ينتهِ بعد. التركيب: am / is / are + الفعل + ing.\n• I am working. — She is reading. — They are playing.\n\nالفرق الجوهري عن المضارع البسيط:\n• I work in a bank. ← وظيفة دائمة.\n• I am working on a report. ← مهمة مؤقتة الآن.\n\nنستخدمه أيضاً للمواقف المؤقتة: She is staying with us this week، وللترتيبات المستقبلية المؤكدة: I'm meeting Sara at six.\n\nالنفي: أضف not بعد am/is/are ← He isn't listening.\nالسؤال: قدّم am/is/are ← Are you listening?\n\nانتبه لأفعال الحالة (stative verbs) مثل know, like, want, need, believe, understand: لا تُستخدم عادةً في المستمر.\n• I know the answer. (وليس I am knowing)\n• She wants a coffee. (وليس She is wanting)\n\nعند إضافة ing: run ← running، sit ← sitting، make ← making (نحذف e)، lie ← lying.",
+      "explanation_en": "Use the present continuous for an action in progress at the moment of speaking — something you can see happening and that has not finished.\n\nForm: am / is / are + verb + ing.\n• I am working. — She is reading. — They are playing.\n\nCompare with the present simple:\n• I work in a bank. (permanent job)\n• I am working on a report. (temporary task, right now)\n\nIt also covers temporary situations and fixed arrangements: She is staying with us this week. I'm meeting Sara at six.\n\nNegatives: put not after am / is / are → He isn't listening.\nQuestions: move am / is / are to the front → Are you listening?\n\nStative verbs such as know, like, want, need, believe and understand normally stay in the simple form: I know the answer.\n\nSpelling: run → running, sit → sitting, make → making, lie → lying.",
+      "examples": [
+        { "en": "She is running in the park right now.", "ar": "هي تجري في الحديقة الآن.", "note_ar": "حدث مستمر في لحظة الكلام." },
+        { "en": "They are staying with us this week.", "ar": "يقيمون معنا هذا الأسبوع.", "note_ar": "موقف مؤقت." },
+        { "en": "I'm meeting Sara at six.", "ar": "سأقابل سارة في السادسة.", "note_ar": "ترتيب مؤكد في المستقبل القريب." },
+        { "en": "It isn't raining anymore.", "ar": "لم تعد تمطر.", "note_ar": "النفي: is + not + ing." },
+        { "en": "I know the answer.", "ar": "أعرف الإجابة.", "note_ar": "فعل حالة ← مضارع بسيط، لا مستمر." }
+      ],
+      "key_points": [
+        { "ar": "التركيب: am / is / are + فعل + ing.", "en": "Form: am / is / are + verb + ing." },
+        { "ar": "استخدمه لما يحدث الآن أو لموقف مؤقت.", "en": "Use it for actions happening now or temporary situations." },
+        { "ar": "أفعال الحالة مثل know و want تبقى في البسيط.", "en": "Stative verbs like know and want stay in the simple form." },
+        { "ar": "الترتيبات المؤكدة القريبة تُصاغ بالمستمر.", "en": "Fixed near-future arrangements use the continuous." }
+      ],
+      "exercises": [
+        {
+          "id": "u02e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: Look! The baby ___ .",
+          "prompt_en": "Complete: Look! The baby ___ .",
+          "options": ["smiles", "is smiling", "smile"],
+          "answer": 1,
+          "explain_ar": "كلمة Look! تشير إلى لحظة الكلام ← is smiling.",
+          "explain_en": "Look! points to the moment of speaking, so we use is smiling."
+        },
+        {
+          "id": "u02e2",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: I ___ (study) for my exam at the moment.",
+          "prompt_en": "Write the correct form: I ___ (study) for my exam at the moment.",
+          "answers": ["am studying", "'m studying"],
+          "explain_ar": "مع I نستخدم am + studying، وقد تُختصر إلى 'm.",
+          "explain_en": "With I, use am + studying, often contracted to 'm studying."
+        },
+        {
+          "id": "u02e3",
+          "type": "fill",
+          "prompt_ar": "انفِ الجملة: They ___ (not / watch) TV right now.",
+          "prompt_en": "Make it negative: They ___ (not / watch) TV right now.",
+          "answers": ["aren't watching", "are not watching"],
+          "explain_ar": "مع they: are + not + watching.",
+          "explain_en": "With they: are + not + watching."
+        },
+        {
+          "id": "u02e4",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["We", "are", "waiting", "for", "the", "bus."],
+          "explain_ar": "فاعل + are + فعل ing + باقي الجملة.",
+          "explain_en": "Subject + are + verb-ing + the rest of the sentence."
+        },
+        {
+          "id": "u02e5",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: She ___ the answer, so don't ask her again.",
+          "prompt_en": "Choose the correct form: She ___ the answer, so don't ask her again.",
+          "options": ["is knowing", "knows", "know"],
+          "answer": 1,
+          "explain_ar": "know فعل حالة، ولا يُستخدم في المضارع المستمر.",
+          "explain_en": "Know is a stative verb and is not normally used in the continuous."
+        },
+        {
+          "id": "u02e6",
+          "type": "mcq",
+          "prompt_ar": "أكمل السؤال: ___ you listening to me?",
+          "prompt_en": "Complete the question: ___ you listening to me?",
+          "options": ["Do", "Are", "Is"],
+          "answer": 1,
+          "explain_ar": "مع you نستخدم Are في بداية السؤال.",
+          "explain_en": "With you, the question begins with Are."
+        }
+      ]
+    },
+    {
+      "id": "u03",
+      "order": 3,
+      "section": "present-past",
+      "title_ar": "البسيط مقابل المستمر",
+      "title_en": "Present Simple vs Continuous",
+      "subtitle_ar": "الروتين مقابل اللحظة",
+      "subtitle_en": "Routine versus right now",
+      "level": "A2",
+      "minutes": 8,
+      "animation_id": "simple-vs-continuous",
+      "tags": ["present", "simple", "continuous", "contrast", "temporary"],
+      "explanation_ar": "هذان الزمنان لا يتنافسان؛ كل واحد يصف زاوية مختلفة من الحقيقة.\n\nالمضارع البسيط = ما يحدث بانتظام أو بشكل دائم:\n• I usually walk to work.\n• She works at a bank.\n• The film starts at 9.\n\nالمضارع المستمر = ما يحدث الآن، أو في هذه الفترة المؤقتة:\n• Today I'm taking a taxi.\n• She is working on a new project this month.\n• I'm meeting the dentist at four.\n\nلاحظ كيف تتعايش في جملة واحدة:\n• I usually drink coffee, but today I'm drinking tea.\n\nوهناك استخدام لطيف: always + المستمر يعبّر عن الانزعاج أو الملاحظة المتكررة:\n• He's always losing his keys!\n\nقاعدة ذهبية: إذا كان الفعل «حالة» (know, like, want, need, believe) فالأرجح أنه مضارع بسيط، حتى لو كان الكلام عن اللحظة.\n\nاسأل نفسك: هل أصف عادة أم لحظة؟ الإجابة تحدد الزمن.",
+      "explanation_en": "These two tenses are not competitors — each describes a different angle of reality.\n\nPresent simple = regularly or permanently true:\n• I usually walk to work.\n• She works at a bank.\n• The film starts at 9.\n\nPresent continuous = happening now, or true for a temporary period:\n• Today I'm taking a taxi.\n• She is working on a new project this month.\n• I'm meeting the dentist at four.\n\nThe two often appear together:\n• I usually drink coffee, but today I'm drinking tea.\n\nOne special use: always + continuous expresses annoyance about a repeated habit.\n• He's always losing his keys!\n\nGolden rule: if the verb describes a state (know, like, want, need, believe), it usually stays in the simple form, even about right now.\n\nAsk yourself: am I describing a habit or a moment? That answer chooses the tense.",
+      "examples": [
+        { "en": "I usually walk to work, but today I'm taking a taxi.", "ar": "عادةً أمشي إلى العمل، لكنني اليوم أستقل سيارة أجرة.", "note_ar": "الجملة تجمع الزمنين معاً." },
+        { "en": "She works at a bank. She is working on a new project this month.", "ar": "تعمل في بنك. وهي تعمل على مشروع جديد هذا الشهر.", "note_ar": "دائم مقابل مؤقت." },
+        { "en": "The train leaves at 7:15.", "ar": "يغادر القطار السابعة والربع.", "note_ar": "جدول ← بسيط." },
+        { "en": "He's always losing his keys!", "ar": "إنه يفقد مفاتيحه دائماً!", "note_ar": "always + مستمر = انزعاج." }
+      ],
+      "key_points": [
+        { "ar": "بسيط = عادة أو حقيقة، مستمر = اللحظة أو فترة مؤقتة.", "en": "Simple = habit or fact; continuous = now or temporary." },
+        { "ar": "كلمات like usually و every day تختار البسيط.", "en": "Words like usually and every day choose the simple." },
+        { "ar": "كلمات like now و today و this week تختار المستمر.", "en": "Words like now, today and this week choose the continuous." },
+        { "ar": "أفعال الحالة تبقى غالباً في البسيط.", "en": "Stative verbs usually stay simple." }
+      ],
+      "exercises": [
+        {
+          "id": "u03e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: I usually ___ coffee, but today I ___ tea.",
+          "prompt_en": "Complete: I usually ___ coffee, but today I ___ tea.",
+          "options": ["drink / drink", "am drinking / drink", "drink / am drinking", "drinks / is drinking"],
+          "answer": 2,
+          "explain_ar": "العادة ← drink، واللحظة ← am drinking.",
+          "explain_en": "The habit takes drink; the moment takes am drinking."
+        },
+        {
+          "id": "u03e2",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: Be quiet! The children ___ (sleep).",
+          "prompt_en": "Write the correct form: Be quiet! The children ___ (sleep).",
+          "answers": ["are sleeping"],
+          "explain_ar": "الحدث يجري الآن ← المضارع المستمر مع جمع: are sleeping.",
+          "explain_en": "The action is happening now, so use the continuous: are sleeping."
+        },
+        {
+          "id": "u03e3",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: My sister ___ (work) in a hospital.",
+          "prompt_en": "Write the correct form: My sister ___ (work) in a hospital.",
+          "answers": ["works"],
+          "explain_ar": "وظيفة دائمة مع فاعل مفرد ← works.",
+          "explain_en": "A permanent job with a singular subject takes works."
+        },
+        {
+          "id": "u03e4",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: The film ___ at 9 p.m. tonight.",
+          "prompt_en": "Choose the correct form: The film ___ at 9 p.m. tonight.",
+          "options": ["starts", "is starting", "start"],
+          "answer": 0,
+          "explain_ar": "أوقات العرض تُعامل كجدول ثابت ← مضارع بسيط.",
+          "explain_en": "Showtimes are treated as fixed schedules, so use the present simple."
+        },
+        {
+          "id": "u03e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["Today", "she", "is", "working", "from", "home."],
+          "explain_ar": "ظرف الزمن أولاً ثم الفاعل والفعل المستمر.",
+          "explain_en": "The time expression comes first, then subject + continuous verb."
+        },
+        {
+          "id": "u03e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: He ___ his glasses to read.",
+          "prompt_en": "Choose the correct form: He ___ his glasses to read.",
+          "options": ["is needing", "needs", "need"],
+          "answer": 1,
+          "explain_ar": "need فعل حالة ← مضارع بسيط، ومع he نضيف s.",
+          "explain_en": "Need is stative, so it stays simple — and he takes -s: needs."
+        }
+      ]
+    },
+    {
+      "id": "u04",
+      "order": 4,
+      "section": "present-past",
+      "title_ar": "الماضي البسيط",
+      "title_en": "Past Simple",
+      "subtitle_ar": "انتهى في وقت معروف",
+      "subtitle_en": "Finished at a known time",
+      "level": "A1",
+      "minutes": 8,
+      "animation_id": "past-simple",
+      "tags": ["past", "simple", "yesterday", "irregular", "did"],
+      "explanation_ar": "الماضي البسيط يصف فعلاً بدأ وانتهى في الماضي، وغالباً نعرف متى حدث.\n\nمع الأفعال المنتظمة نضيف ed:\n• work ← worked — visit ← visited — play ← played\n\nومع الأفعال الشاذة نحفظ الشكل الثاني:\n• go ← went — buy ← bought — see ← saw — have ← had — make ← made\n\nالنفي: didn't + الفعل الأصلي، بغض النظر عن نوع الفعل.\n• I didn't see him. (وليس I didn't saw)\n\nالسؤال: Did + الفاعل + الفعل الأصلي.\n• Did you call your mother?\n\nكلمات دالة: yesterday, last night, last week, two days ago, in 2019, when I was a child.\n\nملاحظة مهمة: إذا ذكرت الزمن الماضي المحدد، فالماضي البسيط هو الخيار الطبيعي، وليس المضارع التام.\n\nانتبه للنطق: worked تُنطق /wɜːkt/، وplayed تُنطق /pleɪd/، وvisited تُنطق بمقطع إضافي /ˈvɪzɪtɪd/.",
+      "explanation_en": "The past simple describes an action that started and finished in the past, usually at a time we know.\n\nRegular verbs take -ed:\n• work → worked — visit → visited — play → played\n\nIrregular verbs have their own past form:\n• go → went — buy → bought — see → saw — have → had — make → made\n\nNegatives: didn't + the base verb, for every verb type.\n• I didn't see him. (not I didn't saw)\n\nQuestions: Did + subject + base verb.\n• Did you call your mother?\n\nTime markers: yesterday, last night, last week, two days ago, in 2019, when I was a child.\n\nImportant: when you mention a specific finished past time, the past simple is the natural choice — not the present perfect.\n\nPronunciation: worked ends in /kt/, played in /d/, and visited adds a syllable: /ˈvɪzɪtɪd/.",
+      "examples": [
+        { "en": "I visited my grandmother yesterday.", "ar": "زرت جدتي أمس.", "note_ar": "فعل منتظم + ed." },
+        { "en": "She bought a new phone last week.", "ar": "اشترت هاتفاً جديداً الأسبوع الماضي.", "note_ar": "buy فعل شاذ ← bought." },
+        { "en": "We didn't watch the match.", "ar": "لم نشاهد المباراة.", "note_ar": "النفي: didn't + watch." },
+        { "en": "Did you finish the report?", "ar": "هل أنهيت التقرير؟", "note_ar": "السؤال: Did + فاعل + فعل أصلي." },
+        { "en": "They moved here in 2022.", "ar": "انتقلوا إلى هنا في 2022.", "note_ar": "سنة محددة ← ماضٍ بسيط." }
+      ],
+      "key_points": [
+        { "ar": "أفعال منتظمة + ed، وشاذة تُحفظ كما هي.", "en": "Regular verbs add -ed; irregular verbs have their own forms." },
+        { "ar": "النفي didn't + الفعل الأصلي دائماً.", "en": "Negatives always use didn't + base verb." },
+        { "ar": "السؤال يبدأ بـ Did + فاعل + فعل أصلي.", "en": "Questions start with Did + subject + base verb." },
+        { "ar": "yesterday / ago / last week = ماضٍ بسيط.", "en": "yesterday, ago and last week point to the past simple." }
+      ],
+      "exercises": [
+        {
+          "id": "u04e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: They ___ to Rome in 2022.",
+          "prompt_en": "Complete: They ___ to Rome in 2022.",
+          "options": ["go", "went", "gone"],
+          "answer": 1,
+          "explain_ar": "سنة محددة في الماضي + go الشاذة ← went.",
+          "explain_en": "A specific past year with the irregular verb go gives went."
+        },
+        {
+          "id": "u04e2",
+          "type": "fill",
+          "prompt_ar": "انفِ الجملة: I ___ (not / see) him at the party.",
+          "prompt_en": "Make it negative: I ___ (not / see) him at the party.",
+          "answers": ["didn't see", "did not see"],
+          "explain_ar": "didn't + الفعل الأصلي see.",
+          "explain_en": "Use didn't + the base verb see."
+        },
+        {
+          "id": "u04e3",
+          "type": "mcq",
+          "prompt_ar": "أكمل السؤال: ___ you call your mother last night?",
+          "prompt_en": "Complete the question: ___ you call your mother last night?",
+          "options": ["Do", "Did", "Have"],
+          "answer": 1,
+          "explain_ar": "last night زمن ماضٍ منتهٍ ← Did.",
+          "explain_en": "Last night is a finished past time, so the auxiliary is Did."
+        },
+        {
+          "id": "u04e4",
+          "type": "fill",
+          "prompt_ar": "اكتب الفعل في الماضي: She ___ (buy) a new laptop last week.",
+          "prompt_en": "Write the past form: She ___ (buy) a new laptop last week.",
+          "answers": ["bought"],
+          "explain_ar": "buy فعل شاذ، ماضيه bought.",
+          "explain_en": "Buy is irregular; its past form is bought."
+        },
+        {
+          "id": "u04e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["We", "watched", "a", "great", "film", "yesterday."],
+          "explain_ar": "فاعل + ماضٍ + مفعول + ظرف زمن.",
+          "explain_en": "Subject + past verb + object + time expression."
+        },
+        {
+          "id": "u04e6",
+          "type": "fill",
+          "prompt_ar": "اكتب سؤالاً صحيحاً: Where ___ (you / go) last summer?",
+          "prompt_en": "Write the correct question: Where ___ (you / go) last summer?",
+          "answers": ["did you go"],
+          "explain_ar": "أداة الاستفهام + did + الفاعل + الفعل الأصلي.",
+          "explain_en": "Question word + did + subject + base verb."
+        }
+      ]
+    },
+    {
+      "id": "u05",
+      "order": 5,
+      "section": "present-past",
+      "title_ar": "الماضي المستمر",
+      "title_en": "Past Continuous",
+      "subtitle_ar": "كان يحدث… ثم قاطعه شيء",
+      "subtitle_en": "Was happening… then interrupted",
+      "level": "A2",
+      "minutes": 8,
+      "animation_id": "past-continuous",
+      "tags": ["past", "continuous", "while", "when", "interrupted"],
+      "explanation_ar": "الماضي المستمر يصف فعلاً كان في منتصف الحدوث في لحظة معينة من الماضي. التركيب: was / were + الفعل + ing.\n• At 8 p.m. I was cooking dinner.\n• They were playing football at noon.\n\nأهم استخدام له: حدث طويل كانت يجري، ثم قاطعه حدث قصير في الماضي البسيط.\n• She was walking home when it started to rain.\n• While I was cooking, the phone rang.\n\nلاحظ التوزيع:\n• while + الماضي المستمر (الخلفية الطويلة)\n• when + الماضي البسيط (المقاطعة القصيرة)\n\nوللنفي والسؤال نفس منطق was/were:\n• They weren't listening during the meeting.\n• What were you doing at noon?\n\nفرق مهم: الماضي البسيط يسرد أحداثاً متتابعة (opened, walked in, sat down)، أما المستمر فيرسم الخلفية أو المشهد.\n\nبعض الأفعال لا تُستخدم عادةً في المستمر: know, want, believe, belong.",
+      "explanation_en": "The past continuous describes an action that was in the middle of happening at a particular moment in the past.\n\nForm: was / were + verb + ing.\n• At 8 p.m. I was cooking dinner.\n• They were playing football at noon.\n\nIts most useful job: a longer action in progress is interrupted by a shorter action in the past simple.\n• She was walking home when it started to rain.\n• While I was cooking, the phone rang.\n\nNotice the pattern:\n• while + past continuous (the long background)\n• when + past simple (the short interruption)\n\nNegatives and questions follow was / were:\n• They weren't listening during the meeting.\n• What were you doing at noon?\n\nKey difference: the past simple lists events in order; the continuous sets the scene or paints the background.\n\nStative verbs (know, want, believe, belong) usually avoid the continuous.",
+      "examples": [
+        { "en": "At 8 p.m. I was cooking dinner.", "ar": "في الثامنة مساءً كنت أطبخ العشاء.", "note_ar": "لحظة محددة في الماضي." },
+        { "en": "She was walking home when it started to rain.", "ar": "كانت تمشي إلى المنزل عندما بدأت تمطر.", "note_ar": "خلفية طويلة + مقاطعة قصيرة." },
+        { "en": "They weren't listening during the meeting.", "ar": "لم يكونوا يستمعون خلال الاجتماع.", "note_ar": "النفي بـ weren't + ing." },
+        { "en": "What were you doing at noon?", "ar": "ماذا كنت تفعل عند الظهر؟", "note_ar": "سؤال عن حدث مستمر." }
+      ],
+      "key_points": [
+        { "ar": "was / were + فعل ing.", "en": "was / were + verb-ing." },
+        { "ar": "while للخلفية الطويلة، when للمقاطعة القصيرة.", "en": "while for the long background, when for the short interruption." },
+        { "ar": "يرسم المشهد، لا يسرد أحداثاً متتابعة.", "en": "It paints the scene rather than listing events." },
+        { "ar": "لا تستخدمه مع أفعال الحالة عادةً.", "en": "Avoid it with stative verbs." }
+      ],
+      "exercises": [
+        {
+          "id": "u05e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: At 10 p.m. last night, I ___ a book.",
+          "prompt_en": "Complete: At 10 p.m. last night, I ___ a book.",
+          "options": ["read", "was reading", "have read"],
+          "answer": 1,
+          "explain_ar": "لحظة محددة في الماضي + فعل مستمر ← was reading.",
+          "explain_en": "A specific past moment with an action in progress takes was reading."
+        },
+        {
+          "id": "u05e2",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: They ___ (play) football when the storm began.",
+          "prompt_en": "Write the correct form: They ___ (play) football when the storm began.",
+          "answers": ["were playing"],
+          "explain_ar": "they + were + playing، والمقاطعة began في الماضي البسيط.",
+          "explain_en": "With they, use were playing while the interruption began stays simple."
+        },
+        {
+          "id": "u05e3",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: She ___ when the phone rang.",
+          "prompt_en": "Choose the correct form: She ___ when the phone rang.",
+          "options": ["was sleeping", "slept", "is sleeping"],
+          "answer": 0,
+          "explain_ar": "الحدث الطويل كان نائماً ثم قاطعه الرنين ← was sleeping.",
+          "explain_en": "The long action was in progress when the phone rang: was sleeping."
+        },
+        {
+          "id": "u05e4",
+          "type": "fill",
+          "prompt_ar": "انفِ الجملة: It ___ (not / rain) when we left.",
+          "prompt_en": "Make it negative: It ___ (not / rain) when we left.",
+          "answers": ["wasn't raining", "was not raining"],
+          "explain_ar": "it + was not + raining.",
+          "explain_en": "With it, use wasn't + raining."
+        },
+        {
+          "id": "u05e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["We", "were", "waiting", "at", "the", "station."],
+          "explain_ar": "فاعل + were + فعل ing + المكان.",
+          "explain_en": "Subject + were + verb-ing + place."
+        },
+        {
+          "id": "u05e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: While I ___ dinner, my brother ___ TV.",
+          "prompt_en": "Choose the correct pair: While I ___ dinner, my brother ___ TV.",
+          "options": ["made / watched", "was making / was watching", "was making / watched"],
+          "answer": 1,
+          "explain_ar": "حدثان متوازيان مستمران في الماضي ← ماضٍ مستمر لكليهما.",
+          "explain_en": "Two actions happening at the same time in the past both take the past continuous."
+        }
+      ]
+    },
+    {
+      "id": "u06",
+      "order": 6,
+      "section": "present-perfect-past",
+      "title_ar": "المضارع التام",
+      "title_en": "Present Perfect",
+      "subtitle_ar": "ماضٍ ما زال حاضراً",
+      "subtitle_en": "A past that is still present",
+      "level": "A2",
+      "minutes": 9,
+      "animation_id": "present-perfect",
+      "tags": ["present perfect", "have", "has", "since", "for", "ever", "yet"],
+      "explanation_ar": "المضارع التام يربط الماضي بالحاضر: الحدث وقع في الماضي، لكن نتيجته أو خبرته ما زالت معك الآن.\n\nالتركيب: have / has + التصريف الثالث (past participle).\n• I have finished my homework. ← الدليل: الآن أنا حر.\n• She has lost her keys. ← النتيجة: لا تستطيع الدخول.\n\nلا نستخدمه مع زمن ماضٍ محدد. لا نقول I have seen him yesterday، بل I saw him yesterday.\n\nالاستخدامات الأساسية:\n1) خبرة في الحياة: Have you ever tried sushi?\n2) شيء بدأ في الماضي ومستمر: She has lived here since 2018.\n3) حدث قريب وأثره واضح: I've just finished. / We haven't eaten yet.\n\nfor + مدة، since + نقطة بداية:\n• for ten years — since 2018 — since Monday.\n\nفرق دقيق: been = ذهب وعاد، gone = ذهب وما زال هناك.\n• He has been to Paris. (زارها)\n• He has gone to Paris. (مازال هناك)\n\nكلمات دالة: ever, never, just, already, yet, since, for, so far, recently.",
+      "explanation_en": "The present perfect links the past to now: the action happened before, but its result or your experience is still relevant.\n\nForm: have / has + past participle.\n• I have finished my homework. (so now I am free)\n• She has lost her keys. (so she cannot get in)\n\nDo not use it with a specific finished past time. Say I saw him yesterday, not I have seen him yesterday.\n\nThree core uses:\n1) Life experience: Have you ever tried sushi?\n2) Something that started in the past and continues: She has lived here since 2018.\n3) A recent action with a visible result: I've just finished. We haven't eaten yet.\n\nfor + a length of time; since + a starting point:\n• for ten years — since 2018 — since Monday.\n\nA fine distinction: been = went and came back; gone = went and is still there.\n• He has been to Paris. (he visited it)\n• He has gone to Paris. (he is there now)\n\nTypical markers: ever, never, just, already, yet, since, for, so far, recently.",
+      "examples": [
+        { "en": "I have finished my homework.", "ar": "أنهيت واجبي.", "note_ar": "النتيجة الآن: أنا متفرغ." },
+        { "en": "She has lived here since 2018.", "ar": "تسكن هنا منذ 2018.", "note_ar": "بدأت ومستمرة ← since." },
+        { "en": "Have you ever tried sushi?", "ar": "هل جرّبت السوشي من قبل؟", "note_ar": "خبرة في الحياة." },
+        { "en": "We haven't seen that film yet.", "ar": "لم نشاهد ذلك الفيلم بعد.", "note_ar": "yet في النفي." },
+        { "en": "He has just arrived.", "ar": "لقد وصل للتو.", "note_ar": "just = قبل لحظات." }
+      ],
+      "key_points": [
+        { "ar": "have / has + التصريف الثالث.", "en": "have / has + past participle." },
+        { "ar": "لا تستخدمه مع yesterday أو last week.", "en": "Never use it with yesterday or last week." },
+        { "ar": "for للمدة، since لنقطة البداية.", "en": "for a duration, since a starting point." },
+        { "ar": "been = زار وعاد، gone = ذهب وما زال هناك.", "en": "been = visited and returned; gone = went and is still there." }
+      ],
+      "exercises": [
+        {
+          "id": "u06e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: I ___ my keys. I can't open the door.",
+          "prompt_en": "Complete: I ___ my keys. I can't open the door.",
+          "options": ["lost", "have lost", "lose"],
+          "answer": 1,
+          "explain_ar": "الحدث ماضٍ لكن نتيجته الآن واضحة ← المضارع التام.",
+          "explain_en": "The result is visible now, so the present perfect is the natural choice."
+        },
+        {
+          "id": "u06e2",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: She ___ (live) in Cairo for ten years.",
+          "prompt_en": "Write the correct form: She ___ (live) in Cairo for ten years.",
+          "answers": ["has lived"],
+          "explain_ar": "بدأت في الماضي ومستمرة حتى الآن ← has lived.",
+          "explain_en": "The situation started in the past and continues, so use has lived."
+        },
+        {
+          "id": "u06e3",
+          "type": "mcq",
+          "prompt_ar": "أكمل: We ___ that film yet.",
+          "prompt_en": "Complete: We ___ that film yet.",
+          "options": ["didn't see", "haven't seen", "don't see"],
+          "answer": 1,
+          "explain_ar": "yet مع النفي تختار المضارع التام: haven't seen.",
+          "explain_en": "Yet in a negative sentence selects the present perfect: haven't seen."
+        },
+        {
+          "id": "u06e4",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: He ___ (be) to Paris three times.",
+          "prompt_en": "Write the correct form: He ___ (be) to Paris three times.",
+          "answers": ["has been"],
+          "explain_ar": "خبرة متكررة في الحياة ← has been (زار وعاد).",
+          "explain_en": "Repeated life experience takes has been — he visited and returned."
+        },
+        {
+          "id": "u06e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["They", "have", "just", "arrived", "at", "the", "hotel."],
+          "explain_ar": "have + just + التصريف الثالث.",
+          "explain_en": "have + just + past participle."
+        },
+        {
+          "id": "u06e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: She isn't here. She ___ to the market.",
+          "prompt_en": "Choose the correct form: She isn't here. She ___ to the market.",
+          "options": ["has been", "has gone", "went"],
+          "answer": 1,
+          "explain_ar": "غير موجودة الآن ← has gone (ذهبت ولم تعد).",
+          "explain_en": "She is not here now, so has gone is correct."
+        }
+      ]
+    },
+    {
+      "id": "u07",
+      "order": 7,
+      "section": "present-perfect-past",
+      "title_ar": "التام مقابل الماضي البسيط",
+      "title_en": "Present Perfect vs Past Simple",
+      "subtitle_ar": "متى يكون الحدث مغلقاً؟",
+      "subtitle_en": "When is the event closed?",
+      "level": "A2",
+      "minutes": 9,
+      "animation_id": "perfect-vs-past",
+      "tags": ["present perfect", "past simple", "yesterday", "ever", "contrast"],
+      "explanation_ar": "السؤال الحاسم: هل ذكرت وقتاً ماضياً محدداً أم لا؟\n• I saw him yesterday. ← وقت محدد (أمس) ← ماضٍ بسيط.\n• I have seen him today. ← اليوم لم ينتهِ بعد ← مضارع تام.\n\nالماضي البسيط يُغلق الحدث في الماضي. المضارع التام يترك الباب مفتوحاً: النتيجة أو الخبرة ما زالت حاضرة.\n\nمقارنات:\n• She wrote three books in 2015. (سنة محددة)\n• She has written three books. (حتى الآن)\n• Did you eat? (وقت معروف، قبل قليل)\n• Have you eaten? (هل أنت جائع الآن؟)\n\nكلمات تختار المضارع التام: ever, never, just, already, yet, since, for, so far, recently.\nكلمات تختار الماضي البسيط: yesterday, last night, ago, in 2019, when I was young.\n\nقاعدة عملية: إذا كان بإمكان أحدهم أن يسألك When? وتجيب بتاريخ أو وقت محدد، فاستخدم الماضي البسيط.",
+      "explanation_en": "The decisive question: did you mention a specific past time, or not?\n• I saw him yesterday. (specific time → past simple)\n• I have seen him today. (today is not over → present perfect)\n\nThe past simple closes the event in the past. The present perfect leaves the door open: the result or the experience is still relevant.\n\nCompare:\n• She wrote three books in 2015. (specific year)\n• She has written three books. (up to now)\n• Did you eat? (a known time, earlier)\n• Have you eaten? (are you hungry now?)\n\nMarkers that select the present perfect: ever, never, just, already, yet, since, for, so far, recently.\nMarkers that select the past simple: yesterday, last night, ago, in 2019, when I was young.\n\nPractical rule: if someone could ask When? and you would answer with a date or a time, use the past simple.",
+      "examples": [
+        { "en": "I saw him yesterday.", "ar": "رأيته أمس.", "note_ar": "وقت محدد ← ماضٍ بسيط." },
+        { "en": "I have seen him today.", "ar": "رأيته اليوم.", "note_ar": "اليوم لم ينتهِ ← مضارع تام." },
+        { "en": "She has written three books.", "ar": "كتبت ثلاثة كتب حتى الآن.", "note_ar": "حتى اللحظة، بلا تاريخ." },
+        { "en": "She wrote three books in 2015.", "ar": "كتبت ثلاثة كتب في 2015.", "note_ar": "سنة محددة ← ماضٍ بسيط." },
+        { "en": "Have you eaten?", "ar": "هل أكلت؟", "note_ar": "السؤال عن الحالة الآن." }
+      ],
+      "key_points": [
+        { "ar": "وقت محدد في الماضي = ماضٍ بسيط.", "en": "A specific past time means past simple." },
+        { "ar": "خبرة أو نتيجة حاضرة = مضارع تام.", "en": "Experience or a present result means present perfect." },
+        { "ar": "ever / never / just / yet تختار التام.", "en": "ever / never / just / yet choose the perfect." },
+        { "ar": "yesterday / ago / last week تختار الماضي البسيط.", "en": "yesterday / ago / last week choose the past simple." }
+      ],
+      "exercises": [
+        {
+          "id": "u07e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: I ___ this film last night.",
+          "prompt_en": "Complete: I ___ this film last night.",
+          "options": ["have seen", "saw", "seen"],
+          "answer": 1,
+          "explain_ar": "last night وقت ماضٍ منتهٍ ← saw.",
+          "explain_en": "Last night is a finished past time, so use saw."
+        },
+        {
+          "id": "u07e2",
+          "type": "mcq",
+          "prompt_ar": "أكمل: I ___ this film before, so I know the ending.",
+          "prompt_en": "Complete: I ___ this film before, so I know the ending.",
+          "options": ["saw", "have seen", "see"],
+          "answer": 1,
+          "explain_ar": "before بلا تاريخ + أثر حاضر ← have seen.",
+          "explain_en": "Before with no date, plus a present result, takes have seen."
+        },
+        {
+          "id": "u07e3",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: We ___ (move) here in 2020.",
+          "prompt_en": "Write the correct form: We ___ (move) here in 2020.",
+          "answers": ["moved"],
+          "explain_ar": "سنة محددة ← ماضٍ بسيط: moved.",
+          "explain_en": "A specific year takes the past simple: moved."
+        },
+        {
+          "id": "u07e4",
+          "type": "fill",
+          "prompt_ar": "انفِ الجملة: She ___ (not / finish) her project yet.",
+          "prompt_en": "Make it negative: She ___ (not / finish) her project yet.",
+          "answers": ["hasn't finished", "has not finished"],
+          "explain_ar": "yet مع النفي ← المضارع التام.",
+          "explain_en": "Yet in a negative sentence selects the present perfect."
+        },
+        {
+          "id": "u07e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["He", "has", "worked", "here", "since", "2019."],
+          "explain_ar": "has + التصريف الثالث + since + نقطة البداية.",
+          "explain_en": "has + past participle + since + starting point."
+        },
+        {
+          "id": "u07e6",
+          "type": "mcq",
+          "prompt_ar": "أكمل السؤال: When ___ you get your first job?",
+          "prompt_en": "Complete the question: When ___ you get your first job?",
+          "options": ["did", "have", "were"],
+          "answer": 0,
+          "explain_ar": "When يسأل عن وقت محدد ← الماضي البسيط: did.",
+          "explain_en": "When asks for a specific time, so the past simple did is required."
+        }
+      ]
+    },
+    {
+      "id": "u08",
+      "order": 8,
+      "section": "future",
+      "title_ar": "التعبير عن المستقبل",
+      "title_en": "will, going to and arrangements",
+      "subtitle_ar": "قرار، خطة، أو موعد؟",
+      "subtitle_en": "Decision, plan, or appointment?",
+      "level": "A2",
+      "minutes": 9,
+      "animation_id": "future",
+      "tags": ["future", "will", "going to", "arrangements", "predictions"],
+      "explanation_ar": "لا يوجد مستقبل واحد، بل عدة طرق — والاختيار يعتمد على نيتك:\n\n1) will + فعل أصلي: قرار لحظي، وعد، عرض، أو توقع.\n• I'll help you with that. (قرار في اللحظة)\n• I promise I'll call. (وعد)\n\n2) going to + فعل: نية مسبقة أو دليل مرئي.\n• We're going to visit my aunt next weekend. (خطة موجودة)\n• Look at those clouds! It's going to rain. (دليل أمامنا)\n\n3) المضارع المستمر: ترتيب مؤكد مع شخص أو موعد.\n• I'm meeting Sara at seven. (اتفقنا فعلاً)\n\n4) المضارع البسيط: جداول رسمية.\n• The train leaves at 6:40.\n\nقاعدة مهمة: بعد when / if / as soon as نستخدم المضارع وليس will.\n• I'll text you when I get home. (وليس when I will get)\n\nالفرق بين will و going to صغير في بعض الجمل، لكنه واضح عندما تكون الخطة مسبقة أو الدليل مرئياً.",
+      "explanation_en": "There is no single future form — the choice depends on your intention.\n\n1) will + base verb: an instant decision, a promise, an offer, or a prediction.\n• I'll help you with that. (decided right now)\n• I promise I'll call. (a promise)\n\n2) going to + verb: a previous intention or visible evidence.\n• We're going to visit my aunt next weekend. (an existing plan)\n• Look at those clouds! It's going to rain. (visible evidence)\n\n3) Present continuous: a fixed arrangement with a person or a time.\n• I'm meeting Sara at seven. (it is agreed)\n\n4) Present simple: official timetables.\n• The train leaves at 6:40.\n\nImportant: after when / if / as soon as, use a present form, not will.\n• I'll text you when I get home. (not when I will get)\n\nThe difference between will and going to is sometimes small, but it is clear when a plan already exists or the evidence is in front of you.",
+      "examples": [
+        { "en": "I'll help you with that.", "ar": "سأساعدك في ذلك.", "note_ar": "قرار لحظي ← will." },
+        { "en": "We're going to visit my aunt next weekend.", "ar": "سنزور عمتي نهاية الأسبوع القادم.", "note_ar": "خطة مسبقة ← going to." },
+        { "en": "I'm meeting the dentist at four.", "ar": "سأقابل طبيب الأسنان في الرابعة.", "note_ar": "موعد مؤكد ← مستمر." },
+        { "en": "The train leaves at 6:40.", "ar": "يغادر القطار السادسة وأربعين دقيقة.", "note_ar": "جدول ← مضارع بسيط." },
+        { "en": "Look at those clouds! It's going to rain.", "ar": "انظر إلى تلك الغيوم! ستمطر.", "note_ar": "دليل مرئي ← going to." }
+      ],
+      "key_points": [
+        { "ar": "will = قرار لحظي أو وعد أو توقع.", "en": "will = instant decision, promise or prediction." },
+        { "ar": "going to = نية مسبقة أو دليل مرئي.", "en": "going to = prior intention or visible evidence." },
+        { "ar": "المستمر = ترتيب مؤكد، والبسيط = جدول.", "en": "Continuous = fixed arrangement; simple = timetable." },
+        { "ar": "بعد when و if لا نستخدم will.", "en": "Never use will after when or if." }
+      ],
+      "exercises": [
+        {
+          "id": "u08e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: Look at those clouds! It ___ rain.",
+          "prompt_en": "Complete: Look at those clouds! It ___ rain.",
+          "options": ["will", "is going to", "is raining"],
+          "answer": 1,
+          "explain_ar": "دليل مرئي أمامنا ← going to.",
+          "explain_en": "Visible evidence in front of us takes going to."
+        },
+        {
+          "id": "u08e2",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: I ___ (meet) Sara at 7 tomorrow — it's arranged.",
+          "prompt_en": "Write the correct form: I ___ (meet) Sara at 7 tomorrow — it's arranged.",
+          "answers": ["am meeting", "'m meeting"],
+          "explain_ar": "موعد متفق عليه ← المضارع المستمر.",
+          "explain_en": "An agreed appointment takes the present continuous."
+        },
+        {
+          "id": "u08e3",
+          "type": "mcq",
+          "prompt_ar": "أكمل: Don't worry, I ___ call you tonight.",
+          "prompt_en": "Complete: Don't worry, I ___ call you tonight.",
+          "options": ["am going to", "will", "would"],
+          "answer": 1,
+          "explain_ar": "وعد في لحظة الكلام ← will.",
+          "explain_en": "A promise made at the moment of speaking takes will."
+        },
+        {
+          "id": "u08e4",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: We ___ (travel) to Turkey next summer. We already booked.",
+          "prompt_en": "Write the correct form: We ___ (travel) to Turkey next summer. We already booked.",
+          "answers": ["are going to travel", "are travelling", "are traveling"],
+          "explain_ar": "حجز مسبق ← خطة: are going to travel (أو are travelling).",
+          "explain_en": "A booking already exists, so use are going to travel or are travelling."
+        },
+        {
+          "id": "u08e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["The", "train", "leaves", "at", "six", "tomorrow."],
+          "explain_ar": "جدول رسمي ← مضارع بسيط.",
+          "explain_en": "An official timetable uses the present simple."
+        },
+        {
+          "id": "u08e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: I'll text you when I ___ home.",
+          "prompt_en": "Choose the correct form: I'll text you when I ___ home.",
+          "options": ["will get", "get", "am getting"],
+          "answer": 1,
+          "explain_ar": "بعد when نستخدم المضارع البسيط وليس will.",
+          "explain_en": "After when, use the present simple, not will."
+        }
+      ]
+    },
+    {
+      "id": "u09",
+      "order": 9,
+      "section": "modals",
+      "title_ar": "الأفعال الناقصة",
+      "title_en": "Modals: ability, obligation, advice",
+      "subtitle_ar": "can, must, should",
+      "subtitle_en": "can, must, should",
+      "level": "A2",
+      "minutes": 10,
+      "animation_id": "modals",
+      "tags": ["modals", "can", "must", "should", "have to", "advice"],
+      "explanation_ar": "الأفعال الناقصة كلمات صغيرة تغيّر نبرة الجملة كلها. القاعدة الذهبية: modal + فعل أصلي، بلا to وبلا s.\n• She can swim. (وليس can swims)\n\n1) القدرة: can / could\n• I can drive. — When I was five, I could swim.\n\n2) الإلزام: must / have to\n• You must wear a seatbelt. (قانون)\n• I have to finish this today. (التزام خارجي)\n\n3) فرق خطير — المنع مقابل عدم الضرورة:\n• You mustn't smoke here. (ممنوع تماماً)\n• You don't have to come early. (غير ضروري، لكن مسموح)\n\n4) النصيحة: should / ought to\n• You should see a doctor.\n\n5) الاحتمال: may / might / could\n• It might rain later.\n\n6) الاستنتاج: must (متأكد) / can't (مستحيل)\n• The lights are on — he must be home.\n• He can't be home; his car isn't here.\n\nmustn't ليست اختصاراً لـ don't have to — الأولى منع، والثانية حرية.",
+      "explanation_en": "Modals are small words that change the whole tone of a sentence. Golden rule: modal + base verb, with no to and no -s.\n• She can swim. (not can swims)\n\n1) Ability: can / could\n• I can drive. — When I was five, I could swim.\n\n2) Obligation: must / have to\n• You must wear a seatbelt. (a rule)\n• I have to finish this today. (external duty)\n\n3) A crucial difference — prohibition vs no necessity:\n• You mustn't smoke here. (it is forbidden)\n• You don't have to come early. (it is not necessary, but allowed)\n\n4) Advice: should / ought to\n• You should see a doctor.\n\n5) Possibility: may / might / could\n• It might rain later.\n\n6) Deduction: must (certain) / can't (impossible)\n• The lights are on — he must be home.\n• He can't be home; his car isn't here.\n\nmustn't is not the negative of don't have to: one forbids, the other frees you.",
+      "examples": [
+        { "en": "She can speak three languages.", "ar": "تستطيع التحدث بثلاث لغات.", "note_ar": "قدرة ← can + فعل أصلي." },
+        { "en": "You must wear a seatbelt.", "ar": "يجب أن تربط حزام الأمان.", "note_ar": "إلزام قانوني." },
+        { "en": "You don't have to come early.", "ar": "لست مضطراً للحضور مبكراً.", "note_ar": "غير ضروري، وليس ممنوعاً." },
+        { "en": "You should see a doctor.", "ar": "ينبغي أن ترى طبيباً.", "note_ar": "نصيحة ← should." },
+        { "en": "He must be at home; the lights are on.", "ar": "لا بد أنه في المنزل؛ الأنوار مضاءة.", "note_ar": "استنتاج قوي." }
+      ],
+      "key_points": [
+        { "ar": "modal + فعل أصلي بلا to وبلا s.", "en": "modal + base verb, no to and no -s." },
+        { "ar": "mustn't = ممنوع، don't have to = غير ضروري.", "en": "mustn't = forbidden; don't have to = not necessary." },
+        { "ar": "could للماضي أو للصيغة المهذبة.", "en": "could covers past ability or politeness." },
+        { "ar": "should للنصيحة، must للاستنتاج القوي.", "en": "should gives advice; must makes a strong deduction." }
+      ],
+      "exercises": [
+        {
+          "id": "u09e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: You ___ smoke here. It's forbidden.",
+          "prompt_en": "Complete: You ___ smoke here. It's forbidden.",
+          "options": ["mustn't", "don't have to", "shouldn't"],
+          "answer": 0,
+          "explain_ar": "forbidden = ممنوع ← mustn't.",
+          "explain_en": "Forbidden means mustn't — a strong prohibition."
+        },
+        {
+          "id": "u09e2",
+          "type": "mcq",
+          "prompt_ar": "أكمل: It's optional — you ___ bring anything.",
+          "prompt_en": "Complete: It's optional — you ___ bring anything.",
+          "options": ["mustn't", "don't have to", "can't"],
+          "answer": 1,
+          "explain_ar": "optional = غير ضروري ← don't have to.",
+          "explain_en": "Optional means it is not necessary: don't have to."
+        },
+        {
+          "id": "u09e3",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: When I was five, I ___ (can) swim.",
+          "prompt_en": "Write the correct form: When I was five, I ___ (can) swim.",
+          "answers": ["could"],
+          "explain_ar": "قدرة في الماضي ← could.",
+          "explain_en": "Past ability uses could."
+        },
+        {
+          "id": "u09e4",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: You look tired. You ___ take a break.",
+          "prompt_en": "Choose the correct form: You look tired. You ___ take a break.",
+          "options": ["should", "must", "can"],
+          "answer": 0,
+          "explain_ar": "نصيحة لطيفة ← should.",
+          "explain_en": "A friendly recommendation takes should."
+        },
+        {
+          "id": "u09e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["She", "can", "speak", "three", "languages."],
+          "explain_ar": "can + الفعل الأصلي بلا to.",
+          "explain_en": "can + base verb, with no to."
+        },
+        {
+          "id": "u09e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: The lights are on — he ___ be at home.",
+          "prompt_en": "Choose the correct form: The lights are on — he ___ be at home.",
+          "options": ["must", "mustn't", "can't"],
+          "answer": 0,
+          "explain_ar": "دليل قوي يشير إلى استنتاج ← must.",
+          "explain_en": "Strong evidence leads to a confident deduction: must."
+        }
+      ]
+    },
+    {
+      "id": "u10",
+      "order": 10,
+      "section": "passive",
+      "title_ar": "المبني للمجهول",
+      "title_en": "The Passive",
+      "subtitle_ar": "الحدث أهم من الفاعل",
+      "subtitle_en": "The action matters more than the doer",
+      "level": "B1",
+      "minutes": 9,
+      "animation_id": "passive",
+      "tags": ["passive", "be", "past participle", "by", "reported"],
+      "explanation_ar": "في المبني للمجهول نُقدّم المفعول ونؤخر الفاعل، لأن النتيجة أو الحدث أهم من الذي فعله.\n\nالتركيب: be (في زمن الجملة) + التصريف الثالث.\n• English is spoken all over the world. (مضارع بسيط)\n• This bridge was built in 1932. (ماضي)\n• The report will be sent tomorrow. (مستقبل)\n• My car is being repaired. (مستمر)\n• The room has been cleaned. (تام)\n\nزمن الجملة يتحدد من be، والفعل الرئيسي يبقى في التصريف الثالث دائماً.\n\nالفاعل يُذكر بـ by فقط إذا كان مهماً:\n• This song was written by Mozart.\n• The road was closed. (لا نعرف من أغلقه، أو لا يهم)\n\nلا تُبنى الأفعال اللازمة (intransitive) للمجهول: happen, arrive, sleep, die.\n• The accident happened last night. (وليس was happened)\n\nمتى نستخدمه؟ في الأخبار العلمية، والتقارير، والتعليمات، وحين يكون الفاعل مجهولاً أو بديهياً.",
+      "explanation_en": "In the passive, the object moves to the front and the doer moves back, because the result or the event matters more than who did it.\n\nForm: be (in the tense of the sentence) + past participle.\n• English is spoken all over the world. (present simple)\n• This bridge was built in 1932. (past)\n• The report will be sent tomorrow. (future)\n• My car is being repaired. (continuous)\n• The room has been cleaned. (perfect)\n\nThe tense lives in be; the main verb always stays as a past participle.\n\nMention the agent with by only when it is important:\n• This song was written by Mozart.\n• The road was closed. (we don't know or care who closed it)\n\nIntransitive verbs cannot be passive: happen, arrive, sleep, die.\n• The accident happened last night. (not was happened)\n\nUse it in science, reports, instructions, and whenever the doer is unknown or obvious.",
+      "examples": [
+        { "en": "English is spoken all over the world.", "ar": "تُتحدث الإنجليزية في كل أنحاء العالم.", "note_ar": "مضارع بسيط مبني للمجهول." },
+        { "en": "This bridge was built in 1932.", "ar": "بُني هذا الجسر عام 1932.", "note_ar": "was + built." },
+        { "en": "The report will be sent tomorrow.", "ar": "سيُرسل التقرير غداً.", "note_ar": "will be + sent." },
+        { "en": "My car is being repaired.", "ar": "سيارتي قيد الإصلاح.", "note_ar": "is being + repaired." },
+        { "en": "This song was written by Mozart.", "ar": "كتب هذه الأغنية موتسارت.", "note_ar": "الفاعل مهم ← by." }
+      ],
+      "key_points": [
+        { "ar": "be + التصريف الثالث، والزمن من be.", "en": "be + past participle; the tense comes from be." },
+        { "ar": "by + الفاعل اختياري، ويُذكر عند الأهمية فقط.", "en": "by + agent is optional and used only when important." },
+        { "ar": "الأفعال اللازمة لا تُبنى للمجهول.", "en": "Intransitive verbs cannot be passive." },
+        { "ar": "شائع في العلم والتقارير والتعليمات.", "en": "Common in science, reports and instructions." }
+      ],
+      "exercises": [
+        {
+          "id": "u10e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: The letter ___ yesterday.",
+          "prompt_en": "Complete: The letter ___ yesterday.",
+          "options": ["sent", "was sent", "is sent"],
+          "answer": 1,
+          "explain_ar": "ماضٍ + مبني للمجهول ← was sent.",
+          "explain_en": "A past passive needs was + sent."
+        },
+        {
+          "id": "u10e2",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: Coffee ___ (grow) in Brazil.",
+          "prompt_en": "Write the correct form: Coffee ___ (grow) in Brazil.",
+          "answers": ["is grown"],
+          "explain_ar": "حقيقة عامة + مبني للمجهول ← is grown.",
+          "explain_en": "A general fact in the passive takes is grown."
+        },
+        {
+          "id": "u10e3",
+          "type": "mcq",
+          "prompt_ar": "أكمل: The new hospital ___ next year.",
+          "prompt_en": "Complete: The new hospital ___ next year.",
+          "options": ["will build", "will be built", "is building"],
+          "answer": 1,
+          "explain_ar": "مستقبل + مجهول ← will be built.",
+          "explain_en": "A future passive is will be + past participle."
+        },
+        {
+          "id": "u10e4",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: The room ___ (clean) at the moment.",
+          "prompt_en": "Write the correct form: The room ___ (clean) at the moment.",
+          "answers": ["is being cleaned"],
+          "explain_ar": "مستمر + مجهول ← is being cleaned.",
+          "explain_en": "A passive action in progress takes is being cleaned."
+        },
+        {
+          "id": "u10e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["This", "song", "was", "written", "by", "Mozart."],
+          "explain_ar": "was + التصريف الثالث + by + الفاعل.",
+          "explain_en": "was + past participle + by + agent."
+        },
+        {
+          "id": "u10e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: The accident ___ last night.",
+          "prompt_en": "Choose the correct form: The accident ___ last night.",
+          "options": ["happened", "was happened", "is happened"],
+          "answer": 0,
+          "explain_ar": "happen فعل لازم لا يُبنى للمجهول.",
+          "explain_en": "Happen is intransitive, so it has no passive form."
+        }
+      ]
+    },
+    {
+      "id": "u11",
+      "order": 11,
+      "section": "adjectives-adverbs",
+      "title_ar": "المقارنة والتفضيل",
+      "title_en": "Comparatives & Superlatives",
+      "subtitle_ar": "أطول، أذكى، والأفضل",
+      "subtitle_en": "Taller, smarter, the best",
+      "level": "A2",
+      "minutes": 8,
+      "animation_id": "comparatives",
+      "tags": ["comparatives", "superlatives", "than", "as as", "adjectives"],
+      "explanation_ar": "المقارنة تجعل وصفك دقيقاً، والقاعدة تتبع طول الصفة:\n\n• صفة قصيرة (مقطع واحد): + er + than\n  faster than — taller than — older than\n• صفة طويلة (مقطعان أو أكثر): more + صفة + than\n  more expensive than — more interesting than\n• التفضيل: the + est، أو the most + صفة\n  the fastest — the most beautiful\n\nإملاء مهم:\n• big ← bigger (نضاعف الحرف الأخير)\n• happy ← happier (y تصبح i)\n• large ← larger (نحذف e)\n\nشواذ أساسية:\n• good ← better ← best\n• bad ← worse ← worst\n• far ← farther / further ← farthest / furthest\n\nالمساواة: as + صفة + as\n• My phone is as fast as yours.\nالنفي: not as … as = أقل من\n• This test isn't as hard as the last one.\n\nخطأ شائع: لا تجمع بين er و more. قل easier، وليس more easier.",
+      "explanation_en": "Comparison makes your description precise, and the form depends on the length of the adjective.\n\n• Short adjective (one syllable): + er + than\n  faster than — taller than — older than\n• Longer adjective (two syllables or more): more + adjective + than\n  more expensive than — more interesting than\n• Superlative: the + est, or the most + adjective\n  the fastest — the most beautiful\n\nSpelling matters:\n• big → bigger (double the final consonant)\n• happy → happier (y becomes i)\n• large → larger (drop the e)\n\nKey irregulars:\n• good → better → best\n• bad → worse → worst\n• far → farther / further → farthest / furthest\n\nEquality: as + adjective + as\n• My phone is as fast as yours.\nNegative: not as … as means less than\n• This test isn't as hard as the last one.\n\nCommon mistake: never combine -er with more. Say easier, not more easier.",
+      "examples": [
+        { "en": "This bag is heavier than that one.", "ar": "هذه الحقيبة أثقل من تلك.", "note_ar": "صفة قصيرة + er + than." },
+        { "en": "She is the most organised person I know.", "ar": "هي أكثر شخص منظم أعرفه.", "note_ar": "صفة طويلة ← the most." },
+        { "en": "My phone is as fast as yours.", "ar": "هاتفي سريع مثل هاتفك.", "note_ar": "مساواة: as … as." },
+        { "en": "Today is hotter than yesterday.", "ar": "اليوم أشد حرارة من أمس.", "note_ar": "hot ← hotter (مضاعفة الحرف)." },
+        { "en": "This is the best coffee in town.", "ar": "هذه أفضل قهوة في المدينة.", "note_ar": "good ← best." }
+      ],
+      "key_points": [
+        { "ar": "صفة قصيرة: er + than، وطويلة: more + صفة.", "en": "Short adjectives take -er + than; long ones take more." },
+        { "ar": "التفضيل: the + est أو the most.", "en": "Superlative: the + -est or the most." },
+        { "ar": "المساواة: as + صفة + as.", "en": "Equality: as + adjective + as." },
+        { "ar": "لا تقل more easier.", "en": "Never say more easier." }
+      ],
+      "exercises": [
+        {
+          "id": "u11e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: This exercise is ___ than the last one.",
+          "prompt_en": "Complete: This exercise is ___ than the last one.",
+          "options": ["easy", "easier", "more easy"],
+          "answer": 1,
+          "explain_ar": "easy صفة قصيرة ← easier، ولا نضيف more.",
+          "explain_en": "Easy is a short adjective: easier — never more easy."
+        },
+        {
+          "id": "u11e2",
+          "type": "mcq",
+          "prompt_ar": "أكمل: She is ___ student in the class.",
+          "prompt_en": "Complete: She is ___ student in the class.",
+          "options": ["the cleverest", "more clever", "cleverest"],
+          "answer": 0,
+          "explain_ar": "تفضيل بين مجموعة ← the + est.",
+          "explain_en": "A superlative inside a group needs the + -est."
+        },
+        {
+          "id": "u11e3",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: My new laptop is ___ (fast) than my old one.",
+          "prompt_en": "Write the correct form: My new laptop is ___ (fast) than my old one.",
+          "answers": ["faster"],
+          "explain_ar": "fast صفة قصيرة + er.",
+          "explain_en": "Fast is short, so it takes -er: faster."
+        },
+        {
+          "id": "u11e4",
+          "type": "fill",
+          "prompt_ar": "اكتب الصيغة الصحيحة: This is ___ (good) coffee I've ever had.",
+          "prompt_en": "Write the correct form: This is ___ (good) coffee I've ever had.",
+          "answers": ["the best"],
+          "explain_ar": "good شاذة، وتفضيلها the best.",
+          "explain_en": "Good is irregular; its superlative is the best."
+        },
+        {
+          "id": "u11e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["Today", "is", "hotter", "than", "yesterday."],
+          "explain_ar": "hot ← hotter، ثم than للمقارنة.",
+          "explain_en": "hot becomes hotter, followed by than."
+        },
+        {
+          "id": "u11e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: He isn't as tall ___ his brother.",
+          "prompt_en": "Choose the correct form: He isn't as tall ___ his brother.",
+          "options": ["than", "as", "like"],
+          "answer": 1,
+          "explain_ar": "تركيب المساواة/النفي هو as … as.",
+          "explain_en": "The structure is as … as, even in the negative."
+        }
+      ]
+    },
+    {
+      "id": "u12",
+      "order": 12,
+      "section": "articles-nouns",
+      "title_ar": "أدوات التعريف",
+      "title_en": "Articles: a, an, the",
+      "subtitle_ar": "أي واحد تقصد؟",
+      "subtitle_en": "Which one do you mean?",
+      "level": "A1",
+      "minutes": 9,
+      "animation_id": "articles",
+      "tags": ["articles", "a", "an", "the", "zero article", "nouns"],
+      "explanation_ar": "الأدوات صغيرة، لكنها تحدد ما إذا كان المستمع يعرف عن أي شيء تتحدث.\n\na / an = شيء واحد غير محدد، يُذكر لأول مرة.\n• I saw a dog. The dog was friendly.\n• She's an engineer.\n\nالقاعدة صوتية لا كتابية: a قبل الحروف الساكنة صوتاً، وan قبل حروف العلة صوتاً.\n• an hour (الـ h صامتة)\n• a university (تبدأ بصوت /juː/)\n\nthe = شيء محدد يعرفه المستمع، أو فريد من نوعه.\n• Close the door. (الباب الذي بيننا)\n• The sun is shining. (وحيدة)\n• The best café in town.\n\nبدون أداة (zero article):\n• جمع عام: I love books.\n• اسم غير معدود عام: Water is essential.\n• أسماء الأعلام والمدن والدول: I live in Cairo.\n• الوجبات والأيام: We have lunch at noon.\n\nقاعدة عملية: اسأل نفسك «هل يعرف المستمع أي واحد أقصد؟» إذا كانت الإجابة نعم، فاستخدم the.",
+      "explanation_en": "Articles are tiny, but they decide whether your listener knows which thing you mean.\n\na / an = one unspecified thing, mentioned for the first time.\n• I saw a dog. The dog was friendly.\n• She's an engineer.\n\nThe rule is about sound, not spelling: a before consonant sounds, an before vowel sounds.\n• an hour (silent h)\n• a university (starts with /juː/)\n\nthe = a specific thing the listener knows, or a unique one.\n• Close the door. (the one between us)\n• The sun is shining. (there is only one)\n• The best café in town.\n\nNo article (zero article):\n• general plurals: I love books.\n• general uncountables: Water is essential.\n• names of people, cities and countries: I live in Cairo.\n• meals and days: We have lunch at noon.\n\nPractical rule: ask yourself, does my listener know which one I mean? If yes, use the.",
+      "examples": [
+        { "en": "I saw a dog. The dog was friendly.", "ar": "رأيت كلباً. كان الكلب ودوداً.", "note_ar": "أول ذكر a، ثم the لأنه معروف." },
+        { "en": "She's an engineer.", "ar": "هي مهندسة.", "note_ar": "an قبل صوت علة." },
+        { "en": "The sun is shining.", "ar": "الشمس مشرقة.", "note_ar": "شيء فريد ← the." },
+        { "en": "I love music.", "ar": "أحب الموسيقى.", "note_ar": "اسم غير معدود عام ← بلا أداة." },
+        { "en": "He plays the piano very well.", "ar": "يعزف البيانو جيداً.", "note_ar": "الآلات الموسيقية تأخذ the." }
+      ],
+      "key_points": [
+        { "ar": "a/an = واحد غير محدد، والاختيار حسب الصوت.", "en": "a/an = one unspecified thing; choose by sound." },
+        { "ar": "the = شيء يعرفه المستمع أو فريد.", "en": "the = known to the listener, or unique." },
+        { "ar": "الجمع العام والأسماء غير المعدودة بلا أداة.", "en": "General plurals and uncountables take no article." },
+        { "ar": "الآلات الموسيقية تأخذ the.", "en": "Musical instruments take the." }
+      ],
+      "exercises": [
+        {
+          "id": "u12e1",
+          "type": "mcq",
+          "prompt_ar": "أكمل: I bought ___ umbrella yesterday.",
+          "prompt_en": "Complete: I bought ___ umbrella yesterday.",
+          "options": ["a", "an", "the"],
+          "answer": 1,
+          "explain_ar": "umbrella تبدأ بصوت علة ← an.",
+          "explain_en": "Umbrella starts with a vowel sound, so use an."
+        },
+        {
+          "id": "u12e2",
+          "type": "mcq",
+          "prompt_ar": "أكمل: ___ moon looks bright tonight.",
+          "prompt_en": "Complete: ___ moon looks bright tonight.",
+          "options": ["A", "An", "The"],
+          "answer": 2,
+          "explain_ar": "القمر فريد من نوعه ← the.",
+          "explain_en": "There is only one moon, so use the."
+        },
+        {
+          "id": "u12e3",
+          "type": "fill",
+          "prompt_ar": "اكتب الأداة الصحيحة: She is ___ honest person.",
+          "prompt_en": "Write the correct article: She is ___ honest person.",
+          "answers": ["an"],
+          "explain_ar": "honest تبدأ بصوت علة (h صامتة) ← an.",
+          "explain_en": "Honest begins with a vowel sound because the h is silent: an."
+        },
+        {
+          "id": "u12e4",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: I like ___ books.",
+          "prompt_en": "Choose the correct option: I like ___ books.",
+          "options": ["a", "the", "— (no article)"],
+          "answer": 2,
+          "explain_ar": "حديث عام عن الكتب ← بلا أداة.",
+          "explain_en": "A general statement about books takes no article."
+        },
+        {
+          "id": "u12e5",
+          "type": "drag",
+          "prompt_ar": "رتّب الكلمات لتكوين جملة صحيحة.",
+          "prompt_en": "Put the words in the correct order.",
+          "tokens": ["The", "dog", "next", "door", "barks", "at", "night."],
+          "explain_ar": "the لأن الكلب محدد بـ next door.",
+          "explain_en": "The is used because the dog is specified by next door."
+        },
+        {
+          "id": "u12e6",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: He plays ___ piano very well.",
+          "prompt_en": "Choose the correct option: He plays ___ piano very well.",
+          "options": ["a", "the", "— (no article)"],
+          "answer": 1,
+          "explain_ar": "الآلات الموسيقية تأخذ the.",
+          "explain_en": "Musical instruments take the."
+        },
+        {
+          "id": "u12e7",
+          "type": "mcq",
+          "prompt_ar": "اختر الصحيح: We need ___ information.",
+          "prompt_en": "Choose the correct option: We need ___ information.",
+          "options": ["an", "a", "— (no article)"],
+          "answer": 2,
+          "explain_ar": "information اسم غير معدود ← بلا أداة.",
+          "explain_en": "Information is uncountable, so it takes no article."
+        }
+      ]
+    }
+  ]
+}

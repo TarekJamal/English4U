@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لقاعدة Past Simple: زيارة تنتهي عند الباب، أثر أقدام ثابت، وتقويم يقلب إلى الأمس."/>
+<title>Unit 03 · Past Simple — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a class="is-on" href="unit-03.html" aria-current="page">03</a>
+      <a href="unit-04.html">04</a>
+      <a href="unit-05.html">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a href="unit-11.html">11</a>
+      <a href="unit-12.html">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Past Simple</p>
+    <h1>زارت خالتها أمس</h1>
+    <p class="demo-sub">فعل انتهى وبقي أثره: مشية إلى الباب، طرقتان، باب ينفتح، وأثر أقدام لا يتحرك بعد الآن. التقويم يقلب إلى <b>YESTERDAY</b> كتأكيد زمني.</p>
+    <div class="demo-tags">
+      <span>anticipation</span>
+      <span>follow-through</span>
+      <span>stagger 120ms</span>
+      <span>clip-path morph</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.05–0.55</b> — ميل خفيف للخلف قبل أول خطوة، مع تمايل الشجرة.</li>
+      <li><b>0.35–1.90</b> — المشي 206px صعوداً على الطريق: ساقان متعاكستان، ذراعان بإزاحة، وارتفاع جسم 3px لكل خطوة.</li>
+      <li><b>1.90–2.98</b> — <code>squash</code> عند التوقف (1.06 × 0.93) ثم طرقتان بارتداد.</li>
+      <li><b>2.55–3.40</b> — الباب ينفتح، شعاع ضوء يتمدد بـ <code>clip-path</code>، والخالة تظهر في الفتحة.</li>
+      <li><b>2.90–3.60</b> — ستة آثار أقدام تظهر بإزاحة 120ms، ثم التقويم يقلب وورقة تسقط ورقعة الغروب تخفّت المشهد.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>«الماضي» يُروى بـ <b>أثر ثابت</b>: الأقدام تتكوّن مرة واحدة ولا تتحرك ثانية — لا حلقات تكرار.</li>
+      <li>الغروب يأتي متأخراً (3.95s) ليخدم المعنى لا الزينة: الوقت مضى.</li>
+      <li>شعاع الباب هو المورف الوحيد، وباقي الحركة <code>transform/opacity</code> لضمان 60fps.</li>
+    </ul>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-03.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-03.js";
+
+  // معاينة وضع تقليل الحركة: unit-03.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

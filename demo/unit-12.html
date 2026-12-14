@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="color-scheme" content="light"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232563EB'/%3E%3Cpath d='M11 8h4v12h7v4H11z' fill='%23F8FAFC'/%3E%3C/svg%3E"/>
+<meta name="description" content="مشهد SVG متحرك لصيغة المقارنة: نبتتان على حافة نافذة تنموان بمعدلين مختلفين، ومسطرة وقوس taller than يثبتان الفرق."/>
+<title>Unit 12 · Comparatives — Lingua Motion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="demo.css?v=4"/>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="demo-head">
+    <a class="demo-brand" href="index.html"><span class="logo">L</span><span>Lingua Motion</span></a>
+    <nav class="demo-nav" aria-label="مشاهد الأنيميشن">
+      <a href="unit-01.html">01</a>
+      <a href="unit-02.html">02</a>
+      <a href="unit-03.html">03</a>
+      <a href="unit-04.html">04</a>
+      <a href="unit-05.html">05</a>
+      <a href="unit-06.html">06</a>
+      <a href="unit-07.html">07</a>
+      <a href="unit-08.html">08</a>
+      <a href="unit-09.html">09</a>
+      <a href="unit-10.html">10</a>
+      <a href="unit-11.html">11</a>
+      <a class="is-on" href="unit-12.html" aria-current="page">12</a>
+    </nav>
+  </header>
+
+  <section class="demo-title">
+    <p class="demo-eyebrow">Comparatives</p>
+    <h1>نبتتان على النافذة: أيّهما أطول؟</h1>
+    <p class="demo-sub">نافذة عند الغروب، نبتتان في أصيصين على الحافة نفسها. اليسرى تنمو قليلاً، واليمنى تنمو أكثر، فتتجاوزها. مسطرة على اليمين وعلامتان ذهبيتان وخطّان متقطّعان يجعلان الفرق مقروءاً، وقوس <b>taller than</b> يرسم المسافة بين القمّتين.</p>
+    <div class="demo-tags">
+      <span>two-plant growth</span>
+      <span>stagger 150ms</span>
+      <span>clip-path light morph</span>
+      <span>taller than</span>
+      <span>5 ثواني</span>
+    </div>
+  </section>
+
+  <div id="stage"></div>
+
+  <section class="demo-notes">
+    <h2>السيناريو الزمني</h2>
+    <ol>
+      <li><b>0.00–0.65</b> — النافذة تفتح بحركة spring، والحافة تنزل بعد 100ms، ثم الأصيصان بإزاحة 150ms.</li>
+      <li><b>0.60–1.65</b> — الساقان تنموان من التربة بـ <code>scaleY</code> (إزاحة 150ms بينهما)، واليسرى تتوقف أقصر.</li>
+      <li><b>1.00–2.00</b> — ثماني أوراق تتفتّح بإزاحة 100ms داخل النبتة، مع شررتين صغيرتين عند اكتمال النمو.</li>
+      <li><b>1.70–2.20</b> — المسطرة تدخل من أسفل، وخطّا القياس يمتدّان من كل قمة إلى المسطرة.</li>
+      <li><b>1.90–2.60</b> — قضيب القياس يمتلئ من الأسفل حتى علامة النبتة الطويلة بمورف <code>clip-path</code>.</li>
+      <li><b>1.80–2.65</b> — الضوء المسكوب على الحافة يتّسع من شريحة رقيقة إلى بقعة كاملة.</li>
+      <li><b>2.05–2.70</b> — قوس <b>taller than</b> يرتفع بين العلامتين، ثم رأسه وتسميته.</li>
+      <li><b>2.45–4.20</b> — نحلة تدخل من اليمين وتحوّم فوق الأصيص الطويل بأجنحة ترفرف 9 مرات.</li>
+    </ol>
+  </section>
+
+  <section class="demo-notes">
+    <h2>قرارات التصميم</h2>
+    <ul>
+      <li>المقارنة تحتاج <b>طرفين متماثلين</b>: نبتتان في أصيصين متشابهين على حافة واحدة، لا تفاحة وكرسي.</li>
+      <li>النمو من الأسفل إلى الأعلى يحاكي بناء الصفة: <b>tall</b> ثم <b>+er</b> ثم <b>than</b>.</li>
+      <li>المسطرة تحوّل «أطول» من رأي إلى قياس: علامتان ورقمان مرئيان بلا حاجة لأرقام مكتوبة.</li>
+      <li>الضوء المسكوب يتّسع بعد اكتمال النمو كمكافأة بصرية هادئة، وليس قبلها.</li>
+      <li>النحلة حركة ثانوية تكسر جمود المسطرة وتُبقي المشهد حيّاً في آخر ثانيتين.</li>
+      <li>الأزرق للقصير والكهرماني للطويل والأخضر للنمو — نفس التوكنات المستخدمة في الوحدات السابقة.</li>
+    </ul>
+  </section>
+
+  <section class="demo-notes">
+    <h2>تحقق من المعايير الاثني عشر</h2>
+    <ol>
+      <li>SVG بالكود فقط — لا صور ولا مكتبات.</li>
+      <li>transform + opacity فقط، مع clip-path للضوء والقضيب.</li>
+      <li>easing: <code>cubic-bezier(.4,0,.2,1)</code> و<code>.34,1.56,.64,1</code>.</li>
+      <li>stagger: الأصيصان 150ms، الساقان 150ms، الأوراق 100ms، الشرر 50ms.</li>
+      <li>حركة ثانوية: سحاب، نجوم، نحلة، ظل، هالة نافذة، وميض قاعدة.</li>
+      <li>parallax: طبقتا ذرّات 18px/22px وسحابتان 26px/34px.</li>
+      <li>morph: ضوء الحافة وقضيب القياس بـ <code>clip-path</code>.</li>
+      <li>تزامن Web Speech عبر <code>runtime.js</code> (كلمة كل 350ms).</li>
+      <li>تشغيل/إيقاف، إعادة، سرعات 0.5×/1×/1.5×.</li>
+      <li>احترام <code>prefers-reduced-motion</code> و<code>?reduced=1</code>.</li>
+      <li>تعليقات عربية في كل قسم.</li>
+      <li>ملف مستقل: <code>animations/unit-12.js</code>.</li>
+    </ol>
+  </section>
+
+  <p class="demo-foot">الملف: <code>animations/unit-12.js</code> · المشغّل: <code>animations/runtime.js</code></p>
+</main>
+
+<script type="module">
+  import { mountAnimation } from "../animations/runtime.js";
+  import scene from "../animations/unit-12.js";
+
+  // معاينة وضع تقليل الحركة: unit-12.html?reduced=1
+  if (new URLSearchParams(location.search).has("reduced")) {
+    document.documentElement.dataset.reduceMotion = "1";
+  }
+
+  const player = mountAnimation(document.querySelector("#stage"), scene);
+  window.linguaPlayer = player;
+</script>
+</body>
+</html>

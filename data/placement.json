@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "minutes": 8,
+  "questions": [
+    {
+      "id": "pl01",
+      "level": "A1",
+      "prompt_ar": "اختر الصيغة الصحيحة: My sister ___ coffee every morning.",
+      "prompt_en": "Choose the correct form: My sister ___ coffee every morning.",
+      "options": ["drinks", "drink", "drinking", "drank"],
+      "answer": 0,
+      "explain_ar": "المضارع البسيط مع he/she/it يأخذ s: drinks.",
+      "explain_en": "Present simple with he/she/it takes -s: drinks."
+    },
+    {
+      "id": "pl02",
+      "level": "A1",
+      "prompt_ar": "اختر أداة التعريف الصحيحة: I saw ___ elephant at the zoo.",
+      "prompt_en": "Choose the correct article: I saw ___ elephant at the zoo.",
+      "options": ["a", "an", "the", "— (no article)"],
+      "answer": 1,
+      "explain_ar": "elephant تبدأ بصوت متحرك، لذلك نستخدم an.",
+      "explain_en": "Elephant starts with a vowel sound, so we use an."
+    },
+    {
+      "id": "pl03",
+      "level": "A1",
+      "prompt_ar": "اختر الفعل الماضي الصحيح: We ___ to the beach last weekend.",
+      "prompt_en": "Choose the correct past verb: We ___ to the beach last weekend.",
+      "options": ["go", "went", "gone", "going"],
+      "answer": 1,
+      "explain_ar": "went هي صيغة الماضي البسيط من go.",
+      "explain_en": "Went is the past simple form of go."
+    },
+    {
+      "id": "pl04",
+      "level": "A1",
+      "prompt_ar": "اختر حرف الجر الصحيح: The book is ___ the table.",
+      "prompt_en": "Choose the correct preposition: The book is ___ the table.",
+      "options": ["on", "in", "at", "from"],
+      "answer": 0,
+      "explain_ar": "نستخدم on لشيء موضوع على سطح.",
+      "explain_en": "We use on for something resting on a surface."
+    },
+    {
+      "id": "pl05",
+      "level": "A2",
+      "prompt_ar": "اختر الصيغة الصحيحة: I ___ this film before.",
+      "prompt_en": "Choose the correct form: I ___ this film before.",
+      "options": ["saw", "have seen", "see", "am seeing"],
+      "answer": 1,
+      "explain_ar": "before مع خبرة في الماضي غير محدّد تناسب المضارع التام: have seen.",
+      "explain_en": "Before with an unspecified past experience calls for the present perfect: have seen."
+    },
+    {
+      "id": "pl06",
+      "level": "A2",
+      "prompt_ar": "اختر المقارنة الصحيحة: This bag is ___ than mine.",
+      "prompt_en": "Choose the correct comparative: This bag is ___ than mine.",
+      "options": ["heavy", "heavier", "heaviest", "more heavy"],
+      "answer": 1,
+      "explain_ar": "الصفة القصيرة المنتهية بـ y تتحول إلى heavier.",
+      "explain_en": "A short adjective ending in -y becomes heavier."
+    },
+    {
+      "id": "pl07",
+      "level": "A2",
+      "prompt_ar": "اختر الصيغة الأنسب: Look at those clouds! It ___ rain.",
+      "prompt_en": "Choose the best form: Look at those clouds! It ___ rain.",
+      "options": ["is going to", "will", "going", "rains"],
+      "answer": 0,
+      "explain_ar": "دليل مرئي الآن (الغيوم) → is going to.",
+      "explain_en": "Visible evidence now (the clouds) → is going to."
+    },
+    {
+      "id": "pl08",
+      "level": "A2",
+      "prompt_ar": "اختر الكلمة الصحيحة: There isn't ___ milk in the fridge.",
+      "prompt_en": "Choose the correct word: There isn't ___ milk in the fridge.",
+      "options": ["many", "much", "a few", "several"],
+      "answer": 1,
+      "explain_ar": "milk اسم غير معدود، لذلك نستخدم much في النفي.",
+      "explain_en": "Milk is uncountable, so we use much in negatives."
+    },
+    {
+      "id": "pl09",
+      "level": "B1",
+      "prompt_ar": "اختر المبني للمجهول الصحيح: The bridge ___ in 1998.",
+      "prompt_en": "Choose the correct passive form: The bridge ___ in 1998.",
+      "options": ["built", "was built", "is built", "has built"],
+      "answer": 1,
+      "explain_ar": "المبني للمجهول في الماضي: was + التصريف الثالث built.",
+      "explain_en": "Past passive: was + past participle built."
+    },
+    {
+      "id": "pl10",
+      "level": "B1",
+      "prompt_ar": "اختر الصيغة الصحيحة: If I ___ more time, I would learn the guitar.",
+      "prompt_en": "Choose the correct form: If I ___ more time, I would learn the guitar.",
+      "options": ["have", "had", "will have", "would have"],
+      "answer": 1,
+      "explain_ar": "الشرط الثاني (افتراض غير واقعي) يستخدم had + would.",
+      "explain_en": "The second conditional (unreal present) uses had + would."
+    },
+    {
+      "id": "pl11",
+      "level": "B1",
+      "prompt_ar": "اختر الصيغة الصحيحة: She said she ___ tired.",
+      "prompt_en": "Choose the correct form: She said she ___ tired.",
+      "options": ["is", "was", "will be", "has been"],
+      "answer": 1,
+      "explain_ar": "في الكلام المنقول نُرجع الزمن خطوة للخلف: is → was.",
+      "explain_en": "In reported speech we backshift the tense: is → was."
+    },
+    {
+      "id": "pl12",
+      "level": "B1",
+      "prompt_ar": "اختر ضمير الوصل الصحيح: The woman ___ helped me was very kind.",
+      "prompt_en": "Choose the correct relative pronoun: The woman ___ helped me was very kind.",
+      "options": ["which", "who", "whose", "where"],
+      "answer": 1,
+      "explain_ar": "نستخدم who للإشارة إلى شخص هو فاعل الجملة الوصلية.",
+      "explain_en": "Use who for a person acting as the subject of the relative clause."
+    },
+    {
+      "id": "pl13",
+      "level": "B2",
+      "prompt_ar": "اختر الصيغة الصحيحة: You ___ told me — I would have helped.",
+      "prompt_en": "Choose the correct form: You ___ told me — I would have helped.",
+      "options": ["should have", "must have", "could", "ought"],
+      "answer": 0,
+      "explain_ar": "should have + التصريف الثالث يعبّر عن نقد أو أسف على شيء لم يحدث.",
+      "explain_en": "Should have + past participle criticises or regrets something that didn't happen."
+    },
+    {
+      "id": "pl14",
+      "level": "B2",
+      "prompt_ar": "اختر الترتيب الصحيح: Hardly ___ the door when the phone rang.",
+      "prompt_en": "Choose the correct order: Hardly ___ the door when the phone rang.",
+      "options": ["I had closed", "had I closed", "I closed", "did I close"],
+      "answer": 1,
+      "explain_ar": "بعد Hardly في بداية الجملة نستخدم القلب: had I closed.",
+      "explain_en": "After a fronted Hardly we invert: had I closed."
+    },
+    {
+      "id": "pl15",
+      "level": "B2",
+      "prompt_ar": "اختر الصيغة الصحيحة: I'm looking forward to ___ from you.",
+      "prompt_en": "Choose the correct form: I'm looking forward to ___ from you.",
+      "options": ["hear", "hearing", "heard", "be heard"],
+      "answer": 1,
+      "explain_ar": "بعد to في look forward to يأتي اسم أو -ing: hearing.",
+      "explain_en": "In look forward to, to is a preposition, so we use -ing: hearing."
+    }
+  ]
+}

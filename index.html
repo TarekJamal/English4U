@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Lingua — قواعد الإنجليزية بالصورة</title>
+  <meta name="description" content="تعلّم قواعد اللغة الإنجليزية بالعربية والإنجليزية عبر شرح مبسّط، أنيميشن توضيحي، تمارين قصيرة، وبطاقات مراجعة تعمل دون إنترنت." />
+  <meta name="theme-color" content="#f8fafc" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Lingua" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+
+  <!-- الخطوط: preconnect لتقليل زمن الاتصال -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap"
+  />
+
+  <!-- Tailwind (CDN) — يُحمّل بـ defer حتى لا يعيق الرسم الأول -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms" defer></script>
+  <script defer>
+    window.tailwind = window.tailwind || {};
+    window.tailwind.config = {
+      darkMode: ["selector", '[data-theme="dark"]'],
+      theme: {
+        extend: {
+          colors: {
+            brand: { DEFAULT: "#2563EB", 600: "#1D4ED8", soft: "#EFF6FF" },
+            amber: { DEFAULT: "#F59E0B", soft: "#FEF3C7" },
+          },
+          fontFamily: {
+            sans: ["Inter", "Cairo", "system-ui", "sans-serif"],
+            arabic: ["Cairo", "Inter", "system-ui", "sans-serif"],
+          },
+          borderRadius: { xl2: "26px" },
+        },
+      },
+    };
+  </script>
+
+  <!-- نظام التصميم (محلي، لا يعتمد على الشبكة) -->
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/units.css" />
+  <link rel="stylesheet" href="css/unit.css" />
+  <link rel="stylesheet" href="css/animation-stage.css" />
+  <link rel="stylesheet" href="css/explain.css" />
+  <link rel="stylesheet" href="css/practice.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/stats.css" />
+  <link rel="stylesheet" href="css/settings.css" />
+  <link rel="stylesheet" href="css/search.css" />
+  <link rel="stylesheet" href="css/profile.css" />
+
+  <!-- منع وميض الوضع الليلي: تطبيق التفضيل قبل الرسم -->
+  <script>
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem("lingua.prefs.v1") || "{}");
+        var mode = p.theme || "auto";
+        var dark = mode === "dark" || (mode === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        document.documentElement.lang = p.lang || "ar";
+        document.documentElement.dir = p.lang === "en" ? "ltr" : "rtl";
+        if (p.motion === "reduced") document.documentElement.dataset.motion = "reduced";
+      } catch (e) {}
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#view">تخطَّ إلى المحتوى</a>
+
+  <!-- ================= شريط انقطاع الاتصال ================= -->
+  <div class="offline-bar" id="offline-bar" role="status" aria-live="polite">
+    <span data-i18n="toast.offline">أنت غير متصل — التطبيق يعمل محلياً</span>
+  </div>
+
+  <!-- ================= شاشة البداية (Splash) ================= -->
+  <div id="splash" aria-hidden="true">
+    <div class="splash__inner">
+      <div class="splash__logo">
+        <div class="splash__halo"></div>
+        <div class="splash__orbit"><span></span></div>
+        <div class="splash__orbit splash__orbit--2"><span></span></div>
+        <div class="splash__badge">
+          <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="splash-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="100%" stop-color="#bfdbfe" />
+              </linearGradient>
+            </defs>
+            <g stroke="url(#splash-grad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path class="draw" style="--len: 120" d="M9 14.5c4.4-2.2 8.4-1.4 12 1.2v18.6c-3.6-2.6-7.6-3.4-12-1.2z" />
+              <path class="draw" style="--len: 120" d="M39 14.5c-4.4-2.2-8.4-1.4-12 1.2v18.6c3.6-2.6 7.6-3.4 12-1.2z" />
+              <path class="draw" style="--len: 40" d="M24 15.7v18.6" />
+            </g>
+            <circle cx="37.5" cy="9.5" r="3.1" fill="#fbbf24" />
+            <circle cx="10.5" cy="38.5" r="1.9" fill="#93c5fd" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="splash__word" aria-hidden="true">
+        <span>l</span><span>i</span><span>n</span><span>g</span><span>u</span><span>a</span><span class="accent">.</span>
+      </div>
+      <div class="splash__tag" data-i18n="app.tagline">قواعد الإنجليزية، بالصورة</div>
+      <div class="splash__bar"></div>
+    </div>
+    <span class="sr-only">جارٍ تحميل التطبيق…</span>
+  </div>
+
+  <!-- ================= التهيئة الأولى (Onboarding) ================= -->
+  <section id="onboarding" hidden aria-label="مقدمة التطبيق">
+    <div class="ob__top">
+      <div class="ob__brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 13v21h15" />
+          </svg>
+        </span>
+        <span class="brand-word">lingua<span class="brand__dot">.</span></span>
+      </div>
+      <button class="ob__skip" id="ob-skip" data-i18n="ob.skip">تخطّي</button>
+    </div>
+
+    <div class="ob__viewport" id="ob-viewport">
+      <div class="ob__track" id="ob-track">
+        <!-- الشريحة 1 -->
+        <article class="ob__slide" data-slide="0">
+          <div class="ob__art">
+            <div class="glow"></div>
+            <svg viewBox="0 0 300 260" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="ob1-card" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffffff" />
+                  <stop offset="1" stop-color="#eff6ff" />
+                </linearGradient>
+                <linearGradient id="ob1-btn" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#2563eb" />
+                  <stop offset="1" stop-color="#60a5fa" />
+                </linearGradient>
+              </defs>
+
+              <g class="anim-float" style="transform-origin:center">
+                <rect x="52" y="44" width="196" height="150" rx="22" fill="url(#ob1-card)" stroke="#dbe6f7" stroke-width="1.5" />
+                <rect x="70" y="66" width="58" height="10" rx="5" fill="#c7d9f5" />
+                <rect x="70" y="88" width="150" height="12" rx="6" fill="#e2ecfb" />
+                <rect x="70" y="110" width="112" height="12" rx="6" fill="#e2ecfb" />
+                <rect x="70" y="136" width="76" height="26" rx="13" fill="url(#ob1-btn)" />
+                <rect x="86" y="146" width="44" height="6" rx="3" fill="#dbeafe" />
+                <rect x="184" y="136" width="44" height="26" rx="13" fill="#fef3c7" />
+                <rect x="196" y="146" width="20" height="6" rx="3" fill="#f59e0b" />
+              </g>
+
+              <!-- شارات كلمات عائمة -->
+              <g class="anim-bob" style="transform-origin:center">
+                <rect x="18" y="72" width="76" height="32" rx="16" fill="#ffffff" stroke="#dbe6f7" />
+                <text x="56" y="93" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#2563eb">sun</text>
+                <rect x="206" y="148" width="86" height="32" rx="16" fill="#ffffff" stroke="#dbe6f7" />
+                <text x="249" y="169" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="#0f172a">rises</text>
+              </g>
+
+              <!-- شمس وشعاع -->
+              <g class="anim-spin" style="transform-origin:246px 62px">
+                <circle cx="246" cy="62" r="17" fill="#fbbf24" opacity="0.9" />
+              </g>
+              <circle cx="246" cy="62" r="8" fill="#f59e0b" />
+
+              <!-- خطوط حركة -->
+              <g stroke="#93c5fd" stroke-width="2.4" stroke-linecap="round" opacity="0.75">
+                <path d="M28 210h44" />
+                <path d="M88 210h22" />
+                <path d="M126 210h58" opacity="0.5" />
+              </g>
+              <circle cx="204" cy="210" r="5" fill="#2563eb" />
+            </svg>
+          </div>
+          <h2 data-i18n="ob.1.title">افهم القاعدة قبل أن تحفظها</h2>
+          <p data-i18n="ob.1.body">كل قاعدة مشروحة بالعربية والإنجليزية، مع أنيميشن قصير يوضّح الفكرة في ثوانٍ.</p>
+        </article>
+
+        <!-- الشريحة 2 -->
+        <article class="ob__slide" data-slide="1">
+          <div class="ob__art">
+            <div class="glow"></div>
+            <svg viewBox="0 0 300 260" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="ob2-a" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffffff" />
+                  <stop offset="1" stop-color="#f5f9ff" />
+                </linearGradient>
+                <linearGradient id="ob2-ring" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2563eb" />
+                  <stop offset="1" stop-color="#60a5fa" />
+                </linearGradient>
+              </defs>
+
+              <!-- كومة بطاقات -->
+              <g transform="rotate(-9 150 130)">
+                <rect x="76" y="76" width="128" height="150" rx="18" fill="#dbeafe" opacity="0.7" />
+              </g>
+              <g transform="rotate(-4 150 130)">
+                <rect x="82" y="68" width="132" height="156" rx="18" fill="#eff6ff" stroke="#dbe6f7" />
+              </g>
+              <g class="anim-float" style="transform-origin:center">
+                <rect x="88" y="60" width="136" height="160" rx="20" fill="url(#ob2-a)" stroke="#dbe6f7" stroke-width="1.5" />
+                <rect x="104" y="82" width="48" height="8" rx="4" fill="#c7d9f5" />
+                <text x="156" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#0f172a">have</text>
+                <text x="156" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#2563eb">finished</text>
+                <rect x="104" y="184" width="104" height="8" rx="4" fill="#e2ecfb" />
+                <rect x="104" y="198" width="66" height="8" rx="4" fill="#e2ecfb" />
+              </g>
+
+              <!-- حلقة تقدّم -->
+              <g transform="translate(232 176)">
+                <circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#e2e8f0" stroke-width="8" />
+                <circle
+                  cx="0" cy="0" r="34" fill="none" stroke="url(#ob2-ring)" stroke-width="8" stroke-linecap="round"
+                  stroke-dasharray="214" stroke-dashoffset="64" transform="rotate(-90)"
+                >
+                  <animate attributeName="stroke-dashoffset" from="214" to="64" dur="1.6s" fill="freeze" />
+                </circle>
+                <text x="0" y="7" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="800" fill="#2563eb">72%</text>
+              </g>
+
+              <!-- شرارات -->
+              <g fill="#f59e0b">
+                <circle cx="46" cy="70" r="4" />
+                <circle cx="258" cy="92" r="3" />
+                <path d="M40 148l3.4 8.6 8.6 3.4-8.6 3.4-3.4 8.6-3.4-8.6-8.6-3.4 8.6-3.4z" opacity="0.85" />
+              </g>
+            </svg>
+          </div>
+          <h2 data-i18n="ob.2.title">تدرّب ذكياً، ولا تنسَ</h2>
+          <p data-i18n="ob.2.body">تمارين قصيرة، وبطاقات مراجعة بمواعيد ذكية تذكّرك بالكلمة في اللحظة المناسبة.</p>
+        </article>
+
+        <!-- الشريحة 3 -->
+        <article class="ob__slide" data-slide="2">
+          <div class="ob__art">
+            <div class="glow"></div>
+            <svg viewBox="0 0 300 260" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="ob3-a" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2563eb" />
+                  <stop offset="1" stop-color="#1d4ed8" />
+                </linearGradient>
+                <linearGradient id="ob3-b" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fbbf24" />
+                  <stop offset="1" stop-color="#f59e0b" />
+                </linearGradient>
+              </defs>
+
+              <!-- فقاعة عربية -->
+              <g class="anim-float" style="transform-origin:center">
+                <path
+                  d="M40 66h84a20 20 0 0 1 20 20v40a20 20 0 0 1-20 20H88l-20 18v-18h-8a20 20 0 0 1-20-20V86a20 20 0 0 1 20-20z"
+                  fill="url(#ob3-a)"
+                />
+                <text x="102" y="120" text-anchor="middle" font-family="Cairo, sans-serif" font-size="34" font-weight="800" fill="#ffffff">ع</text>
+              </g>
+
+              <!-- فقاعة إنجليزية -->
+              <g class="anim-float" style="transform-origin:center;animation-delay:.8s">
+                <path
+                  d="M176 118h74a20 20 0 0 1 20 20v34a20 20 0 0 1-20 20h-12v16l-18-16h-44a20 20 0 0 1-20-20v-34a20 20 0 0 1 20-20z"
+                  fill="url(#ob3-b)"
+                />
+                <text x="223" y="167" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#3b2503">A</text>
+              </g>
+
+              <!-- خط وصلي -->
+              <path d="M150 138c10 18 18 30 30 40" stroke="#c7d9f5" stroke-width="2.5" stroke-dasharray="5 7" stroke-linecap="round" />
+              <g fill="#2563eb" opacity="0.85">
+                <circle cx="42" cy="196" r="4" />
+                <circle cx="258" cy="64" r="4" />
+                <path d="M228 44l3 7.6 7.6 3-7.6 3-3 7.6-3-7.6-7.6-3 7.6-3z" fill="#f59e0b" />
+              </g>
+            </svg>
+          </div>
+          <h2 data-i18n="ob.3.title">جاهز؟ اختر لغتك</h2>
+          <p data-i18n="ob.3.body">يمكنك تغيير اللغة والوضع الليلي في أي وقت من الإعدادات.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="ob__bottom">
+      <div class="ob__dots" id="ob-dots" aria-hidden="true">
+        <span class="ob__dot is-on"></span><span class="ob__dot"></span><span class="ob__dot"></span>
+      </div>
+
+      <div class="ob__langs" id="ob-langs-wrap" aria-hidden="true">
+        <div>
+          <div class="lang-grid" id="ob-langs" role="group" aria-labelledby="ob-lang-label">
+            <span class="sr-only" id="ob-lang-label" data-i18n="lang.pick">لغة التطبيق</span>
+            <button class="lang-opt" data-lang="ar" aria-pressed="true">
+              <b>العربية</b>
+              <small data-i18n="lang.ar.sub">واجهة من اليمين لليسار</small>
+            </button>
+            <button class="lang-opt" data-lang="en" aria-pressed="false">
+              <b>English</b>
+              <small data-i18n="lang.en.sub">Left-to-right interface</small>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn--lg btn--block" id="ob-next" data-i18n="action.next">التالي</button>
+    </div>
+  </section>
+
+  <!-- ================= هيكل التطبيق ================= -->
+  <div id="app-shell" hidden>
+    <header class="topbar">
+      <div class="topbar__inner">
+        <a class="brand" href="#/home" aria-label="Lingua — الرئيسية">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 13v21h15" />
+            </svg>
+          </span>
+          <span class="brand-word">lingua<span class="brand__dot">.</span></span>
+        </a>
+
+        <span class="topbar__spacer"></span>
+
+        <div class="topbar__actions">
+          <button class="icon-btn" id="btn-install" hidden aria-label="تثبيت التطبيق" title="تثبيت التطبيق"></button>
+          <button class="icon-btn" id="btn-search" aria-label="بحث" data-i18n-aria="search.title"></button>
+          <button class="icon-btn" id="btn-theme" aria-label="تبديل المظهر"></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="view" tabindex="-1" aria-live="polite"></main>
+
+    <nav class="bottomnav" aria-label="التنقل الرئيسي">
+      <div class="bottomnav__inner" id="bottomnav">
+        <span class="nav-pill" aria-hidden="true"></span>
+
+        <a class="nav-item" href="#/home" data-route="/home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.4 12 3.7l8.5 6.7V19a1.6 1.6 0 0 1-1.6 1.6h-3.6v-5.3H8.7v5.3H5.1A1.6 1.6 0 0 1 3.5 19z"/></svg>
+          <span data-i18n="nav.home">الرئيسية</span>
+        </a>
+
+        <a class="nav-item" href="#/units" data-route="/units">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.2A2.2 2.2 0 0 1 6.2 3H19a1 1 0 0 1 1 1v13.4"/><path d="M4 5.2v13.6A2.2 2.2 0 0 0 6.2 21H20"/><path d="M8 8h8M8 11.5h5"/></svg>
+          <span data-i18n="nav.units">الوحدات</span>
+        </a>
+
+        <a class="nav-item" href="#/cards" data-route="/cards">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="11" height="14" rx="2.4"/><path d="M17 4.6h.4A2.6 2.6 0 0 1 20 7.2v10.6a2.6 2.6 0 0 1-1.4 2.3"/><path d="M7 11.5h3.5M7 15h2.2"/></svg>
+          <span data-i18n="nav.cards">البطاقات</span>
+        </a>
+
+        <a class="nav-item" href="#/stats" data-route="/stats">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4"/><path d="M4 20h16"/><path d="M8 16v-4M12.2 16V8.5M16.4 16v-6M20.4 16v-2.4"/></svg>
+          <span data-i18n="nav.stats">الإحصائيات</span>
+        </a>
+
+        <a class="nav-item" href="#/profile" data-route="/profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20.2a7.4 7.4 0 0 1 14.4 0"/></svg>
+          <span data-i18n="nav.profile">حسابي</span>
+        </a>
+
+        <a class="nav-item" href="#/settings" data-route="/settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.1"/><path d="M19.6 14.4a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3.1a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1A2 2 0 1 1 7.1 3.7l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.5V2.4a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+          <span data-i18n="nav.settings">الإعدادات</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- حاويات عامة -->
+  <div id="toasts" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+
+  <noscript>
+    <div style="padding: 40px 20px; text-align: center; font-family: system-ui">
+      يحتاج Lingua إلى JavaScript ليعمل. الرجاء تفعيله ثم إعادة تحميل الصفحة.
+    </div>
+  </noscript>
+
+  <!-- Dexie (IndexedDB) — defer حتى لا يؤثر على FCP -->
+  <script src="https://cdn.jsdelivr.net/npm/dexie@4.0.10/dist/dexie.min.js" defer></script>
+
+  <!-- التطبيق -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,387 @@
+/* ==========================================================================
+   Lingua — Units Screen
+   ملخّص التقدّم، شرائح الأقسام، بطاقات الوحدات (شبكة/قائمة)
+   ========================================================================== */
+
+.units-page { padding-block-start: 4px; }
+
+/* ------------------------------ الملخّص ------------------------------ */
+.units-overview {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px;
+  margin-block: 4px 16px;
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(120% 150% at 100% 0%, #4f8cff 0%, transparent 55%),
+    linear-gradient(145deg, #1d4ed8 0%, #2563eb 48%, #1e40af 100%);
+  color: #fff;
+  box-shadow: var(--shadow-3);
+  overflow: hidden;
+}
+.units-overview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 18px 18px;
+  mask-image: linear-gradient(160deg, #000 5%, transparent 70%);
+  pointer-events: none;
+}
+.units-overview > * { position: relative; z-index: 1; }
+.units-overview__body { min-width: 0; }
+.u-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.72);
+}
+.units-overview__pct {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  line-height: 1;
+  margin-block: 4px 6px;
+}
+.units-overview__pct b {
+  font-size: 2.6rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+.units-overview__pct span {
+  font-size: 1rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.72);
+}
+.u-sub {
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: rgba(255, 255, 255, 0.76);
+}
+.units-overview__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-block-start: 10px;
+}
+.units-overview .chip {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 3px 9px;
+}
+.units-overview .chip svg { color: #fde68a; }
+
+.units-ring {
+  position: relative;
+  width: 104px;
+  height: 104px;
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+.units-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.units-ring circle {
+  fill: none;
+  stroke-width: 9;
+}
+.units-ring__track { stroke: rgba(255, 255, 255, 0.16); }
+.units-ring__value {
+  stroke: #fbbf24;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1.1s var(--ease-out);
+}
+.units-ring__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  font-size: 1.3rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+.units-ring__label small {
+  font-size: 0.66rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ------------------------------ شرائح الأقسام ------------------------------ */
+.chips-scroll {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  margin-inline: calc(var(--gutter) * -1);
+  padding: 4px var(--gutter) 12px;
+  scroll-snap-type: x proximity;
+}
+.chips-scroll::-webkit-scrollbar { display: none; }
+
+.fchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  padding: 8px 12px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-1);
+  color: var(--text-2);
+  font-size: 0.79rem;
+  font-weight: 750;
+  white-space: nowrap;
+  scroll-snap-align: start;
+  transition: background-color var(--t-fast) ease, color var(--t-fast) ease,
+    border-color var(--t-fast) ease, transform var(--t-fast) var(--ease-spring);
+}
+.fchip:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+.fchip:active { transform: scale(0.97); }
+.fchip.is-on {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 18px -10px rgba(37, 99, 235, 0.85);
+}
+.fchip__n {
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 99px;
+  background: var(--surface-2);
+  color: var(--muted);
+}
+.fchip.is-on .fchip__n { background: rgba(255, 255, 255, 0.22); color: #fff; }
+.fchip__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--c, var(--primary));
+  flex: none;
+}
+.fchip.is-on .fchip__dot { background: #fff; }
+.fchip--soon {
+  border-style: dashed;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted);
+  cursor: default;
+}
+.fchip--soon:hover { transform: none; border-color: var(--border); }
+.fchip--soon svg { width: 14px; height: 14px; }
+
+/* ------------------------------ شريط الأدوات ------------------------------ */
+.units-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-block: 0 12px;
+}
+.units-count {
+  color: var(--muted);
+  font-size: 0.79rem;
+  font-weight: 750;
+}
+.seg {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.seg__btn {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 30px;
+  border-radius: 9px;
+  color: var(--muted);
+  transition: background-color var(--t-fast) ease, color var(--t-fast) ease, box-shadow var(--t-fast) ease;
+}
+.seg__btn svg { width: 17px; height: 17px; }
+.seg__btn:hover { color: var(--text-2); }
+.seg__btn[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow-1);
+}
+
+/* ------------------------------ بطاقات الوحدات ------------------------------ */
+.units-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 560px) {
+  .units-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.unit-card {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  padding: 15px 16px 13px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-1);
+  color: var(--text);
+  overflow: hidden;
+  transition: transform var(--t-fast) var(--ease-spring), box-shadow var(--t-base) ease,
+    border-color var(--t-base) ease;
+}
+.unit-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-2);
+  border-color: color-mix(in srgb, var(--primary) 30%, var(--border));
+  color: var(--text);
+}
+.unit-card:active { transform: translateY(-1px) scale(0.995); }
+.unit-card.is-done { border-color: color-mix(in srgb, var(--success) 32%, var(--border)); }
+
+.unit-card__top { display: flex; align-items: center; gap: 8px; }
+.unit-card__num {
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  background: var(--primary-soft);
+  padding: 3px 8px;
+  border-radius: 8px;
+}
+.unit-card__level {
+  margin-inline-start: auto;
+  font-size: 0.66rem;
+  font-weight: 800;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+.unit-card__title {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  margin-block-start: 4px;
+  line-height: 1.35;
+}
+.unit-card__sub {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+.unit-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-block-start: 6px;
+  color: var(--faint);
+  font-size: 0.71rem;
+  font-weight: 650;
+}
+.unit-card__meta span { display: inline-flex; align-items: center; gap: 4px; }
+.unit-card__meta svg { width: 13px; height: 13px; }
+
+.unit-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-block-start: 10px;
+}
+.unit-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.66rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 99px;
+  background: var(--surface-2);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.unit-status svg { width: 12px; height: 12px; }
+.unit-status--read { background: var(--primary-soft); color: var(--primary); }
+.unit-status--practiced { background: var(--violet-soft); color: var(--violet); }
+.unit-status--mastered { background: var(--success-soft); color: var(--success); }
+
+.unit-card__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+.unit-card__action svg { width: 13px; height: 13px; transition: transform var(--t-fast) var(--ease-out); }
+.unit-card:hover .unit-card__action svg { transform: translateX(3px); }
+[dir="rtl"] .unit-card__action svg { transform: scaleX(-1); }
+[dir="rtl"] .unit-card:hover .unit-card__action svg { transform: scaleX(-1) translateX(3px); }
+
+/* شريط التقدّم الصغير (مشترك مع شاشة الوحدة) */
+.unit-mini {
+  display: block;
+  height: 4px;
+  border-radius: 99px;
+  background: var(--surface-3);
+  overflow: hidden;
+  margin-block-start: 8px;
+}
+.unit-mini i {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--primary), #60a5fa);
+  transition: width 900ms var(--ease-out);
+}
+.unit-card.is-done .unit-mini i { background: linear-gradient(90deg, var(--success), #34d399); }
+
+/* ------------------------------ وضع القائمة ------------------------------ */
+.units-grid--list { grid-template-columns: 1fr !important; gap: 8px; }
+.units-grid--list .unit-card {
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "num title"
+    "num sub"
+    "num foot";
+  column-gap: 12px;
+  row-gap: 1px;
+  align-items: center;
+  padding: 12px 14px;
+}
+.units-grid--list .unit-card__top {
+  grid-area: num;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+.units-grid--list .unit-card__level { margin: 0; }
+.units-grid--list .unit-card__title { grid-area: title; margin: 0; font-size: 0.93rem; }
+.units-grid--list .unit-card__sub { grid-area: sub; }
+.units-grid--list .unit-card__meta { display: none; }
+.units-grid--list .unit-card__foot {
+  grid-area: foot;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-block-start: 5px;
+}
+.units-grid--list .unit-mini { display: none; }
+
+/* ------------------------------ سكيلتون ------------------------------ */
+.unit-skel { display: grid; gap: 10px; min-height: 148px; align-content: start; }
+.units-grid--list .unit-skel { min-height: 96px; }
