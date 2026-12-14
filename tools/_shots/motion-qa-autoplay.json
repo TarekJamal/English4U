@@ -1,0 +1,1459 @@
+﻿{
+  "units": [
+    {
+      "unit": 1,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 5,
+      "animations": 21,
+      "paused": 21,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1167,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "day."
+        ]
+      },
+      "replayStart": 190,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 2,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 4,
+      "animations": 19,
+      "paused": 19,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1150,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "now."
+        ]
+      },
+      "replayStart": 201,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 3,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 5,
+      "animations": 29,
+      "paused": 29,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1150,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "yesterday."
+        ]
+      },
+      "replayStart": 209,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 4,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 5,
+      "animations": 25,
+      "paused": 25,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1167,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "window."
+        ]
+      },
+      "replayStart": 211,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 5,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 5,
+      "animations": 20,
+      "paused": 20,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1150,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "eight."
+        ]
+      },
+      "replayStart": 192,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 6,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 5,
+      "animations": 37,
+      "paused": 37,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1150,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [
+          "tomorrow."
+        ],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "tomorrow."
+        ]
+      },
+      "replayStart": 211,
+      "speed15": {
+        "delta": 900,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 7,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 10,
+      "animations": 40,
+      "paused": 40,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1167,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "stop."
+        ]
+      },
+      "replayStart": 217,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 8,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 7,
+      "animations": 30,
+      "paused": 30,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1150,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "machine."
+        ]
+      },
+      "replayStart": 210,
+      "speed15": {
+        "delta": 900,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 9,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 7,
+      "animations": 30,
+      "paused": 30,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1167,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "fall."
+        ]
+      },
+      "replayStart": 190,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 10,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 5,
+      "animations": 30,
+      "paused": 30,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1150,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [
+          "tired."
+        ],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "tired."
+        ]
+      },
+      "replayStart": 200,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 11,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 9,
+      "animations": 28,
+      "paused": 28,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1150,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [
+          "the"
+        ],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "sweet."
+        ]
+      },
+      "replayStart": 200,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    },
+    {
+      "unit": 12,
+      "hasPlayer": true,
+      "arms": 4,
+      "words": 7,
+      "animations": 37,
+      "paused": 37,
+      "images": 0,
+      "svgTag": "svg",
+      "viewBox": "0 0 400 300",
+      "navCount": 12,
+      "navHasAll": true,
+      "overflow": 0,
+      "fonts": {
+        "ar": "\"Cairo\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+        "en": "\"Inter\", \"Segoe UI\", system-ui, -apple-system, sans-serif"
+      },
+      "colors": {
+        "blue": "#2563EB",
+        "amber": "#F59E0B",
+        "dark": "#1E293B"
+      },
+      "playerState": {
+        "playing": false,
+        "elapsed": 0,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": false
+      },
+      "ready": true,
+      "errors": [],
+      "badRequests": [],
+      "progress": {
+        "elapsed": 1167,
+        "playing": true,
+        "speed": 1,
+        "barNow": "23",
+        "wordsOn": [],
+        "playIcon": "╪ح┘è┘é╪د┘ ┘à╪ج┘é╪ز"
+      },
+      "end": {
+        "elapsed": 5000,
+        "playing": false,
+        "barNow": "100",
+        "label": "╪ز╪┤╪║┘è┘",
+        "wordsOn": [
+          "one."
+        ]
+      },
+      "replayStart": 217,
+      "speed15": {
+        "delta": 925,
+        "speed": 1.5
+      },
+      "finalErrors": [],
+      "finalBad": []
+    }
+  ],
+  "autoplayTest": {
+    "state": {
+      "playing": true,
+      "elapsed": 983.2,
+      "speed": 1,
+      "soundOn": true,
+      "reduced": false
+    },
+    "bar": "20",
+    "running": 5,
+    "paused": 40,
+    "afterPause": false
+  },
+  "index": {
+    "cards": 12,
+    "nav": 12,
+    "thumbs": 12,
+    "navLast": "unit-12.html",
+    "footer": "Lingua Motion ┬╖ 12 scenes ┬╖ 1 runtime ┬╖ 0 dependencies",
+    "headingDirs": [
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr"
+    ],
+    "css": "Inter, \"Segoe UI\", system-ui, -apple-system, sans-serif",
+    "overflow": 0
+  },
+  "indexErrors": [],
+  "indexBad": [],
+  "narrow": {
+    "1": {
+      "overflow": 0,
+      "viewW": 390,
+      "navW": 357,
+      "wrapW": 358,
+      "stageW": 328
+    },
+    "10": {
+      "overflow": 0,
+      "viewW": 390,
+      "navW": 357,
+      "wrapW": 358,
+      "stageW": 328
+    },
+    "11": {
+      "overflow": 0,
+      "viewW": 390,
+      "navW": 357,
+      "wrapW": 358,
+      "stageW": 328
+    },
+    "12": {
+      "overflow": 0,
+      "viewW": 390,
+      "navW": 357,
+      "wrapW": 358,
+      "stageW": 328
+    }
+  },
+  "reduced": {
+    "1": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 600,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "2": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.6240000000001,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "3": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 599.8999999999999,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "4": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.5999999999999,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "5": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.6000000000001,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "6": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.6000000000001,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "7": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.6239999999999,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "8": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.69,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "9": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.6,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "10": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.594,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "11": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 599.9,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    },
+    "12": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused",
+        "paused"
+      ],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 600.0000000000001,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true
+        },
+        "bar": "12",
+        "running": 0
+      }
+    }
+  },
+  "reducedPlay": {
+    "state": {
+      "playing": true,
+      "elapsed": 516.5799999999999,
+      "speed": 1,
+      "soundOn": true,
+      "reduced": true
+    },
+    "bar": "10"
+  },
+  "shots": [
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u07-1150.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u07-2750.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u09-1150.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u09-2750.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u10-1150.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u10-2750.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u10-end.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u11-1150.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u11-2750.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u11-end.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u12-1150.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u12-2750.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u12-end.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u07-autoplay.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u01-390.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u10-390.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u11-390.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u12-390.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u10-reduced.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u10-reduced-play.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u11-reduced.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u11-reduced-play.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u12-reduced.png",
+    "E:\\Tarek CD\\Source Code\\Web Apps\\EnglishTutor\\tools\\_shots\\motion\\u12-reduced-play.png"
+  ]
+}
+

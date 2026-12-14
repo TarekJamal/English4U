@@ -1,0 +1,374 @@
+{
+  "demo": [
+    {
+      "unit": "01",
+      "id": "present-simple",
+      "sentence": "The sun rises every day.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 20,
+      "chars": 6458,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "02",
+      "id": "present-continuous",
+      "sentence": "She is running now.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 19,
+      "chars": 6063,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "03",
+      "id": "past-simple",
+      "sentence": "She visited her aunt yesterday.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 26,
+      "chars": 7532,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "04",
+      "id": "present-perfect",
+      "sentence": "She has opened the window.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 21,
+      "chars": 6802,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "05",
+      "id": "past-continuous",
+      "sentence": "It was raining at eight.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 19,
+      "chars": 12846,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "06",
+      "id": "future-simple",
+      "sentence": "I will try again tomorrow.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 34,
+      "chars": 10341,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "07",
+      "id": "modals",
+      "sentence": "You can sit, you should rest, but you must stop.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 34,
+      "chars": 12704,
+      "missingTargets": [
+        ".u7-g1 .u7-shutter",
+        ".u7-g1 .u7-beam",
+        ".u7-g1 .u7-flare",
+        ".u7-g1 .u7-leak",
+        ".u7-g2 .u7-push-0",
+        ".u7-g2 .u7-push-1",
+        ".u7-g2 .u7-push-2",
+        ".u7-g2 .u7-shutter",
+        ".u7-g2 .u7-leak",
+        ".u7-g3 .u7-shutter",
+        ".u7-g3 .u7-beam",
+        ".u7-g3 .u7-flare",
+        ".u7-g3 .u7-leak"
+      ],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "08",
+      "id": "passive-voice",
+      "sentence": "The parcel was stamped by a machine.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 30,
+      "chars": 9880,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "09",
+      "id": "conditionals",
+      "sentence": "If you push it, it will fall.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 30,
+      "chars": 8801,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "10",
+      "id": "reported-speech",
+      "sentence": "She said she was tired.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 30,
+      "chars": 12131,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "11",
+      "id": "articles",
+      "sentence": "I ate an apple and the apple was sweet.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 28,
+      "chars": 10865,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    },
+    {
+      "unit": "12",
+      "id": "comparatives",
+      "sentence": "This plant is taller than that one.",
+      "duration": 5,
+      "wordStep": 0.35,
+      "steps": 37,
+      "chars": 13798,
+      "missingTargets": [],
+      "pageExists": true,
+      "pageImportsScene": true
+    }
+  ],
+  "demoDups": [],
+  "appRows": [
+    {
+      "key": "present-simple",
+      "titleEn": "The sun rises every day",
+      "sentence": "The sun rises in the east.",
+      "duration": 8.4,
+      "steps": 8,
+      "chars": 3694,
+      "missingTargets": []
+    },
+    {
+      "key": "present-continuous",
+      "titleEn": "She is running now",
+      "sentence": "She is running in the park.",
+      "duration": 7.6,
+      "steps": 10,
+      "chars": 4769,
+      "missingTargets": []
+    },
+    {
+      "key": "simple-vs-continuous",
+      "titleEn": "Usually coffee, today tea",
+      "sentence": "I usually drink coffee, but today I'm drinking tea.",
+      "duration": 8,
+      "steps": 23,
+      "chars": 6342,
+      "missingTargets": []
+    },
+    {
+      "key": "past-simple",
+      "titleEn": "I visited yesterday",
+      "sentence": "I visited my grandmother yesterday.",
+      "duration": 7.4,
+      "steps": 7,
+      "chars": 4288,
+      "missingTargets": []
+    },
+    {
+      "key": "past-continuous",
+      "titleEn": "I was cooking when it rang",
+      "sentence": "I was cooking when the phone rang.",
+      "duration": 7.8,
+      "steps": 23,
+      "chars": 8072,
+      "missingTargets": []
+    },
+    {
+      "key": "present-perfect",
+      "titleEn": "I have just finished",
+      "sentence": "I have finished my homework.",
+      "duration": 8,
+      "steps": 9,
+      "chars": 4173,
+      "missingTargets": []
+    },
+    {
+      "key": "perfect-vs-past",
+      "titleEn": "Saw yesterday, have seen today",
+      "sentence": "I saw him yesterday, and I have seen him today.",
+      "duration": 8,
+      "steps": 25,
+      "chars": 6393,
+      "missingTargets": []
+    },
+    {
+      "key": "future",
+      "titleEn": "I will travel next summer",
+      "sentence": "I will travel next summer.",
+      "duration": 7.8,
+      "steps": 9,
+      "chars": 3600,
+      "missingTargets": []
+    },
+    {
+      "key": "passive",
+      "titleEn": "The letter was written",
+      "sentence": "The letter was written by Sara.",
+      "duration": 8.2,
+      "steps": 9,
+      "chars": 4334,
+      "missingTargets": []
+    },
+    {
+      "key": "comparatives",
+      "titleEn": "This one is bigger",
+      "sentence": "This box is bigger than that one.",
+      "duration": 7.4,
+      "steps": 5,
+      "chars": 3863,
+      "missingTargets": []
+    },
+    {
+      "key": "articles",
+      "titleEn": "a, an and the",
+      "sentence": "An apple, a book, and the sun.",
+      "duration": 8.4,
+      "steps": 9,
+      "chars": 5062,
+      "missingTargets": []
+    },
+    {
+      "key": "modals",
+      "titleEn": "can, must, should",
+      "sentence": "You can learn, you must practise, you should rest.",
+      "duration": 8.6,
+      "steps": 8,
+      "chars": 3957,
+      "missingTargets": []
+    }
+  ],
+  "appDups": [],
+  "bindings": [
+    {
+      "unit": "u01",
+      "titleEn": "Present Simple",
+      "dataAnim": "present-simple",
+      "jsAnim": "present-simple",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u02",
+      "titleEn": "Present Continuous",
+      "dataAnim": "present-continuous",
+      "jsAnim": "present-continuous",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u03",
+      "titleEn": "Present Simple vs Continuous",
+      "dataAnim": "simple-vs-continuous",
+      "jsAnim": "simple-vs-continuous",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u04",
+      "titleEn": "Past Simple",
+      "dataAnim": "past-simple",
+      "jsAnim": "past-simple",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u05",
+      "titleEn": "Past Continuous",
+      "dataAnim": "past-continuous",
+      "jsAnim": "past-continuous",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u06",
+      "titleEn": "Present Perfect",
+      "dataAnim": "present-perfect",
+      "jsAnim": "present-perfect",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u07",
+      "titleEn": "Present Perfect vs Past Simple",
+      "dataAnim": "perfect-vs-past",
+      "jsAnim": "perfect-vs-past",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u08",
+      "titleEn": "will, going to and arrangements",
+      "dataAnim": "future",
+      "jsAnim": "future",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u09",
+      "titleEn": "Modals: ability, obligation, advice",
+      "dataAnim": "modals",
+      "jsAnim": "modals",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u10",
+      "titleEn": "The Passive",
+      "dataAnim": "passive",
+      "jsAnim": "passive",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u11",
+      "titleEn": "Comparatives & Superlatives",
+      "dataAnim": "comparatives",
+      "jsAnim": "comparatives",
+      "match": true,
+      "sceneExists": true
+    },
+    {
+      "unit": "u12",
+      "titleEn": "Articles: a, an, the",
+      "dataAnim": "articles",
+      "jsAnim": "articles",
+      "match": true,
+      "sceneExists": true
+    }
+  ],
+  "sharedApp": [],
+  "sharedData": []
+}
