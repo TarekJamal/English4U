@@ -21,7 +21,7 @@ const chrome = spawn(CHROME, [
   "--window-size=900,1400",
   "about:blank",
 ], { stdio: "ignore" });
-const guard = setTimeout(() => { console.error("HARD_TIMEOUT"); try { chrome.kill(); } catch {} process.exit(3); }, 120000);
+const guard = setTimeout(() => { console.error("HARD_TIMEOUT"); try { chrome.kill(); } catch {} process.exit(3); }, 900000);
 
 let wsUrl;
 for (let i = 0; i < 60 && !wsUrl; i++) {
@@ -94,7 +94,7 @@ await goto(BASE + "?nosw=1&r=2");
 await waitFor(".anim-player");
 
 const units = {};
-for (let n = 1; n <= 12; n++) {
+for (let n = 1; n <= 147; n++) {
   const id = `u${String(n).padStart(2, "0")}`;
   exceptions = []; consoleErrors = []; badRequests = [];
   await evaluate(`location.hash = '#/unit/${id}'`);
