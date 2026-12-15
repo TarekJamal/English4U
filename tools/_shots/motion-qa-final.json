@@ -51,7 +51,7 @@
           "day."
         ]
       },
-      "replayStart": 192,
+      "replayStart": 188,
       "speed15": {
         "delta": 925,
         "speed": 1.5
@@ -110,7 +110,7 @@
           "now."
         ]
       },
-      "replayStart": 192,
+      "replayStart": 187,
       "speed15": {
         "delta": 900,
         "speed": 1.5
@@ -169,9 +169,9 @@
           "yesterday."
         ]
       },
-      "replayStart": 186,
+      "replayStart": 204,
       "speed15": {
-        "delta": 925,
+        "delta": 900,
         "speed": 1.5
       },
       "finalErrors": [],
@@ -228,9 +228,9 @@
           "window."
         ]
       },
-      "replayStart": 212,
+      "replayStart": 214,
       "speed15": {
-        "delta": 900,
+        "delta": 925,
         "speed": 1.5
       },
       "finalErrors": [],
@@ -271,7 +271,7 @@
       "errors": [],
       "badRequests": [],
       "progress": {
-        "elapsed": 1167,
+        "elapsed": 1150,
         "playing": true,
         "speed": 1,
         "barNow": "23",
@@ -287,7 +287,7 @@
           "eight."
         ]
       },
-      "replayStart": 191,
+      "replayStart": 188,
       "speed15": {
         "delta": 900,
         "speed": 1.5
@@ -330,7 +330,7 @@
       "errors": [],
       "badRequests": [],
       "progress": {
-        "elapsed": 1167,
+        "elapsed": 1150,
         "playing": true,
         "speed": 1,
         "barNow": "23",
@@ -348,7 +348,7 @@
           "tomorrow."
         ]
       },
-      "replayStart": 188,
+      "replayStart": 189,
       "speed15": {
         "delta": 925,
         "speed": 1.5
@@ -407,7 +407,7 @@
           "stop."
         ]
       },
-      "replayStart": 206,
+      "replayStart": 201,
       "speed15": {
         "delta": 900,
         "speed": 1.5
@@ -450,7 +450,7 @@
       "errors": [],
       "badRequests": [],
       "progress": {
-        "elapsed": 1167,
+        "elapsed": 1150,
         "playing": true,
         "speed": 1,
         "barNow": "23",
@@ -466,7 +466,7 @@
           "machine."
         ]
       },
-      "replayStart": 197,
+      "replayStart": 194,
       "speed15": {
         "delta": 925,
         "speed": 1.5
@@ -525,9 +525,9 @@
           "fall."
         ]
       },
-      "replayStart": 196,
+      "replayStart": 201,
       "speed15": {
-        "delta": 900,
+        "delta": 925,
         "speed": 1.5
       },
       "finalErrors": [],
@@ -568,7 +568,7 @@
       "errors": [],
       "badRequests": [],
       "progress": {
-        "elapsed": 1167,
+        "elapsed": 1150,
         "playing": true,
         "speed": 1,
         "barNow": "23",
@@ -588,7 +588,7 @@
       },
       "replayStart": 217,
       "speed15": {
-        "delta": 900,
+        "delta": 925,
         "speed": 1.5
       },
       "finalErrors": [],
@@ -629,7 +629,7 @@
       "errors": [],
       "badRequests": [],
       "progress": {
-        "elapsed": 1167,
+        "elapsed": 1150,
         "playing": true,
         "speed": 1,
         "barNow": "23",
@@ -649,7 +649,7 @@
       },
       "replayStart": 200,
       "speed15": {
-        "delta": 925,
+        "delta": 900,
         "speed": 1.5
       },
       "finalErrors": [],
@@ -690,7 +690,7 @@
       "errors": [],
       "badRequests": [],
       "progress": {
-        "elapsed": 1150,
+        "elapsed": 1151,
         "playing": true,
         "speed": 1,
         "barNow": "23",
@@ -706,9 +706,9 @@
           "one."
         ]
       },
-      "replayStart": 217,
+      "replayStart": 200,
       "speed15": {
-        "delta": 900,
+        "delta": 925,
         "speed": 1.5
       },
       "finalErrors": [],
@@ -718,14 +718,14 @@
   "autoplayTest": {
     "state": {
       "playing": true,
-      "elapsed": 966.546,
+      "elapsed": 983.3,
       "speed": 1,
       "soundOn": true,
       "reduced": false,
       "lite": false,
       "built": true
     },
-    "bar": "19",
+    "bar": "20",
     "running": 6,
     "paused": 41,
     "afterPause": false
@@ -804,7 +804,7 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 599.9000000000001,
+          "elapsed": 616.5440000000001,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
@@ -812,9 +812,9 @@
           "built": true
         },
         "bar": "12",
-        "maxTime": 600,
+        "maxTime": 617,
         "transforms": [
-          "matrix(1, 0, 0, 1, -16, -12)",
+          "matrix(1, 0, 0, 1, -0.00188312, -0.00141234)",
           "matrix(1, 0, 0, 1, 12, -9)"
         ]
       }
@@ -837,20 +837,20 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 616.5,
+          "elapsed": 633.2780000000001,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
           "lite": false,
           "built": true
         },
-        "bar": "12",
-        "maxTime": 617,
+        "bar": "13",
+        "maxTime": 633,
         "transforms": [
-          "matrix(1, 0, 0, 1, -3.2058, 0)",
-          "matrix(1, 0, 0, 1, -5.1786, 0)",
-          "matrix(1, 0, 0, 1, -2.2194, 0)",
-          "matrix(1, 0, 0, 1, -11.8368, 0)"
+          "matrix(1, 0, 0, 1, -3.29305, 0)",
+          "matrix(1, 0, 0, 1, -5.31954, 0)",
+          "matrix(1, 0, 0, 1, -2.2798, 0)",
+          "matrix(1, 0, 0, 1, -12.1589, 0)"
         ]
       }
     },
@@ -872,7 +872,7 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 633.178,
+          "elapsed": 633.224,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
@@ -882,8 +882,8 @@
         "bar": "13",
         "maxTime": 633,
         "transforms": [
-          "matrix(1, 0, 0, 1, -2.53271, 0)",
-          "matrix(1, 0, 0, 1, -2.53271, 0)",
+          "matrix(1, 0, 0, 1, -2.5329, 0)",
+          "matrix(1, 0, 0, 1, -2.5329, 0)",
           "matrix(1, 0, 0, 1, 0, 10)",
           "matrix(1, 0, 0, 1, 0, 0)"
         ]
@@ -907,20 +907,20 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 616.59,
+          "elapsed": 633.29,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
           "lite": false,
           "built": true
         },
-        "bar": "12",
-        "maxTime": 617,
+        "bar": "13",
+        "maxTime": 633,
         "transforms": [
-          "matrix(0.107606, 0, 0, 1, 0, 0)",
-          "matrix(1, 0, 0, 1, 32.2817, 0)",
+          "matrix(0.120287, 0, 0, 1, 0, 0)",
+          "matrix(1, 0, 0, 1, 36.0862, 0)",
           "matrix(1, 0, 0, 1, 0, 0)",
-          "matrix(1, 0, 0, 1, -1.72645, 0)"
+          "matrix(1, 0, 0, 1, -1.77321, 0)"
         ]
       }
     },
@@ -942,7 +942,7 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 616.2919999999999,
+          "elapsed": 616.5780000000001,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
@@ -950,12 +950,12 @@
           "built": true
         },
         "bar": "12",
-        "maxTime": 616,
+        "maxTime": 617,
         "transforms": [
-          "matrix(1, 0, 0, 1, -2.71168, 0)",
-          "matrix(0.995143, -0.0175987, 0.0175987, 0.995143, 0, 2.82671)",
+          "matrix(1, 0, 0, 1, -2.71294, 0)",
+          "matrix(0.99514, -0.0175965, 0.0175965, 0.99514, 0, 2.82833)",
           "matrix(1, 0, 0, 1, 0, 0)",
-          "matrix(1, 0, 0, 1, -1.72562, 0)"
+          "matrix(1, 0, 0, 1, -1.72642, 0)"
         ]
       }
     },
@@ -977,7 +977,7 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 616.5999999999999,
+          "elapsed": 600,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
@@ -985,12 +985,12 @@
           "built": true
         },
         "bar": "12",
-        "maxTime": 617,
+        "maxTime": 600,
         "transforms": [
-          "matrix(1, 0, 0, 1, -3.20632, 0)",
-          "matrix(1, 0, 0, 1, -5.42608, 0)",
-          "matrix(0.999181, 0.0404706, -0.0404706, 0.999181, 0, 0)",
-          "matrix(0.971447, 0, 0, 0.971447, 0, 0)"
+          "matrix(1, 0, 0, 1, -3.12, 0)",
+          "matrix(1, 0, 0, 1, -5.28, 0)",
+          "matrix(0.999233, 0.0391708, -0.0391708, 0.999233, 0, 0)",
+          "matrix(0.96839, 0, 0, 0.96839, 0, 0)"
         ]
       }
     },
@@ -1012,77 +1012,7 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 616.478,
-          "speed": 1,
-          "soundOn": true,
-          "reduced": true,
-          "lite": false,
-          "built": true
-        },
-        "bar": "12",
-        "maxTime": 616,
-        "transforms": [
-          "matrix(1, 0, 0, 1, 3.20569, 0)",
-          "matrix(1, 0, 0, 1, -3.69887, 0)",
-          "matrix(1, 0, 0, 1, 0, -1.16792)",
-          "matrix(0.6, 0, 0, 0.6, 0, 0)"
-        ]
-      }
-    },
-    "8": {
-      "state": {
-        "playing": false,
-        "elapsed": 5000,
-        "speed": 1,
-        "soundOn": true,
-        "reduced": true,
-        "lite": false,
-        "built": false
-      },
-      "reduceBadge": true,
-      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
-      "wordsOn": 1,
-      "barNow": "100",
-      "animations": [],
-      "afterPlay": {
-        "state": {
-          "playing": true,
-          "elapsed": 616.678,
-          "speed": 1,
-          "soundOn": true,
-          "reduced": true,
-          "lite": false,
-          "built": true
-        },
-        "bar": "12",
-        "maxTime": 617,
-        "transforms": [
-          "matrix(1, 0, 0, 1, -4.19341, 0)",
-          "matrix(1, 0, 0, 1, 3.4534, 0)",
-          "matrix(0.99998, 0.00631713, -0.00631713, 0.99998, 0, 0)",
-          "matrix(0.999946, 0.0104301, -0.0104301, 0.999946, 0, 0)"
-        ]
-      }
-    },
-    "9": {
-      "state": {
-        "playing": false,
-        "elapsed": 5000,
-        "speed": 1,
-        "soundOn": true,
-        "reduced": true,
-        "lite": false,
-        "built": false
-      },
-      "reduceBadge": true,
-      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
-      "wordsOn": 1,
-      "barNow": "100",
-      "animations": [],
-      "afterPlay": {
-        "state": {
-          "playing": true,
-          "elapsed": 599.9,
+          "elapsed": 599.8779999999999,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
@@ -1092,14 +1022,14 @@
         "bar": "12",
         "maxTime": 600,
         "transforms": [
-          "matrix(1, 0, 0, 1, -2.87952, 0)",
-          "matrix(1, 0, 0, 1, 3.5994, 0)",
-          "matrix(0.999976, 0.00696538, -0.00696538, 0.999976, 0, 0)",
-          "matrix(1, 0, 0, 1, 0, 0)"
+          "matrix(1, 0, 0, 1, 3.11937, 0)",
+          "matrix(1, 0, 0, 1, -3.59927, 0)",
+          "matrix(1, 0, 0, 1, 0, -1.14969)",
+          "matrix(0.6, 0, 0, 0.6, 0, 0)"
         ]
       }
     },
-    "10": {
+    "8": {
       "state": {
         "playing": false,
         "elapsed": 5000,
@@ -1127,10 +1057,80 @@
         "bar": "13",
         "maxTime": 633,
         "transforms": [
-          "matrix(1, 0, 0, 1, -2.78652, 0)",
-          "matrix(1, 0, 0, 1, 3.29316, 0)",
-          "matrix(1.00073, 0, 0, 1.00073, 0, -0.290291)",
-          "matrix(1, 0, 0, 1.00222, 0, 0)"
+          "matrix(1, 0, 0, 1, -4.30644, 0)",
+          "matrix(1, 0, 0, 1, 3.54648, 0)",
+          "matrix(0.999976, 0.006902, -0.006902, 0.999976, 0, 0)",
+          "matrix(0.999937, 0.0112192, -0.0112192, 0.999937, 0, 0)"
+        ]
+      }
+    },
+    "9": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true,
+        "lite": false,
+        "built": false
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 633.278,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true,
+          "lite": false,
+          "built": true
+        },
+        "bar": "13",
+        "maxTime": 633,
+        "transforms": [
+          "matrix(1, 0, 0, 1, -3.03973, 0)",
+          "matrix(1, 0, 0, 1, 3.79967, 0)",
+          "matrix(0.999967, 0.00810205, -0.00810205, 0.999967, 0, 0)",
+          "matrix(1, 0, 0, 1, 0, 0)"
+        ]
+      }
+    },
+    "10": {
+      "state": {
+        "playing": false,
+        "elapsed": 5000,
+        "speed": 1,
+        "soundOn": true,
+        "reduced": true,
+        "lite": false,
+        "built": false
+      },
+      "reduceBadge": true,
+      "badgeText": "╪ز┘é┘┘è┘ ╪د┘╪ص╪▒┘â╪ر ┬╖ ╪┤╪║┘ّ┘ ┘┘╪ص╪▒┘â╪ر",
+      "wordsOn": 1,
+      "barNow": "100",
+      "animations": [],
+      "afterPlay": {
+        "state": {
+          "playing": true,
+          "elapsed": 616.5999999999999,
+          "speed": 1,
+          "soundOn": true,
+          "reduced": true,
+          "lite": false,
+          "built": true
+        },
+        "bar": "12",
+        "maxTime": 617,
+        "transforms": [
+          "matrix(1, 0, 0, 1, -2.71304, 0)",
+          "matrix(1, 0, 0, 1, 3.20632, 0)",
+          "matrix(1.00024, 0, 0, 1.00024, 0, -0.0953014)",
+          "matrix(1, 0, 0, 1.00053, 0, 0)"
         ]
       }
     },
@@ -1152,7 +1152,7 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 616.6800000000001,
+          "elapsed": 616.6360000000001,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
@@ -1162,10 +1162,10 @@
         "bar": "12",
         "maxTime": 617,
         "transforms": [
-          "matrix(1, 0, 0, 1, -2.46672, 0)",
-          "matrix(1, 0, 0, 1, 2.96006, 0)",
+          "matrix(1, 0, 0, 1, -2.46654, 0)",
+          "matrix(1, 0, 0, 1, 2.95985, 0)",
           "matrix(0.8, 0, 0, 0.8, 0, 0)",
-          "matrix(0.999943, 0.0106888, -0.0106888, 0.999943, 0, 0)"
+          "matrix(0.999943, 0.0106874, -0.0106874, 0.999943, 0, 0)"
         ]
       }
     },
@@ -1187,7 +1187,7 @@
       "afterPlay": {
         "state": {
           "playing": true,
-          "elapsed": 616.594,
+          "elapsed": 616.5699999999999,
           "speed": 1,
           "soundOn": true,
           "reduced": true,
@@ -1198,9 +1198,9 @@
         "maxTime": 617,
         "transforms": [
           "matrix(1.00819, 0, 0, 1.00819, 0, 0)",
-          "matrix(0.999358, -0.0358379, 0.0358379, 0.999358, 0, 0)",
-          "matrix(1, 0, 0, 1, -3.20629, 0)",
-          "matrix(1, 0, 0, 1, 4.19284, 0)"
+          "matrix(0.999358, -0.0358405, 0.0358405, 0.999358, 0, 0)",
+          "matrix(1, 0, 0, 1, -3.20616, 0)",
+          "matrix(1, 0, 0, 1, 4.19268, 0)"
         ]
       }
     }
@@ -1208,19 +1208,19 @@
   "reducedPlay": {
     "state": {
       "playing": true,
-      "elapsed": 516.7,
+      "elapsed": 533.3679999999999,
       "speed": 1,
       "soundOn": true,
       "reduced": true,
       "lite": false,
       "built": true
     },
-    "bar": "10",
-    "maxTime": 517,
+    "bar": "11",
+    "maxTime": 533,
     "transforms": [
-      "matrix(1, 0, 0, 1, -2.27348, 0)",
-      "matrix(1, 0, 0, 1, 2.68684, 0)",
-      "matrix(0.996027, 0, 0, 0.996027, 0, 1.58912)",
+      "matrix(1, 0, 0, 1, -2.34682, 0)",
+      "matrix(1, 0, 0, 1, 2.77351, 0)",
+      "matrix(0.996895, 0, 0, 0.996895, 0, 1.24205)",
       "matrix(1, 0, 0, 1, 0, 0)"
     ]
   },
