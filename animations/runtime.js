@@ -8,6 +8,8 @@
    إضافات اختيارية على المشهد: glosses[], hotspots[], cues[].
    ========================================================================== */
 
+import { createFx } from "./fx.js";
+
 const SPEEDS = [0.5, 1, 1.5];
 const BASE_EASING = "cubic-bezier(0.4, 0, 0.2, 1)";
 const SPRING_EASING = "cubic-bezier(0.34, 1.56, 0.64, 1)";
@@ -314,86 +316,12 @@ export function mountAnimation(host, scene, options = {}) {
     updateWords(time);
   };
 
-  /* ------------------------------ مؤثرات صوتية (Web Audio) ------------------------------ */
-  // سياق صوتي يُنشأ كسولاً عند أول تفاعل فعلي (سياسات المتصفح)، وكل الفشل مُحتوى
-  let audioCtx = null;
-  let masterGain = null;
-
-  const ensureAudio = () => {
-    if (audioCtx || lite) return;
-    try {
-      const AC = window.AudioContext || window.webkitAudioContext;
-      if (!AC) return;
-      audioCtx = new AC();
-      masterGain = audioCtx.createGain();
-      masterGain.gain.value = 0.9;
-      masterGain.connect(audioCtx.destination);
-    } catch {
-      audioCtx = null;
-    }
-  };
-
-  const resumeAudio = () => {
-    ensureAudio();
-    try {
-      if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
-    } catch {
-      /* تجاهل */
-    }
-  };
-
-  const blip = (freq = 740, dur = 0.03, vol = 0.08) => {
-    if (!audioCtx || !soundOn) return;
-    try {
-      const t = audioCtx.currentTime;
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.type = "sine";
-      osc.frequency.value = freq;
-      gain.gain.setValueAtTime(vol, t);
-      gain.gain.exponentialRampToValueAtTime(0.001, t + dur);
-      osc.connect(gain);
-      gain.connect(masterGain);
-      osc.start(t);
-      osc.stop(t + dur + 0.02);
-    } catch {
-      /* تجاهل */
-    }
-  };
-
-  const chime = () => {
-    if (!audioCtx || !soundOn) return;
-    blip(1318.5, 0.5, 0.11);
-    setTimeout(() => blip(1975.5, 0.6, 0.09), 95);
-  };
-
-  const whoosh = () => {
-    if (!audioCtx || !soundOn || lite) return;
-    try {
-      const t = audioCtx.currentTime;
-      const len = Math.floor(audioCtx.sampleRate * 0.35);
-      const buffer = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
-      const data = buffer.getChannelData(0);
-      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
-      const src = audioCtx.createBufferSource();
-      src.buffer = buffer;
-      const bp = audioCtx.createBiquadFilter();
-      bp.type = "bandpass";
-      bp.Q.value = 1.1;
-      bp.frequency.setValueAtTime(420, t);
-      bp.frequency.exponentialRampToValueAtTime(1900, t + 0.28);
-      const gain = audioCtx.createGain();
-      gain.gain.setValueAtTime(0.0001, t);
-      gain.gain.exponentialRampToValueAtTime(0.15, t + 0.08);
-      gain.gain.exponentialRampToValueAtTime(0.001, t + 0.35);
-      src.connect(bp);
-      bp.connect(gain);
-      gain.connect(masterGain);
-      src.start(t);
-    } catch {
-      /* تجاهل */
-    }
-  };
+  /* مؤثرات صوتية مشتركة مع مشغّل التطبيق (نواة fx.js الواحدة) */
+  const fx = createFx({ lite });
+  const resumeAudio = () => fx.resume();
+  const blip = (...args) => { if (soundOn) fx.blip(...args); };
+  const chime = () => { if (soundOn) fx.chime(); };
+  const whoosh = () => { if (soundOn) fx.whoosh(); };
 
   /* إشارات سينمائية يعرّفها المشهد: cues:[{at:2.2,type:'flash'|'shake'}] */
   const cues = (scene.cues || [])
@@ -674,9 +602,9 @@ export function mountAnimation(host, scene, options = {}) {
     paintSound();
     if (!soundOn) {
       stopSpeech();
-      if (masterGain) masterGain.gain.value = 0;
+      fx.setMuted(true);
     } else {
-      if (masterGain) masterGain.gain.value = 0.9;
+      fx.setMuted(false);
       if (playing && speechOK) speakFrom(Math.max(0, activeWord));
     }
   };
@@ -908,12 +836,7 @@ export function mountAnimation(host, scene, options = {}) {
           /* تجاهل */
         }
       }
-      try {
-        if (audioCtx) audioCtx.close();
-      } catch {
-        /* تجاهل */
-      }
-      audioCtx = null;
+      fx.close();
       if (document.fullscreenElement === rootEl) {
         try {
           document.exitFullscreen().catch(() => {});

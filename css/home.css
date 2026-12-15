@@ -204,6 +204,16 @@
 /* ------------------------------ المحتوى الحقيقي (المرحلة 2) ------------------------------ */
 .home-hero__skeleton { display: grid; gap: 2px; }
 .home-hero__title { position: relative; }
+.home-hero__title-alt {
+  position: relative;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  margin-block-start: 3px;
+}
+.home-hero__title-alt:empty { display: none; }
 .home-hero__tags {
   display: flex;
   flex-wrap: wrap;

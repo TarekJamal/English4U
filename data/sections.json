@@ -9,7 +9,7 @@
       "title_en": "Present and Past",
       "desc_ar": "أساس كل حوار: ماذا يحدث الآن، وماذا حدث أمس.",
       "desc_en": "The foundation of every conversation: what happens now, and what happened before.",
-      "range": "1–6",
+      "range": "1–34",
       "icon": "clock",
       "color": "blue",
       "available": true
@@ -21,7 +21,7 @@
       "title_en": "Present Perfect and Past",
       "desc_ar": "الفرق الذي يربك الجميع: خبر من الماضي ما زال أثره معك.",
       "desc_en": "The difference everyone struggles with: a past event that still matters now.",
-      "range": "7–18",
+      "range": "6–74",
       "icon": "refresh",
       "color": "violet",
       "available": true
@@ -33,7 +33,7 @@
       "title_en": "Future",
       "desc_ar": "خطط، وعود، وقرارات لحظية — وكل منها بصيغة مختلفة.",
       "desc_en": "Plans, promises and instant decisions — each with its own form.",
-      "range": "19–25",
+      "range": "8–76",
       "icon": "arrowRight",
       "color": "amber",
       "available": true
@@ -45,7 +45,7 @@
       "title_en": "Modals",
       "desc_ar": "can, must, should: القدرة، الإلزام، والنصيحة بلمسة واحدة.",
       "desc_en": "can, must, should: ability, obligation and advice in one small word.",
-      "range": "26–37",
+      "range": "9–99",
       "icon": "target",
       "color": "green",
       "available": true
@@ -57,10 +57,10 @@
       "title_en": "if and wish",
       "desc_ar": "الاحتمالات والأمنيات: ماذا لو؟ ولو كان الأمر بيدي…",
       "desc_en": "Possibilities and regrets: what if? and if only…",
-      "range": "38–41",
+      "range": "14–53",
       "icon": "sparkles",
       "color": "violet",
-      "available": false
+      "available": true
     },
     {
       "id": "passive",
@@ -69,7 +69,7 @@
       "title_en": "Passive",
       "desc_ar": "حين تكون النتيجة أهم من الفاعل.",
       "desc_en": "When the result matters more than who did it.",
-      "range": "42–46",
+      "range": "10–80",
       "icon": "refresh",
       "color": "blue",
       "available": true
@@ -81,10 +81,10 @@
       "title_en": "Reported Speech",
       "desc_ar": "كيف تنقل كلام غيرك دون أن تفقد المعنى.",
       "desc_en": "How to pass on someone else's words without losing the meaning.",
-      "range": "47–48",
+      "range": "13–55",
       "icon": "note",
       "color": "amber",
-      "available": false
+      "available": true
     },
     {
       "id": "questions",
@@ -93,10 +93,10 @@
       "title_en": "Questions",
       "desc_ar": "اطرح السؤال الصحيح، واحصل على إجابة واضحة.",
       "desc_en": "Ask the right question and get a clear answer.",
-      "range": "49–52",
+      "range": "15–56",
       "icon": "search",
       "color": "green",
-      "available": false
+      "available": true
     },
     {
       "id": "ing-to",
@@ -105,10 +105,10 @@
       "title_en": "-ing and to",
       "desc_ar": "أفعال تتبعها -ing وأخرى تتبعها to — وكيف تختار.",
       "desc_en": "Verbs followed by -ing, verbs followed by to — and how to choose.",
-      "range": "53–66",
+      "range": "16–106",
       "icon": "book",
       "color": "blue",
-      "available": false
+      "available": true
     },
     {
       "id": "articles-nouns",
@@ -117,7 +117,7 @@
       "title_en": "Articles & Nouns",
       "desc_ar": "a, an, the — وأين لا نضع أداة إطلاقاً.",
       "desc_en": "a, an, the — and where no article belongs at all.",
-      "range": "67–78",
+      "range": "12–111",
       "icon": "grid",
       "color": "amber",
       "available": true
@@ -129,10 +129,10 @@
       "title_en": "Pronouns & Determiners",
       "desc_ar": "some, any, much, many — الكميات الصغيرة التي تصنع فرقاً.",
       "desc_en": "some, any, much, many — the small quantities that make a difference.",
-      "range": "79–91",
+      "range": "17–117",
       "icon": "user",
       "color": "violet",
-      "available": false
+      "available": true
     },
     {
       "id": "adjectives-adverbs",
@@ -141,7 +141,7 @@
       "title_en": "Adjectives & Adverbs",
       "desc_ar": "قارن، فاضّل، وصف بدقة أكبر.",
       "desc_en": "Compare, rank and describe with more precision.",
-      "range": "92–101",
+      "range": "11–120",
       "icon": "chart",
       "color": "green",
       "available": true
@@ -153,10 +153,10 @@
       "title_en": "Conjunctions & Prepositions",
       "desc_ar": "اربط الجُمل وحدّد الزمان والمكان بدقة.",
       "desc_en": "Link sentences and pin down time and place.",
-      "range": "102–120",
+      "range": "18–131",
       "icon": "list",
       "color": "blue",
-      "available": false
+      "available": true
     },
     {
       "id": "phrasal-verbs",
@@ -165,10 +165,10 @@
       "title_en": "Phrasal Verbs",
       "desc_ar": "get up, look after, turn down — اللغة التي يتحدثها الناس فعلاً.",
       "desc_en": "get up, look after, turn down — the language people actually speak.",
-      "range": "121–145",
+      "range": "19–147",
       "icon": "sparkles",
       "color": "amber",
-      "available": false
+      "available": true
     }
   ]
 }

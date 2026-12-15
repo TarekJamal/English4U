@@ -404,6 +404,45 @@
   background: color-mix(in srgb, var(--surface) 70%, transparent);
   margin-block-end: 14px;
 }
+.q-listen-play { text-align: center; margin-block-end: 14px; }
+.feedback__card {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-block-end: 12px;
+}
+.feedback__card svg { width: 16px; height: 16px; flex: none; }
+.q-speak-target {
+  font-family: var(--font-latin);
+  font-size: 1.18rem;
+  font-weight: 800;
+  line-height: 1.55;
+  text-align: center;
+  margin-block-end: 14px;
+}
+.q-speak-heard {
+  min-height: 1.5em;
+  margin-block-start: 10px;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+.q-speak-self {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-block-start: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.q-speak-self[hidden] { display: none; }
+#q-mic.is-speaking { border-color: var(--danger); color: var(--danger); }
 
 /* ------------------------------ شاشة الحفظ ------------------------------ */
 .practice-saving {

@@ -171,15 +171,49 @@
   color: var(--muted);
   font-weight: 600;
 }
+.anim-cap__word { cursor: pointer; }
+.anim-cap__word.is-just {
+  color: var(--primary);
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  transform: translateY(-2px) scale(1.07);
+}
+.anim-cap__tip {
+  margin: 2px auto 0;
+  width: fit-content;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--primary) 12%, var(--surface));
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out);
+}
+.anim-cap__tip.is-on { opacity: 1; transform: none; }
+.anim-player:focus-visible,
+.anim-cap__word:focus-visible,
+.anim-player__bar:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
 
 /* ------------------------------ شريط التقدم ------------------------------ */
 .anim-player__bar {
+  position: relative;
   height: 3px;
   margin: 8px 18px 0;
   border-radius: 99px;
   background: var(--surface-3);
-  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
 }
+.anim-player__bar::after {
+  content: "";
+  position: absolute;
+  inset: -9px 0;
+}
+.anim-player__bar:active { cursor: grabbing; }
 .anim-player__bar i {
   display: block;
   height: 100%;
@@ -264,4 +298,20 @@
   .anim-player__caption { padding-inline: 12px; }
   .anim-player__controls { padding-inline: 12px; gap: 6px; }
   .anim-speed__btn { min-width: 34px; }
+}
+
+/* هيكل تحميل المشغّل ريثما تُحمّل حزمة المشاهد كسولاً */
+.anim-player.is-loading {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  border-radius: var(--r-lg);
+  background: var(--surface-2);
+}
+.anim-player__skel {
+  display: block;
+  width: min(62%, 320px);
+  height: 14px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--primary) 16%, transparent), color-mix(in srgb, var(--primary) 38%, transparent), color-mix(in srgb, var(--primary) 16%, transparent));
 }

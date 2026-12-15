@@ -272,17 +272,43 @@
   padding: 2px 8px;
   border-radius: 99px;
 }
+.unit-card__titles {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin-block-start: 4px;
+  min-width: 0;
+}
 .unit-card__title {
   font-size: 1rem;
   font-weight: 800;
   letter-spacing: -0.015em;
-  margin-block-start: 4px;
   line-height: 1.35;
+  min-width: 0;
+}
+.unit-card__title-alt {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-2);
+  line-height: 1.35;
+  text-align: end;
+  min-width: 0;
 }
 .unit-card__sub {
   color: var(--muted);
   font-size: 0.78rem;
   line-height: 1.5;
+}
+.unit-card__alt {
+  display: block;
+  color: var(--faint);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-block-start: 2px;
 }
 .unit-card__meta {
   display: flex;
@@ -371,7 +397,8 @@
   gap: 5px;
 }
 .units-grid--list .unit-card__level { margin: 0; }
-.units-grid--list .unit-card__title { grid-area: title; margin: 0; font-size: 0.93rem; }
+.units-grid--list .unit-card__titles { grid-area: title; min-width: 0; }
+.units-grid--list .unit-card__title { margin: 0; font-size: 0.93rem; }
 .units-grid--list .unit-card__sub { grid-area: sub; }
 .units-grid--list .unit-card__meta { display: none; }
 .units-grid--list .unit-card__foot {

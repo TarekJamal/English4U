@@ -21,9 +21,9 @@
 
   /* النصوص */
   --text: #0f172a;
-  --text-2: #334155;
-  --muted: #64748b;
-  --faint: #6b7280;
+  --text-2: #40546a;
+  --muted: #6d7e96;
+  --faint: #75859d;
 
   /* الهوية */
   --primary: #2563eb;
@@ -92,9 +92,9 @@
   --border-strong: #2b3f63;
 
   --text: #e9effb;
-  --text-2: #c8d5e9;
-  --muted: #8b9db9;
-  --faint: #8b9db9;
+  --text-2: #d3dfef;
+  --muted: #a9bad2;
+  --faint: #96aac6;
 
   --primary: #3b82f6;
   --primary-strong: #60a5fa;
