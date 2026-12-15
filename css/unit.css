@@ -281,22 +281,25 @@
 .unit-example__head {
   display: flex;
   align-items: flex-start;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 10px;
+  direction: ltr;
 }
 .unit-example blockquote {
   margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
   font-family: var(--font-latin);
   direction: ltr;
   text-align: start;
   unicode-bidi: isolate;
   font-size: 1rem;
   font-weight: 700;
-  line-height: 1.55;
+  line-height: 1.45;
   color: var(--text);
 }
 .unit-example figcaption {
-  margin-block-start: 4px;
+  margin-block-start: 3px;
   color: var(--text-2);
   font-size: 0.85rem;
 }
@@ -308,8 +311,9 @@
   padding: 7px 10px;
   border-radius: 10px;
   background: var(--surface-2);
-  color: var(--muted);
+  color: var(--text-2);
   font-size: 0.75rem;
+  font-weight: 600;
   line-height: 1.55;
 }
 .unit-example__note svg {
@@ -321,6 +325,7 @@
 }
 
 .ex-listen {
+  order: -1;
   width: 34px;
   height: 34px;
   flex: none;
