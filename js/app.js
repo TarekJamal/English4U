@@ -3,7 +3,7 @@
    ترتيب الإقلاع: الثيم → اللغة → Splash → Onboarding/Shell → الراوتر → SW
    ========================================================================== */
 
-import { prefs, streakAlive, levelInfo } from "./core/store.js";
+import { prefs, streakAlive, levelInfo, todayKey } from "./core/store.js";
 import { applyLang, getLang, t } from "./core/i18n.js";
 import { initTheme, cycle as cycleTheme } from "./core/theme.js";
 import { icon } from "./icons.js";
@@ -100,6 +100,28 @@ async function main() {
   window.__lingua = { boot, prefs, db, levelInfo };
 }
 
+/* تذكير المراجعة اليومية: إشعار محلي مرة واحدة يومياً عند فتح التطبيق إن وُجدت بطاقات مستحقة */
+async function maybeRemind() {
+  try {
+    if (prefs.get("dailyRemind") !== true || !("Notification" in window) || Notification.permission !== "granted") return;
+    const today = todayKey();
+    if (prefs.get("lastRemindDay") === today) return;
+    const cards = await db.allCards();
+    const due = cards.filter((c) => (c.due || 0) <= Date.now()).length;
+    if (!due) return;
+    prefs.patch({ lastRemindDay: today }, { silent: true });
+    const ar = getLang() === "ar";
+    setTimeout(() => {
+      try {
+        new Notification(ar ? "وقت المراجعة" : "Review time", {
+          body: ar ? `${due} بطاقة بانتظارك في Lingua` : `${due} cards are waiting for you in Lingua`,
+          icon: "./icons/icon-192.png",
+        });
+      } catch {}
+    }, 1500);
+  } catch {}
+}
+
 function enterApp() {
   const shell = document.getElementById("app-shell");
   const ob = document.getElementById("onboarding");
@@ -118,6 +140,7 @@ function enterApp() {
     });
   });
   startRouter();
+  maybeRemind();
   requestAnimationFrame(() => observeReveals());
 }
 

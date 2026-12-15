@@ -177,6 +177,71 @@ function bindName(el) {
 
 /* ------------------------------ التعبئة ------------------------------ */
 
+/* بطاقة إنجاز قابلة للمشاركة (Canvas محلي: مشاركة إن أمكن، وإلا تنزيل PNG) */
+async function shareAchievement({ mastered, reviewed, info }) {
+  try {
+    const ar = getLang() === "ar";
+    const c = document.createElement("canvas");
+    c.width = 1200;
+    c.height = 630;
+    const x = c.getContext("2d");
+    const g = x.createLinearGradient(0, 0, 1200, 630);
+    g.addColorStop(0, "#2563EB");
+    g.addColorStop(1, "#1E40AF");
+    x.fillStyle = g;
+    x.fillRect(0, 0, 1200, 630);
+    x.fillStyle = "rgba(255,255,255,.14)";
+    x.beginPath();
+    x.arc(1020, 90, 190, 0, 7);
+    x.fill();
+    x.beginPath();
+    x.arc(120, 560, 140, 0, 7);
+    x.fill();
+    x.fillStyle = "#FFFFFF";
+    x.textAlign = "center";
+    x.font = "800 54px Inter, sans-serif";
+    x.fillText("Lingua Motion", 600, 150);
+    x.font = "700 38px Cairo, Inter, sans-serif";
+    x.fillText(ar ? "إنجازي في تعلم الإنجليزية" : "My English learning achievement", 600, 222);
+    const xp = prefs.get("xp") || 0;
+    const streak = (prefs.get("streak") || {}).count || 0;
+    x.font = "800 128px Inter, sans-serif";
+    x.fillText(num(xp), 600, 398);
+    x.font = "700 32px Cairo, Inter, sans-serif";
+    x.fillText(
+      ar
+        ? `${num(streak)} يوم متتالٍ · ${num(mastered)} وحدة متقنة · ${num(reviewed)} مراجعة`
+        : `${num(streak)} day streak · ${num(mastered)} mastered units · ${num(reviewed)} reviews`,
+      600,
+      468
+    );
+    x.font = "600 27px Inter, sans-serif";
+    x.fillStyle = "rgba(255,255,255,.72)";
+    x.fillText(new Date().toLocaleDateString(ar ? "ar-EG" : "en-US"), 600, 545);
+    const blob = await new Promise((r) => c.toBlob(r, "image/png"));
+    if (!blob) throw new Error("canvas");
+    const file = new File([blob], "lingua-achievement.png", { type: "image/png" });
+    if (navigator.canShare?.({ files: [file] })) {
+      // مهلة قصيرة حتى لا يعلّق التدفق إن لم تُحسم ورقة المشاركة أبداً
+      await Promise.race([
+        navigator.share({ files: [file], title: "Lingua Motion" }).catch((e) => {
+          if (e?.name !== "AbortError") throw e;
+        }),
+        new Promise((r) => setTimeout(r, 1500)),
+      ]);
+    } else {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "lingua-achievement.png";
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    }
+    toast(ar ? "تم إنشاء بطاقة إنجازك" : "Achievement card created", "ok");
+  } catch (e) {
+    if (e?.name !== "AbortError") toast(tr("تعذّرت المشاركة الآن", "Sharing failed right now"), "err");
+  }
+}
+
 async function hydrate(el, info) {
   await ensureSeed();
   const [data, map, cards, notes, sessions] = await Promise.all([
@@ -223,6 +288,11 @@ async function hydrate(el, info) {
         <small>${tr("ملاحظة", "notes")}</small>
       </div>`;
   }
+
+  const shareRow = document.createElement("div");
+  shareRow.innerHTML = `<button class="btn btn--soft btn--block" id="profile-share" style="margin-block-start:12px">${icon("download")} ${tr("شارك بطاقة إنجازك", "Share your achievement card")}</button>`;
+  tiles?.after(shareRow);
+  shareRow.querySelector("#profile-share")?.addEventListener("click", () => shareAchievement({ mastered, reviewed, info }));
 
   const cardsLine = el.querySelector("#profile-cards-line");
   if (cardsLine) {

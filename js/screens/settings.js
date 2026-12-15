@@ -133,6 +133,15 @@ export function settingsScreen() {
         </div>
         <button class="switch" type="button" role="switch" data-switch="haptics" aria-checked="${prefs.get("haptics")}" aria-label="${tr("الاهتزاز الخفيف", "Light haptics")}"></button>
       </div>
+
+      <div class="setting-row">
+        <span class="setting-row__icon" style="--c:var(--primary);background:var(--primary-soft)">${icon("clock")}</span>
+        <div class="setting-row__main">
+          <b>${tr("تذكير المراجعة اليومية", "Daily review reminder")}</b>
+          <small>${tr("تنبيه مرة واحدة يومياً عند فتح التطبيق إن وُجدت بطاقات مستحقة.", "One gentle ping a day when you open the app, if cards are due.")}</small>
+        </div>
+        <button class="switch" type="button" role="switch" data-switch="dailyRemind" aria-checked="${prefs.get("dailyRemind") === true}" aria-label="${tr("تذكير المراجعة اليومية", "Daily review reminder")}"></button>
+      </div>
     </section>
 
     <section class="set-card card" aria-labelledby="set-account">
@@ -300,6 +309,12 @@ function bind(el) {
       prefs.patch({ [key]: key === "motion" ? (next ? "reduced" : "full") : next });
       btn.setAttribute("aria-checked", String(next));
       if (key === "haptics" && next) haptic(20);
+      if (key === "dailyRemind" && next) {
+        try {
+          Notification.requestPermission().catch(() => {});
+        } catch {}
+        toast(tr("سنذكّرك بالمراجعة عند فتح التطبيق", "We'll remind you when you open the app"), "info", 2200);
+      }
       if (key === "autoNarrate") {
         if (next) speak("The sun rises in the east.", { rate: Number(prefs.get("speakRate")) || 1 });
         toast(next ? tr("تم تشغيل النطق التلقائي", "Auto narration on") : tr("تم إيقاف النطق التلقائي", "Auto narration off"), "info", 1800);

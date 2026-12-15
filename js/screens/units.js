@@ -3,7 +3,7 @@
    قائمة الوحدات: ملخّص تقدّم، تصفية حسب القسم، عرض شبكة/قائمة، تقدّم كل وحدة
    ========================================================================== */
 
-import { t, pick, num } from "../core/i18n.js";
+import { t, pick, num, getLang } from "../core/i18n.js";
 import { prefs } from "../core/store.js";
 import { icon } from "../icons.js";
 import { esc } from "../core/ui.js";
@@ -44,16 +44,23 @@ function unitCard(unit, row) {
   const status = row?.status || "new";
   const title = pick(unit, "title");
   const subtitle = pick(unit, "subtitle");
+  /* العنوان والعنوان الفرعي باللغة الأخرى أيضاً (ثنائي اللغة دائماً) */
+  const langNow = getLang();
+  const altTitle = langNow === "ar" ? unit.title_en : unit.title_ar;
+  const altSub = langNow === "ar" ? unit.subtitle_en : unit.subtitle_ar;
   const cls = pct >= 100 ? "is-done" : pct > 0 ? "is-progress" : "";
 
   return `
-    <a class="unit-card ${cls}" href="#/unit/${unit.id}" aria-label="${esc(title)} — ${esc(statusLabel(status))} ${num(pct)}%">
+    <a class="unit-card ${cls}" href="#/unit/${unit.id}" aria-label="${esc(title)}${altTitle ? ` — ${esc(altTitle)}` : ""} — ${esc(statusLabel(status))} ${num(pct)}%">
       <span class="unit-card__top">
         <span class="unit-card__num mono">${pad2(unit.order)}</span>
         <span class="unit-card__level">${esc(unit.level)}</span>
       </span>
-      <b class="unit-card__title">${esc(title)}</b>
-      <small class="unit-card__sub">${esc(subtitle)}</small>
+      <span class="unit-card__titles">
+        <b class="unit-card__title">${esc(title)}</b>
+        ${altTitle ? `<span class="unit-card__title-alt ${langNow === "ar" ? "en" : ""}" dir="${langNow === "ar" ? "ltr" : "rtl"}" aria-hidden="true">${esc(altTitle)}</span>` : ""}
+      </span>
+      <small class="unit-card__sub">${esc(subtitle)}${altSub ? `<span class="unit-card__alt ${langNow === "ar" ? "en" : ""}" dir="${langNow === "ar" ? "ltr" : "rtl"}" aria-hidden="true">${esc(altSub)}</span>` : ""}</small>
       <span class="unit-card__meta">
         <span>${icon("clock")} ${t("units.min", { n: num(unit.minutes) })}</span>
         <span>${icon("target")} ${t("units.ex", { n: num(unit.exercises.length) })}</span>

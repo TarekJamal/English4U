@@ -30,6 +30,7 @@ const P = {
   chevronLeft: '<path d="m14.5 6-6 6 6 6"/>',
   chevronDown: '<path d="m6 9.5 6 6 6-6"/>',
   volume: '<path d="M11 5.2 6.6 8.8H3.4v6.4h3.2L11 18.8z"/><path d="M15.4 9a4.2 4.2 0 0 1 0 6M18.2 6.4a8 8 0 0 1 0 11.2"/>',
+  mic: '<rect x="9" y="2.6" width="6" height="11" rx="3"/><path d="M5.2 11a6.8 6.8 0 0 0 13.6 0M12 17.8V21M8.6 21h6.8"/>',
   note: '<path d="M6 3.6h8.6L19.4 8.4V20a1.4 1.4 0 0 1-1.4 1.4H6A1.4 1.4 0 0 1 4.6 20V5A1.4 1.4 0 0 1 6 3.6Z"/><path d="M14 3.8v4.8h5M8 12h8M8 15.6h5"/>',
   target: '<circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="4.4"/><circle cx="12" cy="12" r="1" fill="currentColor"/>',
   trophy: '<path d="M8 4.6h8v3.8a4 4 0 0 1-8 0z"/><path d="M8 6H4.8v1.4A3.2 3.2 0 0 0 8 10.6M16 6h3.2v1.4a3.2 3.2 0 0 1-3.2 3.2"/><path d="M12 12.4v3.4M8.6 20.4h6.8M9.4 20.4v-2.6h5.2v2.6"/>',

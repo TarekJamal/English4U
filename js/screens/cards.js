@@ -118,6 +118,17 @@ async function hydrate(el) {
 
   paintDeck(el, stats, next, all.length);
   paintList(el, all);
+
+  // جلسة نقاط الضعف القادمة من الرئيسية (إن وُجدت)
+  try {
+    const raw = sessionStorage.getItem("lingua.weakPreset");
+    if (raw) {
+      sessionStorage.removeItem("lingua.weakPreset");
+      const ids = JSON.parse(raw);
+      const preset = (Array.isArray(ids) ? ids : []).map((id) => all.find((c) => c.id === id)).filter(Boolean);
+      if (preset.length && el.isConnected) await startSession(el, { preset });
+    }
+  } catch {}
 }
 
 /* ------------------------------ لوحة المجموعة ------------------------------ */

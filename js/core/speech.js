@@ -89,7 +89,7 @@ export function speak(text, opts = {}) {
     const u = new SpeechSynthesisUtterance(chunk.text);
     u.lang = lang;
     u.rate = rate;
-    u.pitch = 1;
+    u.pitch = opts.pitch ?? 1;
     u.volume = 1;
     if (voice) u.voice = voice;
     u.onstart = () => {

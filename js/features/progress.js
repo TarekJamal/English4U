@@ -92,6 +92,56 @@ export async function recordScore(unitId, score, { minutes = 0 } = {}) {
   return { row: next, percent: percentFor(next), mastered, gained: value >= 80 ? 6 : 3 };
 }
 
+/* ------------------------------ نقاط الضعف ------------------------------ */
+const WEAK_KEY = "weak.answers.v1";
+const WEAK_CAP = 300;
+
+/**
+ * حفظ أخطاء التمارين (آخر 300 خطأ) لبناء ملخص نقاط الضعف.
+ * كل سجل: {unitId, type, cardId|null, at}
+ */
+export async function recordAnswers(unitId, answers = []) {
+  try {
+    const wrong = (answers || [])
+      .filter((a) => a && !a.correct)
+      .map((a) => ({ unitId, type: a.type || "mcq", cardId: a.cardId || null, at: Date.now() }));
+    if (!wrong.length) return;
+    const prev = await db.getMeta(WEAK_KEY, []);
+    const list = [...(Array.isArray(prev) ? prev : []), ...wrong].slice(-WEAK_CAP);
+    await db.setMeta(WEAK_KEY, list);
+  } catch {}
+}
+
+/** ملخص الأخطاء: حسب الوحدة ونوع التمرين + بطاقات مرتبطة (الأحدث أولاً) */
+export async function weakSummary() {
+  try {
+    const list = await db.getMeta(WEAK_KEY, []);
+    const rows = Array.isArray(list) ? list : [];
+    const byUnitMap = new Map();
+    const byType = {};
+    const cardIds = [];
+    const seen = new Set();
+    for (let i = rows.length - 1; i >= 0; i--) {
+      const r = rows[i];
+      if (!r?.unitId) continue;
+      byUnitMap.set(r.unitId, (byUnitMap.get(r.unitId) || 0) + 1);
+      if (r.type) byType[r.type] = (byType[r.type] || 0) + 1;
+      if (r.cardId && !seen.has(r.cardId)) {
+        seen.add(r.cardId);
+        cardIds.push(r.cardId);
+      }
+    }
+    return {
+      total: rows.length,
+      byUnit: [...byUnitMap.entries()].map(([unitId, count]) => ({ unitId, count })).sort((a, b) => b.count - a.count),
+      byType,
+      cardIds: cardIds.slice(0, 30),
+    };
+  } catch {
+    return { total: 0, byUnit: [], byType: {}, cardIds: [] };
+  }
+}
+
 /** هل أُنجزت الوحدة اليوم؟ (لحساب هدف اليوم) */
 function isToday(ts) {
   if (!ts) return false;

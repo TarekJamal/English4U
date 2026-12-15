@@ -10,8 +10,11 @@ import { icon } from "../icons.js";
 import { esc, toast, confetti, flashOk, flashErr, confirmSheet, haptic } from "../core/ui.js";
 import { navigate } from "../core/router.js";
 import { loadContent } from "../features/content.js";
-import { recordScore } from "../features/progress.js";
+import { recordScore, recordAnswers } from "../features/progress.js";
 import { grantXp, refreshBadges } from "../features/gamification.js";
+import { speak } from "../core/speech.js";
+import { db } from "../core/db.js";
+import { ensureSeed, reviewCard } from "../features/srs.js";
 
 const RESULT_KEY = "lingua.lastResult.v1";
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
@@ -42,7 +45,11 @@ const typeLabel = (type) =>
     ? tr("أكمل الفراغ", "Fill the gap")
     : type === "drag"
       ? tr("رتّب الكلمات", "Put in order")
-      : tr("اختر الإجابة", "Choose the answer");
+      : type === "listen"
+        ? tr("استمع واكتب", "Listen & write")
+        : type === "speak"
+          ? tr("تحدّث", "Speak up")
+          : tr("اختر الإجابة", "Choose the answer");
 
 /** تنسيق السؤال: بادئة عربية + جملة إنجليزية في سطر مستقل باتجاه LTR */
 function promptMarkup(text) {
@@ -181,6 +188,7 @@ async function hydrate(el, unitId) {
     state.locked = false;
     state.chosen = null;
     state.input = "";
+    state.spokenOk = null;
     state.drag = null;
 
     const prompt = pick(ex, "prompt") || ex.prompt_en || "";
@@ -254,6 +262,103 @@ async function hydrate(el, unitId) {
         check.disabled = !input.value.trim();
       });
       requestAnimationFrame(() => input.focus({ preventScroll: true }));
+    } else if (ex.type === "listen") {
+      tip.textContent = tr("استمع للجملة ثم اكتبها كاملة كما سمعتها.", "Listen to the sentence, then write it exactly as you heard.");
+      zone.innerHTML = `
+        <div class="q-listen-play">
+          <button class="btn btn--soft" id="q-play" type="button">${icon("volume")} ${tr("استمع للجملة", "Listen to the sentence")}</button>
+        </div>
+        <label class="q-fill">
+          <span class="sr-only">${tr("إجابتك", "Your answer")}</span>
+          <input class="q-input en" id="q-input" type="text" dir="ltr" autocomplete="off"
+                 autocapitalize="off" spellcheck="false" placeholder="${tr("اكتب ما سمعته…", "Write what you heard…")}" />
+        </label>`;
+      zone.querySelector("#q-play").addEventListener("click", () => {
+        speak(ex.answer, { rate: 0.85 });
+        haptic(6);
+      });
+      const input = zone.querySelector("#q-input");
+      input.addEventListener("input", () => {
+        state.input = input.value;
+        check.disabled = !input.value.trim();
+      });
+      requestAnimationFrame(() => input.focus({ preventScroll: true }));
+    } else if (ex.type === "speak") {
+      tip.textContent = tr("اقرأ الجملة بصوت عالٍ ثم اضغط تحقّق.", "Read the sentence aloud, then check.");
+      zone.innerHTML = `
+        <p class="q-speak-target en" dir="ltr">${esc(ex.answer)}</p>
+        <div class="q-listen-play">
+          <button class="btn btn--soft" id="q-mic" type="button">${icon("mic")} ${tr("ابدأ النطق", "Start speaking")}</button>
+          <p class="q-speak-heard" id="q-heard" aria-live="polite"></p>
+          <div class="q-speak-self" id="q-self" hidden>
+            <span>${tr("تعذّر التعرف الصوتي — قيّم نفسك بنزاهة:", "Speech recognition unavailable — self-check honestly:")}</span>
+            <button class="btn btn--soft" id="q-self-ok" type="button">${icon("check")} ${tr("نطقتها صح", "I said it right")}</button>
+            <button class="btn btn--soft" id="q-self-retry" type="button">${icon("refresh")} ${tr("حاول مجدداً", "Try again")}</button>
+          </div>
+        </div>`;
+      const micBtn = zone.querySelector("#q-mic");
+      const heard = zone.querySelector("#q-heard");
+      const selfRow = zone.querySelector("#q-self");
+      const normDict = (v) => normalize(v).replace(/[.,!?;:"']/g, "");
+      const finishBySelf = (ok) => {
+        if (state.locked) return;
+        state.spokenOk = ok;
+        state.input = ok ? ex.answer : "";
+        check.disabled = false;
+        check.click();
+      };
+      zone.querySelector("#q-self-ok")?.addEventListener("click", () => finishBySelf(true));
+      zone.querySelector("#q-self-retry")?.addEventListener("click", () => finishBySelf(false));
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) {
+        micBtn.disabled = true;
+        micBtn.innerHTML = `${icon("mic")} ${tr("التعرف الصوتي غير متاح هنا", "Speech recognition unavailable here")}`;
+        selfRow.hidden = false;
+      } else {
+        micBtn.addEventListener("click", () => {
+          if (state.locked) return;
+          let rec;
+          try {
+            rec = new SR();
+          } catch {
+            selfRow.hidden = false;
+            return;
+          }
+          rec.lang = "en-US";
+          rec.interimResults = false;
+          rec.maxAlternatives = 1;
+          micBtn.classList.add("is-speaking");
+          micBtn.disabled = true;
+          heard.textContent = tr("استمع إليك الآن…", "Listening…");
+          rec.onresult = (ev) => {
+            const transcript = ev.results?.[0]?.[0]?.transcript || "";
+            heard.textContent = transcript;
+            const target = normDict(ex.answer);
+            const got = normDict(transcript);
+            const targetWords = target.split(" ").filter(Boolean);
+            const overlap = targetWords.filter((w) => got.split(" ").includes(w)).length;
+            state.spokenOk = got === target || (targetWords.length > 0 && overlap / targetWords.length >= 0.8);
+            state.input = transcript;
+            check.disabled = false;
+          };
+          rec.onerror = () => {
+            selfRow.hidden = false;
+            heard.textContent = "";
+          };
+          rec.onend = () => {
+            micBtn.classList.remove("is-speaking");
+            micBtn.disabled = false;
+          };
+          try {
+            rec.start();
+          } catch {
+            selfRow.hidden = false;
+            micBtn.classList.remove("is-speaking");
+            micBtn.disabled = false;
+          }
+          haptic(6);
+        });
+      }
     } else {
       tip.textContent = tr("اضغط الكلمات بالترتيب، أو اسحبها إلى المساحة.", "Tap the words in order, or drag them into the area.");
       const tokens = (ex.tokens || []).map((text, i) => ({ text, id: i }));
@@ -388,6 +493,24 @@ async function hydrate(el, unitId) {
         input.disabled = true;
         input.classList.add(correct ? "is-correct" : "is-wrong");
       }
+    } else if (ex.type === "listen") {
+      response = state.input.trim();
+      // مقارنة إملائية متسامحة مع الترقيم وعلامات التنصيص
+      const normDict = (v) => normalize(v).replace(/[.,!?;:"']/g, "");
+      correct = normDict(response) === normDict(ex.answer);
+      correctText = ex.answer;
+      const input = zone.querySelector("#q-input");
+      if (input) {
+        input.disabled = true;
+        input.classList.add(correct ? "is-correct" : "is-wrong");
+      }
+    } else if (ex.type === "speak") {
+      response = state.input || "";
+      correct = state.spokenOk === true;
+      correctText = ex.answer;
+      zone.querySelectorAll("#q-mic, #q-self-ok, #q-self-retry").forEach((b) => {
+        if (b) b.disabled = true;
+      });
     } else {
       const expected = (ex.tokens || []).join(" ");
       response = state.drag.order.map((x) => x.text).join(" ");
@@ -412,6 +535,18 @@ async function hydrate(el, unitId) {
       explain: pick(ex, "explain") || "",
     });
 
+    // الخطأ يعود فوراً كبطاقة مراجعة ذكية (بعد 10 دقائق) إن وُجدت بطاقة مرتبطة
+    if (!correct && ex.cardId) {
+      (async () => {
+        try {
+          await ensureSeed();
+          const cards = await db.allCards();
+          const card = cards.find((c) => c.id === ex.cardId);
+          if (card) await reviewCard(card, "again");
+        } catch {}
+      })();
+    }
+
     const card = body.querySelector("#q-card");
     if (correct) {
       flashOk(card);
@@ -430,6 +565,7 @@ async function hydrate(el, unitId) {
         <span class="feedback__xp">${correct ? "+5 XP" : "+0 XP"}</span>
       </div>
       ${!correct ? `<p class="feedback__answer"><span>${tr("الصواب", "Answer")}:</span> <b class="en" dir="ltr">${esc(correctText)}</b></p>` : ""}
+      ${!correct && ex.cardId ? `<p class="feedback__card">${icon("refresh")} ${tr("أضفناها لبطاقات المراجعة الذكية — ستعود إليك بعد قليل.", "Added to your smart review — it will come back soon.")}</p>` : ""}
       ${explain ? `<p class="feedback__explain">${esc(explain)}</p>` : ""}
       <button class="btn btn--lg btn--block" id="q-next">
         ${isLast ? tr("عرض النتيجة", "See results") : tr("السؤال التالي", "Next question")} ${icon("arrowRight")}
@@ -462,6 +598,10 @@ async function hydrate(el, unitId) {
       <div class="practice-saving__bar"><i></i></div></div>`;
 
     try {
+      await recordAnswers(
+        unit.id,
+        state.answers.map((a) => ({ ...a, cardId: exercises[a.index]?.cardId || null }))
+      );
       await recordScore(unit.id, score, { minutes });
       grantXp(xpEarned);
       const newBadges = await refreshBadges();

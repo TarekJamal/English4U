@@ -21,6 +21,7 @@ const DEFAULTS = {
   badges: [],
   name: "",
   focusMode: false,
+  dailyRemind: false, // تذكير يومي بالمراجعة المستحقة
   streak: { count: 0, best: 0, last: null },
   lastUnit: null,
   installed: false,

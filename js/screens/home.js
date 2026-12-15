@@ -10,7 +10,7 @@ import { countUp, esc, observeReveals } from "../core/ui.js";
 import { navigate } from "../core/router.js";
 import { db } from "../core/db.js";
 import { loadContent } from "../features/content.js";
-import { progressMap, overallStats, nextUnit, percentFor } from "../features/progress.js";
+import { progressMap, overallStats, nextUnit, percentFor, weakSummary } from "../features/progress.js";
 
 const COLORS = {
   blue: "var(--primary)",
@@ -54,6 +54,7 @@ export function homeScreen() {
         <span class="skeleton skeleton--line" style="width:54%;background:rgba(255,255,255,.18)"></span>
       </div>
       <h2 id="hero-title" class="home-hero__title">…</h2>
+      <p id="hero-title-alt" class="home-hero__title-alt"></p>
       <div class="home-hero__tags" id="home-hero-tags"></div>
       <div class="home-hero__bar">
         <div class="home-hero__bar-top">
@@ -91,6 +92,8 @@ export function homeScreen() {
     </div>
 
     <section class="home-goal" id="home-goal" aria-live="polite"></section>
+
+    <section id="home-weak"></section>
 
     <div class="section-title">
       <h2>${t("home.sections")}</h2>
@@ -226,6 +229,14 @@ async function hydrate(el) {
   hero.querySelector(".home-hero__skeleton")?.remove();
   const titleEl = hero.querySelector("#hero-title");
   if (titleEl) titleEl.textContent = next ? pick(next, "title") : t("units.title");
+  /* العنوان باللغة الأخرى أيضاً تحت العنوان الرئيسي */
+  const altEl = hero.querySelector("#hero-title-alt");
+  if (altEl) {
+    const alt = next ? (getLang() === "ar" ? next.title_en : next.title_ar) : "";
+    altEl.textContent = alt || "";
+    altEl.className = `home-hero__title-alt ${getLang() === "ar" ? "en" : ""}`;
+    if (!alt) altEl.style.display = "none";
+  }
 
   const tags = el.querySelector("#home-hero-tags");
   if (tags && next) {
@@ -288,6 +299,50 @@ async function hydrate(el) {
         <div class="progress progress--accent"><span class="progress__fill" id="goal-fill"></span></div>
         <p class="home-goal__hint">${goalPct >= 100 ? t("home.goal.done") : t("home.goal.hint")}</p>
       </div>`;
+  }
+
+  /* ---------- نقاط الضعف (من أخطاء التمارين) ---------- */
+  const weakHost = el.querySelector("#home-weak");
+  if (weakHost) {
+    try {
+      const weak = await weakSummary();
+      if (weak.total > 0) {
+        const topUnits = weak.byUnit
+          .slice(0, 3)
+          .map((w) => {
+            const u = data.units.find((x) => x.id === w.unitId);
+            return u ? `${esc(pick(u, "title"))} (${num(w.count)})` : "";
+          })
+          .filter(Boolean)
+          .join(" · ");
+        const topType = Object.entries(weak.byType).sort((a, b) => b[1] - a[1])[0]?.[0];
+        const typeAr = { mcq: "اختيار من متعدد", fill: "إكمال فراغ", drag: "ترتيب كلمات", listen: "استماع وإملاء", speak: "تحدّث" };
+        const typeEn = { mcq: "multiple choice", fill: "fill the gap", drag: "word order", listen: "listening", speak: "speaking" };
+        const isAr = getLang() === "ar";
+        weakHost.innerHTML = `
+          <div class="section-title"><h2>${isAr ? "نقاط تحتاج تركيزاً" : "Needs focus"}</h2></div>
+          <section class="card card--pad reveal">
+            <div class="setting-row">
+              <span class="setting-row__icon" style="--c:var(--danger);background:color-mix(in srgb, var(--danger) 12%, transparent)">${icon("target")}</span>
+              <div class="setting-row__main">
+                <b>${isAr ? `${num(weak.total)} أخطاء مسجلة من تمارينك` : `${num(weak.total)} mistakes from your practice`}</b>
+                <small>${topUnits}${topType ? ` · ${isAr ? "أكثرها في" : "mostly"}: ${isAr ? typeAr[topType] || topType : typeEn[topType] || topType}` : ""}</small>
+              </div>
+              <span class="chip">${icon("refresh")} ${num(weak.cardIds.length)}</span>
+            </div>
+            <button class="btn btn--soft btn--block" id="weak-cta" style="margin-block-start:12px">
+              ${icon("brain")} ${isAr ? "راجع نقاط ضعفك" : "Review your weak points"}
+            </button>
+          </section>`;
+        weakHost.querySelector("#weak-cta")?.addEventListener("click", () => {
+          try {
+            sessionStorage.setItem("lingua.weakPreset", JSON.stringify(weak.cardIds));
+          } catch {}
+          navigate("/cards");
+        });
+        observeReveals(el);
+      }
+    } catch {}
   }
 
   /* ---------- تقدّم الأقسام ---------- */
