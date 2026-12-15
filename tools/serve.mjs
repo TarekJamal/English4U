@@ -10,7 +10,10 @@ import { extname, join, normalize, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
-const PORT = Number(process.argv[2] || process.env.PORT || 4173);
+// Render/Heroku inject PORT — it must win over any CLI arg (e.g. `npm start` with a hardcoded 4173).
+const PORT = Number(process.env.PORT || process.argv[2] || 4173);
+// Must bind 0.0.0.0 in production (Render scans 0.0.0.0, not 127.0.0.1); still reachable via 127.0.0.1 locally.
+const HOST = process.env.HOST || "0.0.0.0";
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -82,7 +85,7 @@ const server = createServer((req, res) => {
   }
 });
 
-server.listen(PORT, "127.0.0.1", () => {
+server.listen(PORT, HOST, () => {
   console.log(`\n  Lingua dev server`);
-  console.log(`  → http://127.0.0.1:${PORT}\n`);
+  console.log(`  → http://${HOST === "0.0.0.0" ? "127.0.0.1" : HOST}:${PORT}  (bind ${HOST}:${PORT})\n`);
 });
