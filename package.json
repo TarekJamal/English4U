@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "node tools/serve.mjs 4173",
-    "start": "node tools/serve.mjs 4173",
+    "start": "node tools/serve.mjs",
     "icons": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/make-icons.ps1"
   },
   "keywords": ["pwa", "english", "grammar", "offline", "education"],
