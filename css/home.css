@@ -215,6 +215,7 @@
   text-align: start;
 }
 .home-hero__title-alt:empty { display: none; }
+.home-hero__title-alt.en { display: block; text-align: left; }
 .home-hero__tags {
   display: flex;
   flex-wrap: wrap;
