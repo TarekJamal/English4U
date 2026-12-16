@@ -7,7 +7,7 @@
    • الخطوط و CDN       → Stale-While-Revalidate
    ========================================================================== */
 
-const VERSION = "lingua-v1.2.28";
+const VERSION = "lingua-v1.2.31";
 const SHELL_CACHE = `${VERSION}-shell`;
 const ASSET_CACHE = `${VERSION}-assets`;
 const DATA_CACHE = `${VERSION}-data`;
