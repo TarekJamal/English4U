@@ -105,6 +105,7 @@
   margin-block-start: 3px;
   max-width: 42ch;
 }
+[dir="ltr"] .unit-hero__sub-alt { margin-left: auto; }
 .unit-hero__state {
   display: flex;
   align-items: center;
@@ -302,6 +303,8 @@
   margin-block-start: 3px;
   color: var(--text-2);
   font-size: 0.85rem;
+  direction: rtl;
+  text-align: right;
 }
 .unit-example__note {
   display: flex;
@@ -691,6 +694,6 @@
   font-size: 0.98rem;
   line-height: 1.5;
 }
-.unit-dialogue__body small { color: var(--muted); font-size: 0.78rem; font-weight: 600; }
+.unit-dialogue__body small { display: block; direction: rtl; text-align: right; color: var(--muted); font-size: 0.78rem; font-weight: 600; }
 .unit-dialogue__line:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 #dlg-play.is-speaking { border-color: var(--danger); color: var(--danger); }
